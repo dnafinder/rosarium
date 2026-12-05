@@ -1,75 +1,75 @@
 # 📿 Rosarium
 
-**Italiano** · [English](README.en.md) · [Français](README.fr.md) · [Español](README.es.md) · [Deutsch](README.de.md)
+**Latine** · [Italiano](README.it.md) · [English](README.en.md) · [Français](README.fr.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Napulitano](README.nap.md)
 
-[![Apri l'app](https://img.shields.io/badge/Apri%20l%27app-Rosarium-ad1628)](https://dnafinder.github.io/rosarium/)
+[![Applicationem aperi](https://img.shields.io/badge/Applicationem%20aperi-Rosarium-ad1628)](https://dnafinder.github.io/rosarium/)
 
-## 📖 Panoramica
+## 📖 Conspectus
 
-Rosarium è una web app installabile che guida la recita del Santo Rosario in latino e in italiano. Nasce dal libretto *Ad Jesum per Mariam* di Giuseppe Cardillo ed è fedele alla tradizione preconciliare: testi e indulgenze sono riportati come nel libretto.
+Rosarium est applicatio interretialis, quæ in telephono institui potest et recitationem Sanctissimi Rosarii Latine et Italice ducit. Ex libello *Ad Jesum per Mariam* a Josepho Cardillo composito orta est et traditioni ante Concilium Vaticanum II servatæ fidelis manet: textus et indulgentiæ referuntur sicut in libello.
 
-L'interfaccia è in italiano. L'app funziona nel browser, si può aggiungere alla schermata principale del telefono e, dopo la prima visita, va anche senza rete.
+Verba quibus applicatio regitur Italica sunt. In navigatro operatur, in conspectu principali telephoni poni potest et, postquam semel visitata est, etiam sine rete utitur.
 
-## ✨ Funzioni
+## ✨ Facultates
 
-- Guida schermata per schermata, dalla preparazione spirituale alle preghiere conclusive.
-- Corona sullo schermo che accende il grano della preghiera in corso. I grani maggiori sono boccioli di rosa; le cinque decine hanno i colori del Rosario missionario di Fulton Sheen (1951): verde, rosso, bianco, blu, giallo.
-- Misteri, antifona finale e aggiunte mariane scelti in base alla data.
-- Calendario liturgico dal 2026 al 2060 (*Divino Afflatu*, 1954), con festa, grado, colore e commemorazioni. La fascia in cima all'app prende il colore del giorno.
-- Libretto completo, sfogliabile per capitoli.
-- Ripresa dal punto interrotto, oppure da capo.
-- Latino e italiano, solo latino o solo italiano; quattro grandezze del testo; tema chiaro e notte.
-- Le parti facoltative si possono escludere.
-- Lo schermo resta acceso durante la recita, se il browser lo consente.
+- Ductus pagina post paginam, a præparatione spirituali usque ad preces finales.
+- Corona in conspectu, in qua granum precationis præsentis lucet. Grana majora sunt rosarum calyces; quinque decades colores habent Rosarii missionalis Fulton Sheen (1951): viridem, rubrum, album, cæruleum, flavum.
+- Mysteria, antiphona finalis et additiones Marianæ secundum diem eliguntur.
+- Calendarium liturgicum ab anno 2026 usque ad 2060 (*Divino Afflatu*, 1954), cum festo, gradu, colore et commemorationibus. Fascia superior colorem diei sumit.
+- Libellus integer, per capita legendus.
+- Recitatio resumi potest ubi intermissa est, vel ab initio repeti.
+- Latine et Italice, Latine tantum vel Italice tantum; quattuor magnitudines litterarum; aspectus clarus et nocturnus.
+- Partes ad libitum omitti possunt.
+- Dum recitatur, lumen telephoni non exstinguitur, si navigatrum sinit.
 
-## 🧭 Regole di scelta
+## 🧭 Regulæ eligendi
 
-**Misteri**
+**Mysteria**
 
-| Giorno | Misteri |
+| Dies | Mysteria |
 | --- | --- |
-| Lunedì, giovedì | Gaudiosi |
-| Martedì, venerdì | Dolorosi |
-| Mercoledì, sabato | Gloriosi |
-| Domenica, in Avvento e da Natale a Settuagesima | Gaudiosi |
-| Domenica, da Settuagesima a Pasqua | Dolorosi |
-| Domenica, nel resto dell’anno | Gloriosi |
-| Giovedì, Venerdì e Sabato Santo | Dolorosi |
+| Feria II et V | Gaudiosa |
+| Feria III et VI | Dolorosa |
+| Feria IV et Sabbato | Gloriosa |
+| Dominica, tempore Adventus et a Nativitate usque ad Septuagesimam | Gaudiosa |
+| Dominica, a Septuagesima usque ad Pascha | Dolorosa |
+| Dominica, reliquo anni tempore | Gloriosa |
+| Feria V in Cena Domini, Feria VI in Parasceve, Sabbato Sancto | Dolorosa |
 
-**Antifona mariana finale**
+**Antiphona finalis B. Mariæ Virginis**
 
-| Periodo | Blocco |
+| Tempus | Pars |
 | --- | --- |
-| Dalla vigilia della I domenica d’Avvento al 24 dicembre | Avvento |
-| Dal 25 dicembre al 1º febbraio | Natale |
-| Dal 2 febbraio al Mercoledì Santo | Purificazione |
-| Triduo Sacro | Nessuna |
-| Dalla domenica di Pasqua, per 55 giorni | Tempo pasquale |
-| Resto dell’anno | Dopo Pentecoste |
+| A vigilia Dominicæ I Adventus usque ad diem 24 Decembris | Adventus |
+| A die 25 Decembris usque ad diem 1 Februarii | Nativitatis |
+| A die 2 Februarii usque ad Feriam IV Majoris Hebdomadæ | A Purificatione |
+| Triduo Sacro | Nulla |
+| A Dominica Resurrectionis per dies 55 | Paschalis |
+| Reliquo anni tempore | Post Pentecosten |
 
-**Feste mariane.** Le preghiere per le feste della Beata Vergine si aggiungono nei giorni che il calendario segna come mariani (escluso l'ufficio di Santa Maria in sabato) e sempre l'8 maggio (Madonna di Pompei).
+**Festa Mariana.** Preces in festis Beatæ Mariæ Virginis adduntur diebus quos calendarium ut Marianos signat (excepto officio Sanctæ Mariæ in Sabbato) et semper die 8 Maji (B. M. V. de Pompeis).
 
-## 📲 Installazione
+## 📲 Institutio
 
-1. Apri <https://dnafinder.github.io/rosarium/> sul telefono.
-2. Nel menu del browser scegli *Aggiungi a schermata Home* o *Installa app*.
+1. Aperi <https://dnafinder.github.io/rosarium/> in telephono.
+2. In indice navigatri elige *Aggiungi a schermata Home* vel *Installa app*.
 
-Dopo un aggiornamento chiudi e riapri l'app. Due volte, se compare ancora la versione vecchia.
+Post renovationem applicationem claude et iterum aperi. Bis, si forma vetus adhuc apparet.
 
-## ⚙️ Requisiti
+## ⚙️ Requisita
 
-**Per usare l'app** basta un browser recente: nessun account, nessun programma sul server. Opzioni e punto di ripresa restano sul dispositivo.
+**Ad utendum** sufficit navigatrum recens: nulla inscriptio, nullum programma in ministro. Optiones et locus intermissionis in instrumento tuo manent.
 
-**Per rigenerare i dati** (facoltativo):
+**Ad data denuo gignenda** (ad libitum):
 
-- Python 3 con `python-docx`, `lxml` e `Pillow`;
-- il DOCX originale del libretto, che non è nel repository.
+- Python 3 cum `python-docx`, `lxml` et `Pillow`;
+- documentum DOCX libelli, quod in hoc repositorio non inest.
 
-## 🚀 Uso
+## 🚀 Usus
 
-Nella schermata iniziale tocca *Inizia il Rosario*, poi *Avanti*; durante la decina ogni tocco conta un'*Ave*. *Calendario* apre qualsiasi giorno dal 2026 al 2060.
+In prima pagina tange *Inizia il Rosario*, deinde *Avanti*; in decade quisque tactus unam *Ave* numerat. *Calendario* quemlibet diem ab anno 2026 usque ad 2060 aperit.
 
-Per provare l’app sul computer:
+Ad applicationem in computatro experiendam:
 
 ```bash
 python3 -m http.server -d docs 8000
@@ -77,57 +77,57 @@ python3 -m http.server -d docs 8000
 
 <http://localhost:8000/>
 
-Per estrarre di nuovo testi e immagini dal DOCX:
+Ad textus et imagines e documento DOCX denuo extrahendos:
 
 ```bash
 python3 strumenti/estrai.py path/to/Ad_Jesum_per_Mariam.docx
 ```
 
-Per rigenerare il calendario:
+Ad calendarium denuo gignendum:
 
-1. In GitHub, *Actions* → *Calendario liturgico* → *Run workflow*, scegliendo gli anni.
+1. In GitHub, *Actions* → *Calendario liturgico* → *Run workflow*, annis electis.
 2. `python3 strumenti/converti.py`
-3. Copia `calendario/*.json` in `docs/cal/`.
+3. Transcribe `calendario/*.json` in `docs/cal/`.
 
-L'app memorizza gli anni 2026–2060. Per un intervallo diverso vanno modificati anche `docs/sw.js` e `docs/app.js`.
+Applicatio annos 2026–2060 servat. Ad alios annos etiam `docs/sw.js` et `docs/app.js` mutanda sunt.
 
-**Struttura del repository**
+**Dispositio repositorii**
 
-| Percorso | Contenuto |
+| Via | Quid contineat |
 | --- | --- |
-| `docs/` | L’app pubblicata (GitHub Pages) |
-| `calendario/` | Calendario generato, grezzo e JSON |
-| `strumenti/` | Estrazione dei testi e conversione del calendario |
-| `.github/workflows/` | Generazione del calendario, avviata a mano |
+| `docs/` | Applicatio edita (GitHub Pages) |
+| `calendario/` | Calendarium genitum, rude et JSON |
+| `strumenti/` | Extractio textuum et conversio calendarii |
+| `.github/workflows/` | Generatio calendarii, manu incohanda |
 
-## 📝 Note
+## 📝 Adnotationes
 
-- Il calendario è quello universale, senza propri locali o domenicani. È stato controllato a campione, non confrontato riga per riga con un *Ordo* stampato. I nomi delle feste sono in latino.
-- Comprende la festa di Maria Regina, istituita nell'ottobre 1954.
-- A ogni pubblicazione va aggiornata `VERSIONE` in `docs/sw.js`, altrimenti i telefoni tengono i file vecchi.
-- L'indice del libretto cartaceo non compare nell'app.
+- Calendarium est universale, sine propriis locorum vel Ordinis Prædicatorum. Hic illic probatum est, non autem versum pro versu cum *Ordine* typis impresso collatum.
+- Festum B. Mariæ Virginis Reginæ continet, mense Octobri anni 1954 institutum.
+- In qualibet editione `VERSIONE` in `docs/sw.js` augenda est, alioquin telephona documenta vetera retinent.
+- Index libelli impressi in applicatione non apparet.
 
-## 📚 Citazione
+## 📚 Quomodo citetur
 
-Cardillo, G. (2026). *Rosarium: Ad Jesum per Mariam* [Web app]. GitHub. <https://github.com/dnafinder/rosarium>
+Cardillo, G. (2026). *Rosarium: Ad Jesum per Mariam* [Applicatio interretialis]. GitHub. <https://github.com/dnafinder/rosarium>
 
-## 👤 Autore
+## 👤 Auctor
 
 **Giuseppe Cardillo**  
 GitHub: [dnafinder](https://github.com/dnafinder)
 
-## ⚖️ Licenza
+## ⚖️ Licentia
 
-Il codice dell'app e il materiale originale di Giuseppe Cardillo (ordinamento e impaginazione del libretto, traduzioni di Efesini e del Salmo 90, fotografie) sono distribuiti con licenza [Creative Commons Attribuzione - Non commerciale - Non opere derivate 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) (CC BY-NC-ND 4.0). Chiunque può usarli e condividerli, a queste condizioni:
+Codex applicationis et opera propria Josephi Cardillo (ordinatio et forma libelli, versiones Epistulæ ad Ephesios et Psalmi 90, imagines photographicæ ab eo factæ) eduntur sub licentia [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) (CC BY-NC-ND 4.0). Cuique licet eis uti eaque communicare, his condicionibus:
 
-- citare **Giuseppe Cardillo**, con il collegamento a questo repository;
-- nessun uso commerciale;
-- nessuna distribuzione di versioni modificate.
+- ut **Josephus Cardillo** nominetur, nexu ad hoc repositorium addito;
+- ne lucri causa adhibeantur;
+- ne formæ mutatæ divulgentur.
 
-Restano fuori da questa licenza:
+Hac licentia non comprehenduntur:
 
-- **Calendario:** generato con [Divinum Officium](https://github.com/DivinumOfficium/divinum-officium), MIT ([copia inclusa](calendario/LICENSE-DivinumOfficium)).
-- **Testi e immagini di terzi:** fonti, autori e licenze sono nel libretto, capitoli *Fonti* e *Crediti e licenze*. Le opere di pubblico dominio restano tali; le immagini con licenza Creative Commons (CC BY-SA 4.0, CC BY-SA 3.0 AT, CC BY 2.5) conservano le proprie condizioni.
+- **Calendarium:** genitum ope [Divinum Officium](https://github.com/DivinumOfficium/divinum-officium), MIT ([exemplar adjunctum](calendario/LICENSE-DivinumOfficium)).
+- **Textus et imagines aliorum:** fontes, auctores et licentiæ in libello indicantur, capitibus *Fonti* et *Crediti e licenze*. Opera publici juris talia manent; imagines sub licentiis Creative Commons (CC BY-SA 4.0, CC BY-SA 3.0 AT, CC BY 2.5) suas condiciones servant.
 
 ---
 

@@ -1,6 +1,6 @@
 # 📿 Rosarium
 
-[Italiano](README.md) · [English](README.en.md) · **Français** · [Español](README.es.md) · [Deutsch](README.de.md)
+[Latine](README.md) · [Italiano](README.it.md) · [English](README.en.md) · **Français** · [Español](README.es.md) · [Deutsch](README.de.md) · [Napulitano](README.nap.md)
 
 [![Ouvrir l’application](https://img.shields.io/badge/Ouvrir%20l%27application-Rosarium-ad1628)](https://dnafinder.github.io/rosarium/)
 

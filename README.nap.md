@@ -1,0 +1,134 @@
+# 📿 Rosarium
+
+[Latine](README.md) · [Italiano](README.it.md) · [English](README.en.md) · [Français](README.fr.md) · [Español](README.es.md) · [Deutsch](README.de.md) · **Napulitano**
+
+[![Arape ll’app](https://img.shields.io/badge/Arape%20ll%27app-Rosarium-ad1628)](https://dnafinder.github.io/rosarium/)
+
+## 📖 ’A che se tratta
+
+Rosarium è n’app d’ ’a rete ca se pò mettere ’ncopp’ ô telefono e t’accumpagna a dicere ’o Santo Rusario, ’n latino e ’n italiano. Vene d’ ’o libbretto *Ad Jesum per Mariam* ’e Giuseppe Cardillo e se mantene fedele â tradizzione ’e primma d’ ’o Cuncilio: ’e pparole e ll’indulgenze stanno accussì comme stanno dint’ ô libbretto.
+
+’E scritte d’ ’e buttune stanno ’n italiano. L’app gira dint’ ô navigatore, se pò mettere ’ncopp’ â schermata d’ ’o telefono e, doppo ’a primma vota, cammina pure senza rete.
+
+## ✨ Che sape fà
+
+- Te porta paggena doppo paggena, d’ ’a preparazzione nfi’ a ll’urdeme preghiere.
+- ’A curona ’ncopp’ ô schermo appiccia ’o grano d’ ’a preghiera ca staje dicenno. ’E grane gruosse so’ buttune ’e rosa; ’e cinche diecine teneno ’e culure d’ ’o Rusario missionario ’e Fulton Sheen (1951): verde, russo, janco, blu e giallo.
+- Misterie, antifona finale e preghiere d’ ’a Madonna s’ ’e sceglie essa, secondo ’o juorno.
+- Calannario d’ ’a Chiesa d’ ’o 2026 ô 2060 (*Divino Afflatu*, 1954), cu festa, grado, culore e commemorazziune. ’A fascia ’ncoppa piglia ’o culore d’ ’o juorno.
+- ’O libbretto sano sano, capitolo pe’ capitolo.
+- Se ripiglia addò s’era lassato, o se ricumencia da capo.
+- Latino e italiano, sulo latino o sulo italiano; quatto grandezze d’ ’e lettere; schermo chiaro o scuro.
+- ’E parte ca nun so’ d’obbligo se ponno levà.
+- Mentre prie ’o schermo nun se stuta, si ’o navigatore ’o permette.
+
+## 🧭 Comme sceglie
+
+**Misterie**
+
+| Juorno | Misterie |
+| --- | --- |
+| Lunnerì e gioverì | Gaudiose |
+| Marterì e viernarì | Dulurose |
+| Miercurì e sabbato | Gluriose |
+| Dummeneca, all’Avvento e ’a Natale nfi’ â Settuagesima | Gaudiose |
+| Dummeneca, d’ ’a Settuagesima nfi’ a Pasca | Dulurose |
+| Dummeneca, ’o riesto d’ ’e ll’anno | Gluriose |
+| Gioverì, Viernarì e Sabbato Santo | Dulurose |
+
+**Antifona finale d’ ’a Madonna**
+
+| Quanno | Quale |
+| --- | --- |
+| D’ ’a viggilia d’ ’a primma dummeneca d’Avvento ô 24 ’e dicembre | Avvento |
+| D’ ’o 25 ’e dicembre ô primmo ’e frevaro | Natale |
+| D’ ’o 2 ’e frevaro ô Miercurì Santo | Purificazione |
+| Triduo Santo | Nisciuna |
+| D’ ’a dummeneca ’e Pasca, pe’ 55 juorne | Tiempo ’e Pasca |
+| ’O riesto d’ ’e ll’anno | Doppo Pentecoste |
+
+**Feste d’ ’a Madonna.** ’E preghiere p’ ’e feste d’ ’a Vergene s’azzeccano dint’ ’e juorne ca ’o calannario segna comme suoje (tranne ll’ufficio d’ ’a Madonna d’ ’o sabbato) e sempe l’otto ’e maggio (’a Madonna ’e Pumpeje).
+
+## 📲 Comme se mette ’ncopp’ ô telefono
+
+1. Arape <https://dnafinder.github.io/rosarium/> ’ncopp’ ô telefono.
+2. Dint’ ô menù d’ ’o navigatore sciglie *Aggiungi a schermata Home* o *Installa app*.
+
+Doppo n’aggiurnamento chiude e arape n’ata vota. Doje vote, si vide ancora ’a versione vecchia.
+
+## ⚙️ Che ce vò
+
+**P’ausà ll’app** abbasta nu navigatore nun troppo viecchio: nisciuna iscrizzione e niente programme ’ncopp’ ô server. ’E scelte toje e ’o punto addò sî arrivato restano dint’ ô telefono.
+
+**P’ ’e rifà ’e dati** (si te va):
+
+- Python 3 cu `python-docx`, `lxml` e `Pillow`;
+- ’o file DOCX d’ ’o libbretto, ca ccà nun ce sta.
+
+## 🚀 Comme s’ausa
+
+Â primma schermata tocca *Inizia il Rosario*, po’ *Avanti*; dint’ â diecina ogne tuccata cunta n’*Ave*. *Calendario* arape qualunque juorno d’ ’o 2026 ô 2060.
+
+P’ ’a pruvà ’ncopp’ ô computer:
+
+```bash
+python3 -m http.server -d docs 8000
+```
+
+<http://localhost:8000/>
+
+P’assì n’ata vota parole e fiure d’ ’o DOCX:
+
+```bash
+python3 strumenti/estrai.py path/to/Ad_Jesum_per_Mariam.docx
+```
+
+P’ ’o rifà ’o calannario:
+
+1. Ncopp’ a GitHub, *Actions* → *Calendario liturgico* → *Run workflow*, sceglienno ll’anne.
+2. `python3 strumenti/converti.py`
+3. Copia `calendario/*.json` dint’ a `docs/cal/`.
+
+L’app se stipa ll’anne 2026–2060. Pe’ n’ati anne s’hanno ’a cagnà pure `docs/sw.js` e `docs/app.js`.
+
+**Comme sta urdinato ’o deposito**
+
+| Addò | Che ce sta |
+| --- | --- |
+| `docs/` | L’app pubblicata (GitHub Pages) |
+| `calendario/` | ’O calannario, crudo e JSON |
+| `strumenti/` | P’assì ’e pparole e cunvertì ’o calannario |
+| `.github/workflows/` | ’O calannario se genera a mano |
+
+## 📝 Avvertenze
+
+- ’O calannario è chillo universale, senza ’e feste lucale o d’ ’e Dumenicane. È stato cuntrullato a campione, no riga pe’ riga cu n’*Ordo* stampato. ’E nomme d’ ’e feste stanno ’n latino.
+- Ce sta pure ’a festa ’e Maria Regina, stabbilita a uttombre d’ ’o 1954.
+- A ogne pubblicazzione s’ha da cagnà `VERSIONE` dint’ a `docs/sw.js`, si no ’e telefone se tèneno ’a rrobba vecchia.
+- L’indice d’ ’o libbretto ’e carta dint’ a ll’app nun se vede.
+
+## 📚 Comme se cita
+
+Cardillo, G. (2026). *Rosarium: Ad Jesum per Mariam* [App d’ ’a rete]. GitHub. <https://github.com/dnafinder/rosarium>
+
+## 👤 Chi l’ha fatta
+
+**Giuseppe Cardillo**  
+GitHub: [dnafinder](https://github.com/dnafinder)
+
+## ⚖️ Licenza
+
+’O codice d’ ’a app e ’a rrobba propia ’e Giuseppe Cardillo (comme è miso nzieme e mpaginato ’o libbretto, ’e traduzziune d’ ’a lettera a ll’Efesine e d’ ’o Salmo 90, ’e ffotografie soje) so’ date cu ’a licenza [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) (CC BY-NC-ND 4.0). Chiunque ’e ppò ausà e passà, però:
+
+- ha da dicere ca so’ ’e **Giuseppe Cardillo**, cu ’o collegamento a stu deposito;
+- nun ce ha da fà denare;
+- nun ha da mettere ’n giro versiune cagnate.
+
+Fora ’a sta licenza restano:
+
+- **Calannario:** fatto cu [Divinum Officium](https://github.com/DivinumOfficium/divinum-officium), MIT ([’a copia sta ccà](calendario/LICENSE-DivinumOfficium)).
+- **Parole e fiure ’e ll’ate:** fonte, auture e licenze stanno dint’ ô libbretto, capitole *Fonti* e *Crediti e licenze*. Chello ca è ’e dominio pubblico accussì resta; ’e fiure cu licenza Creative Commons (CC BY-SA 4.0, CC BY-SA 3.0 AT, CC BY 2.5) se tèneno ’e ccundiziune lloro.
+
+---
+
+*Ad majorem Dei gloriam.*

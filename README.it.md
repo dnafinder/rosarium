@@ -1,0 +1,134 @@
+# 📿 Rosarium
+
+[Latine](README.md) · **Italiano** · [English](README.en.md) · [Français](README.fr.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Napulitano](README.nap.md)
+
+[![Apri l'app](https://img.shields.io/badge/Apri%20l%27app-Rosarium-ad1628)](https://dnafinder.github.io/rosarium/)
+
+## 📖 Panoramica
+
+Rosarium è una web app installabile che guida la recita del Santo Rosario in latino e in italiano. Nasce dal libretto *Ad Jesum per Mariam* di Giuseppe Cardillo ed è fedele alla tradizione preconciliare: testi e indulgenze sono riportati come nel libretto.
+
+L'interfaccia è in italiano. L'app funziona nel browser, si può aggiungere alla schermata principale del telefono e, dopo la prima visita, va anche senza rete.
+
+## ✨ Funzioni
+
+- Guida schermata per schermata, dalla preparazione spirituale alle preghiere conclusive.
+- Corona sullo schermo che accende il grano della preghiera in corso. I grani maggiori sono boccioli di rosa; le cinque decine hanno i colori del Rosario missionario di Fulton Sheen (1951): verde, rosso, bianco, blu, giallo.
+- Misteri, antifona finale e aggiunte mariane scelti in base alla data.
+- Calendario liturgico dal 2026 al 2060 (*Divino Afflatu*, 1954), con festa, grado, colore e commemorazioni. La fascia in cima all'app prende il colore del giorno.
+- Libretto completo, sfogliabile per capitoli.
+- Ripresa dal punto interrotto, oppure da capo.
+- Latino e italiano, solo latino o solo italiano; quattro grandezze del testo; tema chiaro e notte.
+- Le parti facoltative si possono escludere.
+- Lo schermo resta acceso durante la recita, se il browser lo consente.
+
+## 🧭 Regole di scelta
+
+**Misteri**
+
+| Giorno | Misteri |
+| --- | --- |
+| Lunedì, giovedì | Gaudiosi |
+| Martedì, venerdì | Dolorosi |
+| Mercoledì, sabato | Gloriosi |
+| Domenica, in Avvento e da Natale a Settuagesima | Gaudiosi |
+| Domenica, da Settuagesima a Pasqua | Dolorosi |
+| Domenica, nel resto dell’anno | Gloriosi |
+| Giovedì, Venerdì e Sabato Santo | Dolorosi |
+
+**Antifona mariana finale**
+
+| Periodo | Blocco |
+| --- | --- |
+| Dalla vigilia della I domenica d’Avvento al 24 dicembre | Avvento |
+| Dal 25 dicembre al 1º febbraio | Natale |
+| Dal 2 febbraio al Mercoledì Santo | Purificazione |
+| Triduo Sacro | Nessuna |
+| Dalla domenica di Pasqua, per 55 giorni | Tempo pasquale |
+| Resto dell’anno | Dopo Pentecoste |
+
+**Feste mariane.** Le preghiere per le feste della Beata Vergine si aggiungono nei giorni che il calendario segna come mariani (escluso l'ufficio di Santa Maria in sabato) e sempre l'8 maggio (Madonna di Pompei).
+
+## 📲 Installazione
+
+1. Apri <https://dnafinder.github.io/rosarium/> sul telefono.
+2. Nel menu del browser scegli *Aggiungi a schermata Home* o *Installa app*.
+
+Dopo un aggiornamento chiudi e riapri l'app. Due volte, se compare ancora la versione vecchia.
+
+## ⚙️ Requisiti
+
+**Per usare l'app** basta un browser recente: nessun account, nessun programma sul server. Opzioni e punto di ripresa restano sul dispositivo.
+
+**Per rigenerare i dati** (facoltativo):
+
+- Python 3 con `python-docx`, `lxml` e `Pillow`;
+- il DOCX originale del libretto, che non è nel repository.
+
+## 🚀 Uso
+
+Nella schermata iniziale tocca *Inizia il Rosario*, poi *Avanti*; durante la decina ogni tocco conta un'*Ave*. *Calendario* apre qualsiasi giorno dal 2026 al 2060.
+
+Per provare l’app sul computer:
+
+```bash
+python3 -m http.server -d docs 8000
+```
+
+<http://localhost:8000/>
+
+Per estrarre di nuovo testi e immagini dal DOCX:
+
+```bash
+python3 strumenti/estrai.py path/to/Ad_Jesum_per_Mariam.docx
+```
+
+Per rigenerare il calendario:
+
+1. In GitHub, *Actions* → *Calendario liturgico* → *Run workflow*, scegliendo gli anni.
+2. `python3 strumenti/converti.py`
+3. Copia `calendario/*.json` in `docs/cal/`.
+
+L'app memorizza gli anni 2026–2060. Per un intervallo diverso vanno modificati anche `docs/sw.js` e `docs/app.js`.
+
+**Struttura del repository**
+
+| Percorso | Contenuto |
+| --- | --- |
+| `docs/` | L’app pubblicata (GitHub Pages) |
+| `calendario/` | Calendario generato, grezzo e JSON |
+| `strumenti/` | Estrazione dei testi e conversione del calendario |
+| `.github/workflows/` | Generazione del calendario, avviata a mano |
+
+## 📝 Note
+
+- Il calendario è quello universale, senza propri locali o domenicani. È stato controllato a campione, non confrontato riga per riga con un *Ordo* stampato. I nomi delle feste sono in latino.
+- Comprende la festa di Maria Regina, istituita nell'ottobre 1954.
+- A ogni pubblicazione va aggiornata `VERSIONE` in `docs/sw.js`, altrimenti i telefoni tengono i file vecchi.
+- L'indice del libretto cartaceo non compare nell'app.
+
+## 📚 Citazione
+
+Cardillo, G. (2026). *Rosarium: Ad Jesum per Mariam* [Web app]. GitHub. <https://github.com/dnafinder/rosarium>
+
+## 👤 Autore
+
+**Giuseppe Cardillo**  
+GitHub: [dnafinder](https://github.com/dnafinder)
+
+## ⚖️ Licenza
+
+Il codice dell'app e il materiale originale di Giuseppe Cardillo (ordinamento e impaginazione del libretto, traduzioni di Efesini e del Salmo 90, fotografie) sono distribuiti con licenza [Creative Commons Attribuzione - Non commerciale - Non opere derivate 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) (CC BY-NC-ND 4.0). Chiunque può usarli e condividerli, a queste condizioni:
+
+- citare **Giuseppe Cardillo**, con il collegamento a questo repository;
+- nessun uso commerciale;
+- nessuna distribuzione di versioni modificate.
+
+Restano fuori da questa licenza:
+
+- **Calendario:** generato con [Divinum Officium](https://github.com/DivinumOfficium/divinum-officium), MIT ([copia inclusa](calendario/LICENSE-DivinumOfficium)).
+- **Testi e immagini di terzi:** fonti, autori e licenze sono nel libretto, capitoli *Fonti* e *Crediti e licenze*. Le opere di pubblico dominio restano tali; le immagini con licenza Creative Commons (CC BY-SA 4.0, CC BY-SA 3.0 AT, CC BY 2.5) conservano le proprie condizioni.
+
+---
+
+*Ad majorem Dei gloriam.*
