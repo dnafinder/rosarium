@@ -1,7 +1,134 @@
-# Rosarium
+# 📿 Rosarium
 
-Ad Jesum per Mariam, il Santo Rosario. Web app installabile in `docs/`.
+**Latine** · [Italiano](README.it.md) · [English](README.en.md) · [Français](README.fr.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Napulitano](README.nap.md)
 
-- `calendario/`: calendario 1954 generato con Divinum Officium (licenza MIT, inclusa).
-- `strumenti/`: estrazione dei testi dal DOCX e conversione del calendario.
-- Crediti e licenze di testi e immagini: nel Libretto, capitoli "Fonti" e "Crediti".
+[![Applicationem aperi](https://img.shields.io/badge/Applicationem%20aperi-Rosarium-ad1628)](https://dnafinder.github.io/rosarium/)
+
+## 📖 Conspectus
+
+Rosarium est applicatio interretialis, quæ in telephono institui potest et recitationem Sanctissimi Rosarii Latine et Italice ducit. Ex libello *Ad Jesum per Mariam* a Josepho Cardillo composito orta est et traditioni ante Concilium Vaticanum II servatæ fidelis manet: textus et indulgentiæ referuntur sicut in libello.
+
+Verba quibus applicatio regitur Italica sunt. In navigatro operatur, in conspectu principali telephoni poni potest et, postquam semel visitata est, etiam sine rete utitur.
+
+## ✨ Facultates
+
+- Ductus pagina post paginam, a præparatione spirituali usque ad preces finales.
+- Corona in conspectu, in qua granum precationis præsentis lucet. Grana majora sunt rosarum calyces; quinque decades colores habent Rosarii missionalis Fulton Sheen (1951): viridem, rubrum, album, cæruleum, flavum.
+- Mysteria, antiphona finalis et additiones Marianæ secundum diem eliguntur.
+- Calendarium liturgicum ab anno 2026 usque ad 2060 (*Divino Afflatu*, 1954), cum festo, gradu, colore et commemorationibus. Fascia superior colorem diei sumit.
+- Libellus integer, per capita legendus.
+- Recitatio resumi potest ubi intermissa est, vel ab initio repeti.
+- Latine et Italice, Latine tantum vel Italice tantum; quattuor magnitudines litterarum; aspectus clarus et nocturnus.
+- Partes ad libitum omitti possunt.
+- Dum recitatur, lumen telephoni non exstinguitur, si navigatrum sinit.
+
+## 🧭 Regulæ eligendi
+
+**Mysteria**
+
+| Dies | Mysteria |
+| --- | --- |
+| Feria II et V | Gaudiosa |
+| Feria III et VI | Dolorosa |
+| Feria IV et Sabbato | Gloriosa |
+| Dominica, tempore Adventus et a Nativitate usque ad Septuagesimam | Gaudiosa |
+| Dominica, a Septuagesima usque ad Pascha | Dolorosa |
+| Dominica, reliquo anni tempore | Gloriosa |
+| Feria V in Cena Domini, Feria VI in Parasceve, Sabbato Sancto | Dolorosa |
+
+**Antiphona finalis B. Mariæ Virginis**
+
+| Tempus | Pars |
+| --- | --- |
+| A vigilia Dominicæ I Adventus usque ad diem 24 Decembris | Adventus |
+| A die 25 Decembris usque ad diem 1 Februarii | Nativitatis |
+| A die 2 Februarii usque ad Feriam IV Majoris Hebdomadæ | A Purificatione |
+| Triduo Sacro | Nulla |
+| A Dominica Resurrectionis per dies 55 | Paschalis |
+| Reliquo anni tempore | Post Pentecosten |
+
+**Festa Mariana.** Preces in festis Beatæ Mariæ Virginis adduntur diebus quos calendarium ut Marianos signat (excepto officio Sanctæ Mariæ in Sabbato) et semper die 8 Maji (B. M. V. de Pompeis).
+
+## 📲 Institutio
+
+1. Aperi <https://dnafinder.github.io/rosarium/> in telephono.
+2. In indice navigatri elige *Aggiungi a schermata Home* vel *Installa app*.
+
+Post renovationem applicationem claude et iterum aperi. Bis, si forma vetus adhuc apparet.
+
+## ⚙️ Requisita
+
+**Ad utendum** sufficit navigatrum recens: nulla inscriptio, nullum programma in ministro. Optiones et locus intermissionis in instrumento tuo manent.
+
+**Ad data denuo gignenda** (ad libitum):
+
+- Python 3 cum `python-docx`, `lxml` et `Pillow`;
+- documentum DOCX libelli, quod in hoc repositorio non inest.
+
+## 🚀 Usus
+
+In prima pagina tange *Inizia il Rosario*, deinde *Avanti*; in decade quisque tactus unam *Ave* numerat. *Calendario* quemlibet diem ab anno 2026 usque ad 2060 aperit.
+
+Ad applicationem in computatro experiendam:
+
+```bash
+python3 -m http.server -d docs 8000
+```
+
+<http://localhost:8000/>
+
+Ad textus et imagines e documento DOCX denuo extrahendos:
+
+```bash
+python3 strumenti/estrai.py path/to/Ad_Jesum_per_Mariam.docx
+```
+
+Ad calendarium denuo gignendum:
+
+1. In GitHub, *Actions* → *Calendario liturgico* → *Run workflow*, annis electis.
+2. `python3 strumenti/converti.py`
+3. Transcribe `calendario/*.json` in `docs/cal/`.
+
+Applicatio annos 2026–2060 servat. Ad alios annos etiam `docs/sw.js` et `docs/app.js` mutanda sunt.
+
+**Dispositio repositorii**
+
+| Via | Quid contineat |
+| --- | --- |
+| `docs/` | Applicatio edita (GitHub Pages) |
+| `calendario/` | Calendarium genitum, rude et JSON |
+| `strumenti/` | Extractio textuum et conversio calendarii |
+| `.github/workflows/` | Generatio calendarii, manu incohanda |
+
+## 📝 Adnotationes
+
+- Calendarium est universale, sine propriis locorum vel Ordinis Prædicatorum. Hic illic probatum est, non autem versum pro versu cum *Ordine* typis impresso collatum.
+- Festum B. Mariæ Virginis Reginæ continet, mense Octobri anni 1954 institutum.
+- In qualibet editione `VERSIONE` in `docs/sw.js` augenda est, alioquin telephona documenta vetera retinent.
+- Index libelli impressi in applicatione non apparet.
+
+## 📚 Quomodo citetur
+
+Cardillo, G. (2026). *Rosarium: Ad Jesum per Mariam* [Applicatio interretialis]. GitHub. <https://github.com/dnafinder/rosarium>
+
+## 👤 Auctor
+
+**Giuseppe Cardillo**  
+GitHub: [dnafinder](https://github.com/dnafinder)
+
+## ⚖️ Licentia
+
+Codex applicationis et opera propria Josephi Cardillo (ordinatio et forma libelli, versiones Epistulæ ad Ephesios et Psalmi 90, imagines photographicæ ab eo factæ) eduntur sub licentia [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) (CC BY-NC-ND 4.0). Cuique licet eis uti eaque communicare, his condicionibus:
+
+- ut **Josephus Cardillo** nominetur, nexu ad hoc repositorium addito;
+- ne lucri causa adhibeantur;
+- ne formæ mutatæ divulgentur.
+
+Hac licentia non comprehenduntur:
+
+- **Calendarium:** genitum ope [Divinum Officium](https://github.com/DivinumOfficium/divinum-officium), MIT ([exemplar adjunctum](calendario/LICENSE-DivinumOfficium)).
+- **Textus et imagines aliorum:** fontes, auctores et licentiæ in libello indicantur, capitibus *Fonti* et *Crediti e licenze*. Opera publici juris talia manent; imagines sub licentiis Creative Commons (CC BY-SA 4.0, CC BY-SA 3.0 AT, CC BY 2.5) suas condiciones servant.
+
+---
+
+*Ad majorem Dei gloriam.*
