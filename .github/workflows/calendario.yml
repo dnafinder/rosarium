@@ -1,0 +1,63 @@
+# Genera il calendario liturgico "Divino Afflatu - 1954" con Divinum Officium (licenza MIT).
+# Parte solo a mano: Actions > Calendario liturgico > Run workflow.
+name: Calendario liturgico
+
+on:
+  workflow_dispatch:
+    inputs:
+      dal:
+        description: Primo anno
+        default: "2026"
+      al:
+        description: Ultimo anno
+        default: "2060"
+
+permissions:
+  contents: write
+
+jobs:
+  genera:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Scarica Divinum Officium (versione fissata)
+        run: |
+          git init -q "$RUNNER_TEMP/do"
+          cd "$RUNNER_TEMP/do"
+          git fetch -q --depth 1 https://github.com/DivinumOfficium/divinum-officium.git 466cc680317df5cac828ee9a427801a6598177e0
+          git checkout -q FETCH_HEAD
+
+      - name: Installa i moduli Perl
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q libcgi-pm-perl libdatetime-perl
+
+      - name: Genera un anno alla volta
+        env:
+          DAL: ${{ inputs.dal }}
+          AL: ${{ inputs.al }}
+        run: |
+          set -euo pipefail
+          [[ "$DAL" =~ ^[0-9]{4}$ && "$AL" =~ ^[0-9]{4}$ ]]
+          out="$GITHUB_WORKSPACE/calendario/grezzo"
+          mkdir -p "$out"
+          cp "$RUNNER_TEMP/do/LICENSE" "$GITHUB_WORKSPACE/calendario/LICENSE-DivinumOfficium"
+          cd "$RUNNER_TEMP/do"
+          for y in $(seq "$DAL" "$AL"); do
+            echo "Anno $y"
+            perl web/cgi-bin/horas/kalendar.pl "version=Divino Afflatu - 1954" kmonth=14 "kyear=$y" > "$out/$y.html"
+            perl web/cgi-bin/horas/kalendar.pl "version=Divino Afflatu - 1954" "kyear=$y" format=ical_comm > "$out/$y.ics"
+            # un file troppo corto indica un errore del motore
+            test "$(wc -c < "$out/$y.html")" -gt 20000
+            test "$(grep -c 'BEGIN:VEVENT' "$out/$y.ics")" -ge 365
+          done
+
+      - name: Salva il risultato nel repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add calendario
+          git diff --cached --quiet || git commit -m "Calendario liturgico 1954 generato"
+          git push
