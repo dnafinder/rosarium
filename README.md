@@ -1,5 +1,7 @@
 # 📿 Rosarium
 
+**English** · [Italiano](README.it.md) · [Français](README.fr.md) · [Español](README.es.md) · [Deutsch](README.de.md)
+
 [![Open the app](https://img.shields.io/badge/Open%20the%20app-Rosarium-ad1628)](https://dnafinder.github.io/rosarium/)
 
 ## 📖 Overview
@@ -116,9 +118,16 @@ GitHub: [dnafinder](https://github.com/dnafinder)
 
 ## ⚖️ License
 
+The app code and Giuseppe Cardillo's original material (arrangement and layout of the booklet, his translations of Ephesians and Psalm 90, his photographs) are released under [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International](https://creativecommons.org/licenses/by-nc-nd/4.0/) (CC BY-NC-ND 4.0). Anyone may use and share them, provided that they:
+
+- credit **Giuseppe Cardillo**, with a link to this repository;
+- do not use them for commercial purposes;
+- do not distribute modified versions.
+
+Not covered by this licence:
+
 - **Calendar:** generated with [Divinum Officium](https://github.com/DivinumOfficium/divinum-officium), MIT License ([copy included](calendario/LICENSE-DivinumOfficium)).
-- **Texts and images:** sources, authors and licences are listed in the booklet, chapters *Fonti* and *Crediti e licenze*. Several images are under Creative Commons licences (CC BY-SA 4.0, CC BY-SA 3.0 AT, CC BY 2.5) and keep their own terms.
-- **App code and original material:** no licence has been declared yet.
+- **Third-party texts and images:** sources, authors and licences are listed in the booklet, chapters *Fonti* and *Crediti e licenze*. Public domain works remain in the public domain; images under Creative Commons licences (CC BY-SA 4.0, CC BY-SA 3.0 AT, CC BY 2.5) keep their own terms.
 
 ---
 
