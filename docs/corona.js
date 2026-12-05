@@ -1,5 +1,7 @@
 // La corona che si illumina. Il percorso segue le rubriche del libretto:
 // croce, grano grande, tre piccoli, grano grande, crociera, cinque decine.
+// Le decine hanno i colori del Rosario missionario di Fulton Sheen (1951):
+// verde Africa, rosso Americhe, bianco Europa, blu Oceania, giallo Asia.
 const Corona = (() => {
   const percorso = ['croce', 'p1', 'v1', 'v2', 'v3', 'p2', 'crociera'];
   for (let n = 0; n < 5; n++) {
@@ -32,7 +34,8 @@ const Corona = (() => {
     const [x, y] = punti[id].map(v => +v.toFixed(1)), acceso = classe === 'ora' ? 1.8 : 0;
     if (id === 'croce') return `<path class="${classe}" data-g="${id}" d="M${x - 4} ${y - 20}h8v10h10v8h-10v22h-8v-22h-10v-8h10z"/>`;
     const r = id === 'crociera' ? 9 : /^[pg]/.test(id) ? 7.2 : 4.8;
-    return `<circle class="${classe}" data-g="${id}" cx="${x}" cy="${y}" r="${r + acceso}"/>`;
+    const tinta = id[0] === 'a' ? ` d${id[1]}` : '';   // colore della decina
+    return `<circle class="${classe}${tinta}" data-g="${id}" cx="${x}" cy="${y}" r="${r + acceso}"/>`;
   };
 
   // pos = indice nel percorso; -1 = corona ancora spenta
