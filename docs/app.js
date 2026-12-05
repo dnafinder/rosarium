@@ -1,0 +1,213 @@
+const $ = s => document.querySelector(s);
+const main = $('#main'), piede = $('#piede');
+const leggi = (k, d) => { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch { return d; } };
+const salva = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+
+const OPZ = Object.assign({ lingua: 'due', corpo: 1, tema: 'auto', vibra: true, salta: [] }, leggi('opzioni', {}));
+const range = (a, b) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
+
+// numeri = posizione del blocco nel documento di origine (vedi strumenti/estrai.py)
+const MISTERI = {
+  gaudiosi: { nome: 'Misteri Gaudiosi', testa: [155, 156, 158], v: [159, 161, 164, 166, 169] },
+  dolorosi: { nome: 'Misteri Dolorosi', testa: [172, 173, 175], v: [176, 178, 181, 183, 186] },
+  gloriosi: { nome: 'Misteri Gloriosi', testa: [189, 190, 192], v: [193, 195, 198, 200, 203] }
+};
+const ANTIFONE = {
+  avvento: ['Antifona d’Avvento', range(296, 305)], natale: ['Antifona del tempo di Natale', range(306, 315)],
+  purificazione: ['Antifona dalla Purificazione', range(316, 325)], pasqua: ['Antifona del tempo pasquale', range(326, 334)],
+  pentecoste: ['Antifona dopo Pentecoste', range(335, 345)]
+};
+const LIT_OP = [range(271, 272), range(254, 259), range(260, 261), range(262, 263), range(264, 265), range(267, 268), range(269, 270)];
+const SUFFRAGI = [range(370, 372), range(373, 375), range(377, 379), range(380, 382), range(383, 385), range(386, 388), range(389, 391)];
+const FACOLTATIVE = {
+  preparazione: 'Preparazione spirituale', introduttive: 'Preghiere introduttive', lauretane: 'Litanie Lauretane',
+  domenicana: 'Litania domenicana', antifone: 'O gloriosa Domina e nove Ave', preci: 'Preci conclusive',
+  purgatorio: 'Per le anime del Purgatorio', anima: 'Anima Christi e cinque Piaghe', papa: 'Orazione per il Sommo Pontefice',
+  eucaristia: 'Pange lingua e Lodi divine'
+};
+const CAPITOLI = [['Frontespizio', 0], ['Preparazione spirituale', 10], ['Preghiere introduttive', 40], ['Recita del Santo Rosario', 57],
+  ['All’inizio del Rosario', 74], ['Forma generale', 113], ['Misteri Gaudiosi', 155], ['Misteri Dolorosi', 172], ['Misteri Gloriosi', 189],
+  ['Magnificat', 207], ['Litanie Lauretane', 221], ['Litania domenicana', 249], ['Antifone finali', 277], ['Preci conclusive', 346],
+  ['Per le anime del Purgatorio', 357], ['Anima Christi', 402], ['Le cinque Piaghe', 410], ['Per il Sommo Pontefice', 443],
+  ['Pange lingua', 454], ['Lodi Divine', 462], ['Fonti', 499], ['Crediti e licenze', 516]];
+const INDICE_CARTA = range(473, 495);   // indice con i numeri di pagina: non serve nell'app
+
+const blocco = i => {
+  const b = BLOCKS[i];
+  if (!b || INDICE_CARTA.includes(i)) return '';
+  if (b.p) return `<div class="par">${b.p}</div>`;
+  return `<div class="tab">${b.t.map(r => `<div class="riga"><div class="la" lang="la">${r[0] || ''}</div><div class="it">${r[1] || ''}</div></div>`).join('')}</div>`;
+};
+const blocchi = l => l.map(blocco).join('');
+
+const chiave = d => `${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+const iso = d => `${d.getFullYear()}-${chiave(d)}`;
+const oggi = () => { const n = new Date(); return Lit.D(n.getFullYear(), n.getMonth() + 1, n.getDate()); };
+const daIso = s => Lit.D(...s.split('-').map(Number));
+const cache = {};
+async function anno(y) {
+  if (!cache[y]) {
+    try { const r = await fetch(`cal/${y}.json`); if (!r.ok) return null; cache[y] = await r.json(); } catch { return null; }
+  }
+  return cache[y];
+}
+const voceDi = async d => (await anno(d.getFullYear()))?.[chiave(d)] || null;
+const lunga = d => d.toLocaleDateString('it-IT', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+
+// ---------- sequenza della recita ----------
+function sequenza(d, tipo, voce) {
+  const s = [], salta = k => OPZ.salta.includes(k);
+  const agg = (titolo, l, extra = {}) => s.push({ titolo, l, ...extra });
+  if (!salta('preparazione')) {
+    agg('Preparazione', range(10, 17)); agg('Gloria e Armatura di Dio', [19]); agg('Efesini 6', [21, 22]);
+    agg('Salmo 90', [23]); agg('San Michele e San Benedetto', [26, 28, 29]); agg('Croce di San Zaccaria', range(32, 38));
+  }
+  if (!salta('introduttive')) agg('Preghiere introduttive', range(40, 55));
+  agg('Inizio del Rosario', range(57, 71).concat(73));
+  agg('Credo', [74, 75, 77, 78]); agg('Padre Nostro', [79]);
+  agg('Atto di fede', [81]); agg('Atto di speranza', [83]); agg('Atto di carità e Gloria', [84, 85]);
+  agg('Ricordati', [87, 88, 89, 90]); agg('Preghiera di San Bernardo', range(91, 112));
+  const m = MISTERI[tipo];
+  m.v.forEach((v, n) => {
+    const et = `${n + 1}ª decina`;
+    agg(`${et} · Mistero`, (n ? [] : m.testa).concat(v));
+    agg(`${et} · Padre Nostro`, [116]);
+    agg(`${et} · Ave Maria`, [118], { grani: 10 });
+    agg(`${et} · Gloria`, [120, 122]);
+    agg(`${et} · Riparazione e giaculatorie`, range(124, 152));
+  });
+  agg('Magnificat', range(206, 210));
+  if (!salta('lauretane')) agg('Litanie Lauretane', range(221, 232));
+  if (!salta('domenicana')) agg('Litania domenicana', range(249, 253).concat(LIT_OP[d.getDay()], range(273, 275)));
+  if (!salta('antifone')) agg('Antifone finali', range(276, 286));
+  if (Lit.festaMariana(d, voce)) agg('Nelle feste della B.V. Maria', range(287, 294));
+  const a = Lit.antifona(d);
+  if (a) agg(ANTIFONE[a][0], ANTIFONE[a][1]);
+  if (!salta('preci')) agg('Preci conclusive', range(346, 356));
+  if (!salta('purgatorio')) agg('Per le anime del Purgatorio', range(357, 369).concat(SUFFRAGI[d.getDay()], range(393, 400)));
+  if (!salta('anima')) { agg('Anima Christi', range(402, 408)); agg('Le cinque Piaghe', range(410, 441)); }
+  if (!salta('papa')) agg('Per il Sommo Pontefice', range(443, 451));
+  if (!salta('eucaristia')) { agg('Pange lingua', range(454, 460)); agg('Lodi Divine', range(462, 469)); }
+  agg('Segno della Croce', [470, 471]);
+  return s;
+}
+
+// ---------- schermate ----------
+let blocco_schermo = null;
+async function acceso(si) {
+  try {
+    if (si && !blocco_schermo && navigator.wakeLock) {
+      blocco_schermo = await navigator.wakeLock.request('screen');
+      blocco_schermo.addEventListener('release', () => blocco_schermo = null);
+    } else if (!si && blocco_schermo) { await blocco_schermo.release(); blocco_schermo = null; }
+  } catch {}
+}
+document.addEventListener('visibilitychange', () => { if (!document.hidden && location.hash.startsWith('#recita')) acceso(true); });
+
+function testata(t, p = '') { $('#titolo').textContent = t; $('#passo').textContent = p; piede.hidden = true; piede.innerHTML = ''; }
+
+async function inizio() {
+  testata('Rosarium');
+  const d = oggi(), v = await voceDi(d), tipo = Lit.misteri(d), a = Lit.antifona(d), r = leggi('ripresa', null);
+  main.innerHTML = `
+  <div class="copertina"><img src="img/01.jpg" alt=""><p class="motto">FIDES · SPES · CARITAS</p><h2>Ad Jesum<br>per Mariam</h2></div>
+  <section class="giorno"><p class="data">${lunga(d)}</p>
+    ${v ? `<p class="festa"><i class="colore ${v[2]}" title="${v[2]}"></i>${v[0]}</p><p class="grado">${v[1]} · ${v[2]}</p>
+    ${v[3].map(c => `<p class="comm">Comm. ${c}</p>`).join('')}` : '<p>Calendario non disponibile per questa data.</p>'}
+    <p><b>${MISTERI[tipo].nome}</b></p>
+    <p class="grado">${a ? ANTIFONE[a][0] : 'Triduo Sacro: nessuna antifona mariana'}${Lit.festaMariana(d, v) ? ' · festa mariana' : ''}</p></section>
+  ${r && r.data === iso(d) ? `<a class="grande" href="#recita/${r.data}/${r.tipo}/${r.i}">Riprendi la recita</a>` : ''}
+  <a class="grande" href="#recita/${iso(d)}/${tipo}/0">Inizia il Rosario</a>
+  <p class="altri">Altri misteri: ${Object.keys(MISTERI).filter(k => k !== tipo).map(k => `<a href="#recita/${iso(d)}/${k}/0">${k}</a>`).join(' · ')}</p>
+  <nav><a href="#libretto">Libretto</a><a href="#calendario">Calendario</a><a href="#opzioni">Opzioni</a></nav>`;
+}
+
+let grano = 0, ultimo = '';
+async function recita(data, tipo, i) {
+  const d = daIso(data), seq = sequenza(d, tipo, await voceDi(d));
+  i = Math.max(0, Math.min(+i, seq.length - 1));
+  const p = seq[i], id = `${data}/${tipo}/${i}`;
+  if (id !== ultimo) { const r = leggi('ripresa', {}); grano = (r.data === data && r.tipo === tipo && r.i === i) ? r.grano || 0 : 0; ultimo = id; }
+  const ricorda = () => salva('ripresa', { data, tipo, i, grano });
+  testata(p.titolo, `${i + 1}/${seq.length}`);
+  main.innerHTML = blocchi(p.l);
+  window.scrollTo(0, 0); ricorda(); acceso(true);
+  const vai = n => location.replace(`#recita/${data}/${tipo}/${n}`);
+  const vibra = x => { if (OPZ.vibra && navigator.vibrate) navigator.vibrate(x); };
+  piede.hidden = false;
+  piede.innerHTML = `${p.grani ? '<div id="corona"></div>' : ''}<div class="comandi"><button id="indietro">‹ Indietro</button><button id="avanti"></button></div>`;
+  const disegna = () => {
+    if (p.grani) $('#corona').innerHTML = range(1, p.grani).map(n => `<i class="${n <= grano ? 'detto' : n === grano + 1 ? 'ora' : ''}"></i>`).join('');
+    $('#avanti').textContent = p.grani && grano < p.grani ? `Ave ${grano + 1} di ${p.grani}` : i === seq.length - 1 ? 'Fine' : 'Avanti ›';
+  };
+  $('#indietro').onclick = () => {
+    if (p.grani && grano > 0) { grano--; ricorda(); disegna(); } else if (i) vai(i - 1); else location.hash = '';
+  };
+  $('#avanti').onclick = () => {
+    if (p.grani && grano < p.grani) { grano++; ricorda(); disegna(); vibra(grano === p.grani ? [80, 80, 80] : 30); return; }
+    if (i === seq.length - 1) { try { localStorage.removeItem('ripresa'); } catch {} location.hash = ''; } else vai(i + 1);
+  };
+  disegna();
+}
+
+function libretto(n) {
+  if (n === undefined) {
+    testata('Libretto');
+    main.innerHTML = `<ul class="indice">${CAPITOLI.map((c, k) => `<li><a href="#libretto/${k}">${c[0]}</a></li>`).join('')}</ul>`;
+    return;
+  }
+  n = +n;
+  const [nome, da] = CAPITOLI[n], a = n + 1 < CAPITOLI.length ? CAPITOLI[n + 1][1] - 1 : Math.max(...Object.keys(BLOCKS).map(Number));
+  testata(nome);
+  main.innerHTML = blocchi(range(da, a)) + `<nav>${n ? `<a href="#libretto/${n - 1}">‹ Precedente</a>` : ''}<a href="#libretto">Indice</a>${n + 1 < CAPITOLI.length ? `<a href="#libretto/${n + 1}">Seguente ›</a>` : ''}</nav>`;
+  window.scrollTo(0, 0);
+}
+
+async function calendario(mese) {
+  testata('Calendario');
+  mese = mese || iso(oggi()).slice(0, 7);
+  const [y, m] = mese.split('-').map(Number), dati = await anno(y);
+  const muovi = k => { const x = Lit.D(y, m + k, 1); return iso(x).slice(0, 7); };
+  const giorni = range(1, Lit.D(y, m + 1, 0).getDate()).map(g => {
+    const d = Lit.D(y, m, g), v = dati?.[chiave(d)];
+    return `<li class="${d.getDay() ? '' : 'domenica'} ${iso(d) === iso(oggi()) ? 'oggi' : ''}"><a href="#recita/${iso(d)}/${Lit.misteri(d)}/0">
+      <span class="num">${g}<small>${d.toLocaleDateString('it-IT', { weekday: 'short' })}</small></span><i class="colore ${v ? v[2] : ''}"></i>
+      <span>${v ? `${v[0]}<small>${v[1]}</small>${v[3].map(c => `<small class="comm">Comm. ${c}</small>`).join('')}` : '—'}</span></a></li>`;
+  }).join('');
+  main.innerHTML = `<div class="mesi"><a href="#calendario/${muovi(-1)}">‹</a><input type="month" id="mese" value="${mese}" min="2026-01" max="2060-12"><a href="#calendario/${muovi(1)}">›</a></div>
+    <ul class="calendario">${giorni}</ul>`;
+  $('#mese').onchange = e => e.target.value && (location.hash = `#calendario/${e.target.value}`);
+}
+
+function applica() {
+  document.documentElement.dataset.lingua = OPZ.lingua;
+  document.documentElement.dataset.tema = OPZ.tema;
+  document.documentElement.style.setProperty('--scala', OPZ.corpo);
+}
+function opzioni() {
+  testata('Opzioni');
+  const sel = (k, voci) => `<select data-k="${k}">${voci.map(([v, n]) => `<option value="${v}" ${String(OPZ[k]) === String(v) ? 'selected' : ''}>${n}</option>`).join('')}</select>`;
+  main.innerHTML = `<form class="opzioni">
+    <label>Lingua ${sel('lingua', [['due', 'Latino e italiano'], ['la', 'Solo latino'], ['it', 'Solo italiano']])}</label>
+    <label>Grandezza del testo ${sel('corpo', [[0.9, 'Piccolo'], [1, 'Normale'], [1.2, 'Grande'], [1.45, 'Molto grande']])}</label>
+    <label>Tema ${sel('tema', [['auto', 'Come il telefono'], ['chiaro', 'Chiaro'], ['notte', 'Notte']])}</label>
+    <label><input type="checkbox" id="vibra" ${OPZ.vibra ? 'checked' : ''}> Vibrazione ai grani</label>
+    <fieldset><legend>Parti da includere nella recita</legend>
+    ${Object.entries(FACOLTATIVE).map(([k, n]) => `<label><input type="checkbox" data-parte="${k}" ${OPZ.salta.includes(k) ? '' : 'checked'}> ${n}</label>`).join('')}</fieldset></form>`;
+  main.querySelector('form').onchange = () => {
+    main.querySelectorAll('select').forEach(s => OPZ[s.dataset.k] = s.dataset.k === 'corpo' ? +s.value : s.value);
+    OPZ.vibra = $('#vibra').checked;
+    OPZ.salta = [...main.querySelectorAll('[data-parte]')].filter(c => !c.checked).map(c => c.dataset.parte);
+    salva('opzioni', OPZ); applica();
+  };
+}
+
+function rotta() {
+  const [v, ...a] = location.hash.slice(1).split('/');
+  if (v !== 'recita') acceso(false);
+  ({ recita, libretto, calendario, opzioni }[v] || inizio)(...a);
+}
+$('#home').onclick = () => location.hash = '';
+addEventListener('hashchange', rotta);
+applica(); rotta();
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');

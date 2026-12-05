@@ -1,0 +1,46 @@
+:root{--scala:1;--fondo:#fffdf8;--testo:#161413;--rosso:#ad1628;--verde:#0f766e;--tenue:#6b625c;--linea:#e4dcd0;color-scheme:light}
+:root[data-tema=notte]{--fondo:#12100f;--testo:#e8e0d4;--rosso:#ff7a83;--verde:#5ccdbf;--tenue:#a39a90;--linea:#332e2a;color-scheme:dark}
+@media (prefers-color-scheme:dark){:root[data-tema=auto]{--fondo:#12100f;--testo:#e8e0d4;--rosso:#ff7a83;--verde:#5ccdbf;--tenue:#a39a90;--linea:#332e2a;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fondo);color:var(--testo);font:calc(1.08rem*var(--scala))/1.45 "Times New Roman",Tinos,"Liberation Serif",serif;padding-bottom:12rem}
+header{position:sticky;top:0;z-index:2;display:flex;gap:.6rem;align-items:center;padding:calc(.4rem + env(safe-area-inset-top)) .8rem .4rem;background:var(--fondo);border-bottom:1px solid var(--linea)}
+header h1{flex:1;margin:0;font-size:1.05rem;color:var(--rosso)}
+header button{font-size:1.3rem;background:none;border:0;color:var(--rosso);padding:.3rem .5rem}
+#passo{font-size:.85rem;color:var(--tenue)}
+main{max-width:56rem;margin:auto;padding:.8rem 1rem}
+a{color:var(--verde)}
+.red{color:var(--rosso)}.teal{color:var(--verde)}.b{font-weight:700}.i{font-style:italic}.h{font-size:1.08em}.s{font-size:.85em}
+.c{text-align:center}.r{text-align:right}
+p{margin:.35em 0}
+img{display:block;max-width:100%;max-height:70vh;height:auto;margin:1rem auto}
+.riga{margin:0 0 .6rem}
+:root[data-lingua=due] .riga .la:not(:empty)+.it:not(:empty){border-left:2px solid var(--linea);padding-left:.7rem;margin-top:.4rem}
+@media (min-width:640px){:root[data-lingua=due] .riga{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}:root[data-lingua=due] .riga .it{border:0!important;padding:0!important;margin:0!important}}
+:root[data-lingua=la] .it,:root[data-lingua=it] .la{display:none}
+:root[data-lingua=la] .par .teal{display:none}
+.copertina{text-align:center}.copertina img{width:7rem;margin:.2rem auto;border-radius:.4rem}
+.copertina h2{font-style:italic;font-weight:400;font-size:2rem;line-height:1.1;margin:.2rem}
+.motto{letter-spacing:.18em;color:var(--rosso);font-size:.8rem}
+.giorno{text-align:center;border-block:1px solid var(--linea);padding:.5rem 0;margin:.8rem 0}
+.data{text-transform:capitalize;color:var(--tenue)}.festa{font-size:1.15em}.grado,.comm{font-size:.85em;color:var(--tenue)}
+.colore{display:inline-block;width:.8em;height:.8em;border-radius:50%;margin-right:.4em;border:1px solid var(--tenue);flex:none}
+.bianco{background:#fff}.rosso{background:#c1121f}.viola{background:#6b2d8b}.verde{background:#2e7d32}.nero{background:#000}.rosaceo{background:#e8849b}
+.grande{display:block;text-align:center;background:#ad1628;color:#fff;text-decoration:none;border-radius:.6rem;padding:.8rem;margin:.6rem 0;font-size:1.15em}
+.altri{text-align:center;font-size:.9em}
+nav{display:flex;justify-content:space-around;gap:.5rem;padding:1rem 0}
+.indice,.calendario{list-style:none;padding:0}
+.indice a{display:block;padding:.65rem 0;border-bottom:1px solid var(--linea);text-decoration:none}
+.calendario a{display:flex;gap:.6rem;align-items:baseline;padding:.45rem 0;border-bottom:1px solid var(--linea);color:inherit;text-decoration:none}
+.calendario small{display:block;color:var(--tenue);font-size:.8em}.num{width:2.4rem;flex:none;text-align:center}
+.domenica a{font-weight:700}.oggi a{background:rgba(173,22,40,.1)}
+.mesi{display:flex;justify-content:center;gap:1.5rem;align-items:center;font-size:1.4rem}.mesi input{font:inherit;font-size:1rem}
+.opzioni label{display:block;padding:.45rem 0}.opzioni select{font:inherit}
+fieldset{border:1px solid var(--linea)}
+footer{position:fixed;bottom:0;left:0;right:0;background:var(--fondo);border-top:1px solid var(--linea);padding:.5rem .8rem calc(.5rem + env(safe-area-inset-bottom))}
+.comandi{display:flex;gap:.6rem;max-width:40rem;margin:auto}
+.comandi button{font:inherit;font-size:1.1rem;border-radius:.6rem;border:1px solid #ad1628;padding:1rem;touch-action:manipulation}
+#indietro{background:none;color:var(--rosso)}#avanti{flex:1;background:#ad1628;color:#fff}
+#corona{display:flex;justify-content:center;gap:.4rem;margin-bottom:.5rem}
+#corona i{width:1.1rem;height:1.1rem;border-radius:50%;border:2px solid var(--rosso)}
+#corona .detto{background:var(--rosso)}#corona .ora{box-shadow:0 0 0 3px var(--linea)}
+:root[data-lingua=due] .riga .it:has(>p.c:only-child){border:0!important;padding:0!important;margin-top:0!important}
