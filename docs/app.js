@@ -32,11 +32,12 @@ const CAPITOLI = [['Frontespizio', 0], ['Preparazione spirituale', 10], ['Preghi
   ['Pange lingua', 454], ['Lodi Divine', 462], ['Fonti', 499], ['Crediti e licenze', 516]];
 const INDICE_CARTA = range(473, 495);   // indice con i numeri di pagina: non serve nell'app
 
-const blocco = i => {
-  const b = BLOCKS[i];
+// un numero indica il blocco intero; [blocco, da, a] solo alcune righe di una tabella
+const blocco = v => {
+  const [i, da, a] = [].concat(v), b = BLOCKS[i];
   if (!b || INDICE_CARTA.includes(i)) return '';
   if (b.p) return `<div class="par">${b.p}</div>`;
-  return `<div class="tab">${b.t.map(r => `<div class="riga"><div class="la" lang="la">${r[0] || ''}</div><div class="it">${r[1] || ''}</div></div>`).join('')}</div>`;
+  return `<div class="tab">${b.t.slice(da, a).map(r => `<div class="riga"><div class="la" lang="la">${r[0] || ''}</div><div class="it">${r[1] || ''}</div></div>`).join('')}</div>`;
 };
 const blocchi = l => l.map(blocco).join('');
 
@@ -63,18 +64,20 @@ function sequenza(d, tipo, voce) {
     agg('Salmo 90', [23]); agg('San Michele e San Benedetto', [26, 28, 29]); agg('Croce di San Zaccaria', range(32, 38));
   }
   if (!salta('introduttive')) agg('Preghiere introduttive', range(40, 55));
-  agg('Inizio del Rosario', range(57, 71).concat(73));
-  agg('Credo', [74, 75, 77, 78]); agg('Padre Nostro', [79]);
-  agg('Atto di fede', [81]); agg('Atto di speranza', [83]); agg('Atto di carità e Gloria', [84, 85]);
-  agg('Ricordati', [87, 88, 89, 90]); agg('Preghiera di San Bernardo', range(91, 112));
+  agg('Inizio del Rosario', range(57, 71).concat(73), { corona: -1 });
+  agg('Credo', [74, 75, 77, 78], { corona: 0 }); agg('Padre Nostro', [79], { corona: 1 });
+  agg('Atto di fede', [81], { corona: 2 }); agg('Atto di speranza', [[83, 0, 2]], { corona: 3 });
+  agg('Atto di carità', [[83, 2, 4]], { corona: 4 }); agg('Gloria', [84, 85], { corona: 5 });
+  agg('Ricordati', [87, 88, 89, 90], { corona: 6 }); agg('Preghiera di San Bernardo', range(91, 112), { corona: 6 });
   const m = MISTERI[tipo];
   m.v.forEach((v, n) => {
     const et = `${n + 1}ª decina`;
-    agg(`${et} · Mistero`, (n ? [] : m.testa).concat(v));
-    agg(`${et} · Padre Nostro`, [116]);
-    agg(`${et} · Ave Maria`, [118], { grani: 10 });
-    agg(`${et} · Gloria`, [120, 122]);
-    agg(`${et} · Riparazione e giaculatorie`, range(124, 152));
+    const pater = Corona.pater(n), ave = Corona.decina(n), gloria = ave + 10;
+    agg(`${et} · Mistero`, (n ? [] : m.testa).concat(v), { corona: pater });
+    agg(`${et} · Padre Nostro`, [116], { corona: pater });
+    agg(`${et} · Ave Maria`, [118], { grani: 10, corona: ave });
+    agg(`${et} · Gloria`, [120, 122], { corona: gloria });
+    agg(`${et} · Riparazione e giaculatorie`, range(124, 152), { corona: gloria });
   });
   agg('Magnificat', range(206, 210));
   if (!salta('lauretane')) agg('Litanie Lauretane', range(221, 232));
@@ -112,7 +115,7 @@ function tinta(voce) {
   document.documentElement.style.setProperty('--liturgico', c);
 }
 
-function testata(t, p = '') { $('#titolo').textContent = t; $('#passo').textContent = p; piede.hidden = true; piede.innerHTML = ''; }
+function testata(t, p = '') { $('#titolo').textContent = t; $('#passo').textContent = p; piede.hidden = true; piede.innerHTML = ''; document.body.style.paddingBottom = ''; }
 
 async function inizio() {
   testata('Rosarium');
@@ -145,9 +148,9 @@ async function recita(data, tipo, i) {
   window.scrollTo(0, 0); ricorda(); acceso(true);
   const vai = n => location.replace(`#recita/${data}/${tipo}/${n}`);
   piede.hidden = false;
-  piede.innerHTML = `${p.grani ? '<div id="corona"></div>' : ''}<div class="comandi"><button id="indietro">‹ Indietro</button><button id="avanti"></button></div><button id="daccapo">Ricomincia da capo</button>`;
+  piede.innerHTML = `${p.corona !== undefined ? '<div id="corona"></div>' : ''}<div class="comandi"><button id="indietro">‹ Indietro</button><button id="avanti"></button></div><button id="daccapo">Ricomincia da capo</button>`;
   const disegna = () => {
-    if (p.grani) $('#corona').innerHTML = range(1, p.grani).map(n => `<i class="${n <= grano ? 'detto' : n === grano + 1 ? 'ora' : ''}"></i>`).join('');
+    if (p.corona !== undefined) $('#corona').innerHTML = Corona.disegna(p.corona + (p.grani ? grano : 0));
     $('#avanti').textContent = p.grani && grano < p.grani ? `Ave ${grano + 1} di ${p.grani}` : i === seq.length - 1 ? 'Fine' : 'Avanti ›';
   };
   $('#daccapo').onclick = e => {
@@ -169,6 +172,7 @@ async function recita(data, tipo, i) {
     if (i === seq.length - 1) { try { localStorage.removeItem('ripresa'); } catch {} location.hash = ''; } else vai(i + 1);
   };
   disegna();
+  document.body.style.paddingBottom = `${piede.offsetHeight + 24}px`;   // il testo non finisce sotto la corona
 }
 
 function libretto(n) {

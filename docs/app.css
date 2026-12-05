@@ -40,8 +40,11 @@ footer{position:fixed;bottom:0;left:0;right:0;background:var(--fondo);border-top
 .comandi{display:flex;gap:.6rem;max-width:40rem;margin:auto}
 .comandi button{font:inherit;font-size:1.1rem;border-radius:.6rem;border:1px solid #ad1628;padding:1rem;touch-action:manipulation}
 #indietro{background:none;color:var(--rosso)}#avanti{flex:1;background:#ad1628;color:#fff}
-#corona{display:flex;justify-content:center;gap:.4rem;margin-bottom:.5rem}
-#corona i{width:1.1rem;height:1.1rem;border-radius:50%;border:2px solid var(--rosso)}
-#corona .detto{background:var(--rosso)}#corona .ora{box-shadow:0 0 0 3px var(--linea)}
+#corona{margin-bottom:.4rem}
+#corona svg{display:block;width:100%;max-width:26rem;max-height:26vh;margin:auto;overflow:visible}
+#corona .filo{fill:none;stroke:var(--linea);stroke-width:1.2}
+#corona circle,#corona path:not(.filo){fill:var(--fondo);stroke:var(--tenue);stroke-width:1.4;transition:fill .25s,r .25s}
+#corona .detto{fill:var(--rosso)!important;stroke:var(--rosso)!important}
+#corona .ora{fill:#ffc928!important;stroke:#b57f00!important;filter:drop-shadow(0 0 5px #ffb300) drop-shadow(0 0 3px #ffb300)}
 :root[data-lingua=due] .riga .it:has(>p.c:only-child){border:0!important;padding:0!important;margin-top:0!important}
 #daccapo{display:block;margin:.4rem auto 0;font:inherit;font-size:.85rem;background:none;border:0;color:var(--tenue);text-decoration:underline;padding:.3rem 1rem}
