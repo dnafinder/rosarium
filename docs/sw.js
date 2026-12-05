@@ -1,5 +1,5 @@
 // Cambiare VERSIONE a ogni pubblicazione, per aggiornare i telefoni.
-const VERSIONE = 'rosarium-2';
+const VERSIONE = 'rosarium-3';
 importScripts('images.js');
 const FILE = ['./', 'index.html', 'app.css', 'app.js', 'liturgia.js', 'data.js', 'images.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png',
   ...IMAGES, ...Array.from({ length: 35 }, (_, i) => `cal/${2026 + i}.json`)];
