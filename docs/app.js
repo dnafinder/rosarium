@@ -144,7 +144,7 @@ async function recita(data, tipo, i) {
     if (p.grani && grano > 0) { grano--; ricorda(); disegna(); } else if (i) vai(i - 1); else location.hash = '';
   };
   $('#avanti').onclick = () => {
-    if (p.grani && grano < p.grani) { grano++; ricorda(); disegna(); vibra(grano === p.grani ? [80, 80, 80] : 30); return; }
+    if (p.grani && grano < p.grani) { grano++; ricorda(); disegna(); vibra(grano === p.grani ? [300, 150, 300] : 100); return; }
     if (i === seq.length - 1) { try { localStorage.removeItem('ripresa'); } catch {} location.hash = ''; } else vai(i + 1);
   };
   disegna();
@@ -192,6 +192,8 @@ function opzioni() {
     <label>Grandezza del testo ${sel('corpo', [[0.9, 'Piccolo'], [1, 'Normale'], [1.2, 'Grande'], [1.45, 'Molto grande']])}</label>
     <label>Tema ${sel('tema', [['auto', 'Come il telefono'], ['chiaro', 'Chiaro'], ['notte', 'Notte']])}</label>
     <label><input type="checkbox" id="vibra" ${OPZ.vibra ? 'checked' : ''}> Vibrazione ai grani</label>
+    <button type="button" id="prova">Prova la vibrazione</button>
+    <p class="grado" id="esito"></p>
     <fieldset><legend>Parti da includere nella recita</legend>
     ${Object.entries(FACOLTATIVE).map(([k, n]) => `<label><input type="checkbox" data-parte="${k}" ${OPZ.salta.includes(k) ? '' : 'checked'}> ${n}</label>`).join('')}</fieldset></form>`;
   main.querySelector('form').onchange = () => {
@@ -199,6 +201,11 @@ function opzioni() {
     OPZ.vibra = $('#vibra').checked;
     OPZ.salta = [...main.querySelectorAll('[data-parte]')].filter(c => !c.checked).map(c => c.dataset.parte);
     salva('opzioni', OPZ); applica();
+  };
+  $('#prova').onclick = () => {
+    const ok = navigator.vibrate ? navigator.vibrate([300, 150, 300]) : false;
+    $('#esito').textContent = ok ? 'Comando inviato. Se non senti nulla, controlla le impostazioni di vibrazione del telefono e il risparmio energetico.'
+      : 'Questo browser non permette la vibrazione.';
   };
 }
 
