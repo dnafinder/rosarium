@@ -1,133 +1,133 @@
 # 📿 Rosarium
 
-**English** · [Italiano](README.it.md) · [Français](README.fr.md) · [Español](README.es.md) · [Deutsch](README.de.md)
+**Italiano** · [English](README.en.md) · [Français](README.fr.md) · [Español](README.es.md) · [Deutsch](README.de.md)
 
-[![Open the app](https://img.shields.io/badge/Open%20the%20app-Rosarium-ad1628)](https://dnafinder.github.io/rosarium/)
+[![Apri l'app](https://img.shields.io/badge/Apri%20l%27app-Rosarium-ad1628)](https://dnafinder.github.io/rosarium/)
 
-## 📖 Overview
+## 📖 Panoramica
 
-Rosarium is an installable web app that guides the recitation of the Holy Rosary in Latin and Italian. It is built on the booklet *Ad Jesum per Mariam* by Giuseppe Cardillo and follows the pre-conciliar tradition: texts and indulgences are reproduced as they appear in the booklet.
+Rosarium è una web app installabile che guida la recita del Santo Rosario in latino e in italiano. Nasce dal libretto *Ad Jesum per Mariam* di Giuseppe Cardillo ed è fedele alla tradizione preconciliare: testi e indulgenze sono riportati come nel libretto.
 
-The interface is in Italian. The app works in the browser, can be added to the phone's home screen and runs offline after the first visit.
+L'interfaccia è in italiano. L'app funziona nel browser, si può aggiungere alla schermata principale del telefono e, dopo la prima visita, va anche senza rete.
 
-## ✨ Features
+## ✨ Funzioni
 
-- Screen-by-screen guide through the whole recitation, from the spiritual preparation to the closing prayers.
-- On-screen rosary that lights up the bead of the current prayer. Larger beads are rosebuds; the five decades use the colours of Fulton Sheen's World Mission Rosary (1951): green, red, white, blue, yellow.
-- Mysteries, closing antiphon and Marian additions chosen automatically from the date.
-- Liturgical calendar from 2026 to 2060 (*Divino Afflatu*, 1954), with feast, rank, colour and commemorations. The top band of the app takes the colour of the day.
-- Full booklet, browsable by chapter.
-- Resume where you left off, or start again.
-- Latin and Italian, Latin only or Italian only; four text sizes; light and night themes.
-- Optional parts of the recitation can be switched off.
-- The screen stays on during the recitation, where the browser allows it.
+- Guida schermata per schermata, dalla preparazione spirituale alle preghiere conclusive.
+- Corona sullo schermo che accende il grano della preghiera in corso. I grani maggiori sono boccioli di rosa; le cinque decine hanno i colori del Rosario missionario di Fulton Sheen (1951): verde, rosso, bianco, blu, giallo.
+- Misteri, antifona finale e aggiunte mariane scelti in base alla data.
+- Calendario liturgico dal 2026 al 2060 (*Divino Afflatu*, 1954), con festa, grado, colore e commemorazioni. La fascia in cima all'app prende il colore del giorno.
+- Libretto completo, sfogliabile per capitoli.
+- Ripresa dal punto interrotto, oppure da capo.
+- Latino e italiano, solo latino o solo italiano; quattro grandezze del testo; tema chiaro e notte.
+- Le parti facoltative si possono escludere.
+- Lo schermo resta acceso durante la recita, se il browser lo consente.
 
-## 🧭 Selection Logic
+## 🧭 Regole di scelta
 
-**Mysteries**
+**Misteri**
 
-| Day | Mysteries |
+| Giorno | Misteri |
 | --- | --- |
-| Monday, Thursday | Joyful |
-| Tuesday, Friday | Sorrowful |
-| Wednesday, Saturday | Glorious |
-| Sunday, in Advent and from Christmas until Septuagesima | Joyful |
-| Sunday, from Septuagesima until Easter | Sorrowful |
-| Sunday, rest of the year | Glorious |
-| Holy Thursday, Good Friday, Holy Saturday | Sorrowful |
+| Lunedì, giovedì | Gaudiosi |
+| Martedì, venerdì | Dolorosi |
+| Mercoledì, sabato | Gloriosi |
+| Domenica, in Avvento e da Natale a Settuagesima | Gaudiosi |
+| Domenica, da Settuagesima a Pasqua | Dolorosi |
+| Domenica, nel resto dell’anno | Gloriosi |
+| Giovedì, Venerdì e Sabato Santo | Dolorosi |
 
-**Final Marian antiphon**
+**Antifona mariana finale**
 
-| Period | Block |
+| Periodo | Blocco |
 | --- | --- |
-| From the eve of the first Sunday of Advent to 24 December | Advent |
-| From 25 December to 1 February | Christmas |
-| From 2 February to Holy Wednesday | Purification |
-| Sacred Triduum | None |
-| From Easter Sunday for 55 days | Eastertide |
-| Rest of the year | After Pentecost |
+| Dalla vigilia della I domenica d’Avvento al 24 dicembre | Avvento |
+| Dal 25 dicembre al 1º febbraio | Natale |
+| Dal 2 febbraio al Mercoledì Santo | Purificazione |
+| Triduo Sacro | Nessuna |
+| Dalla domenica di Pasqua, per 55 giorni | Tempo pasquale |
+| Resto dell’anno | Dopo Pentecoste |
 
-**Marian feasts.** The prayers for the feasts of the Blessed Virgin are added on the days marked as Marian in the calendar (the Saturday office of Our Lady excluded) and always on 8 May (Our Lady of Pompeii).
+**Feste mariane.** Le preghiere per le feste della Beata Vergine si aggiungono nei giorni che il calendario segna come mariani (escluso l'ufficio di Santa Maria in sabato) e sempre l'8 maggio (Madonna di Pompei).
 
-## 📲 Installation
+## 📲 Installazione
 
-1. Open <https://dnafinder.github.io/rosarium/> on your phone.
-2. In the browser menu choose *Add to Home screen* or *Install app*.
+1. Apri <https://dnafinder.github.io/rosarium/> sul telefono.
+2. Nel menu del browser scegli *Aggiungi a schermata Home* o *Installa app*.
 
-After an update, close and reopen the app. Twice, if the old version is still showing.
+Dopo un aggiornamento chiudi e riapri l'app. Due volte, se compare ancora la versione vecchia.
 
-## ⚙️ Requirements
+## ⚙️ Requisiti
 
-**To use the app:** a recent web browser. No account, no server-side code. Settings and the resume point are stored only on the device.
+**Per usare l'app** basta un browser recente: nessun account, nessun programma sul server. Opzioni e punto di ripresa restano sul dispositivo.
 
-**To rebuild the data** (optional):
+**Per rigenerare i dati** (facoltativo):
 
-- Python 3 with `python-docx`, `lxml` and `Pillow`;
-- the source DOCX of the booklet, which is not part of this repository.
+- Python 3 con `python-docx`, `lxml` e `Pillow`;
+- il DOCX originale del libretto, che non è nel repository.
 
-## 🚀 Usage
+## 🚀 Uso
 
-On the home screen tap *Inizia il Rosario*, then *Avanti* to move on; during a decade each tap counts one *Ave*. *Calendario* opens any day between 2026 and 2060.
+Nella schermata iniziale tocca *Inizia il Rosario*, poi *Avanti*; durante la decina ogni tocco conta un'*Ave*. *Calendario* apre qualsiasi giorno dal 2026 al 2060.
 
-To try the app locally:
+Per provare l’app sul computer:
 
 ```bash
 python3 -m http.server -d docs 8000
 ```
 
-then open <http://localhost:8000/>.
+<http://localhost:8000/>
 
-To extract texts and images again from the DOCX:
+Per estrarre di nuovo testi e immagini dal DOCX:
 
 ```bash
 python3 strumenti/estrai.py path/to/Ad_Jesum_per_Mariam.docx
 ```
 
-To rebuild the calendar:
+Per rigenerare il calendario:
 
-1. In GitHub, *Actions* → *Calendario liturgico* → *Run workflow*, choosing the years.
+1. In GitHub, *Actions* → *Calendario liturgico* → *Run workflow*, scegliendo gli anni.
 2. `python3 strumenti/converti.py`
-3. Copy `calendario/*.json` into `docs/cal/`.
+3. Copia `calendario/*.json` in `docs/cal/`.
 
-The app caches the years 2026–2060. A different range also requires changes to `docs/sw.js` and `docs/app.js`.
+L'app memorizza gli anni 2026–2060. Per un intervallo diverso vanno modificati anche `docs/sw.js` e `docs/app.js`.
 
-**Repository layout**
+**Struttura del repository**
 
-| Path | Content |
+| Percorso | Contenuto |
 | --- | --- |
-| `docs/` | The published app (GitHub Pages) |
-| `calendario/` | Generated calendar, raw and JSON |
-| `strumenti/` | Text extraction and calendar conversion |
-| `.github/workflows/` | Calendar generation, run by hand |
+| `docs/` | L’app pubblicata (GitHub Pages) |
+| `calendario/` | Calendario generato, grezzo e JSON |
+| `strumenti/` | Estrazione dei testi e conversione del calendario |
+| `.github/workflows/` | Generazione del calendario, avviata a mano |
 
-## 📝 Notes
+## 📝 Note
 
-- The calendar is the universal one: it has no local or Dominican propers. It has been spot-checked, not collated line by line against a printed *Ordo*. Feast names are in Latin.
-- It includes the Queenship of Mary, instituted in October 1954.
-- When publishing a change, bump `VERSIONE` in `docs/sw.js`, otherwise installed phones keep the cached files.
-- The booklet's paper index is not shown in the app.
+- Il calendario è quello universale, senza propri locali o domenicani. È stato controllato a campione, non confrontato riga per riga con un *Ordo* stampato. I nomi delle feste sono in latino.
+- Comprende la festa di Maria Regina, istituita nell'ottobre 1954.
+- A ogni pubblicazione va aggiornata `VERSIONE` in `docs/sw.js`, altrimenti i telefoni tengono i file vecchi.
+- L'indice del libretto cartaceo non compare nell'app.
 
-## 📚 Citation
+## 📚 Citazione
 
 Cardillo, G. (2026). *Rosarium: Ad Jesum per Mariam* [Web app]. GitHub. <https://github.com/dnafinder/rosarium>
 
-## 👤 Author
+## 👤 Autore
 
 **Giuseppe Cardillo**  
 GitHub: [dnafinder](https://github.com/dnafinder)
 
-## ⚖️ License
+## ⚖️ Licenza
 
-The app code and Giuseppe Cardillo's original material (arrangement and layout of the booklet, his translations of Ephesians and Psalm 90, his photographs) are released under [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International](https://creativecommons.org/licenses/by-nc-nd/4.0/) (CC BY-NC-ND 4.0). Anyone may use and share them, provided that they:
+Il codice dell'app e il materiale originale di Giuseppe Cardillo (ordinamento e impaginazione del libretto, traduzioni di Efesini e del Salmo 90, fotografie) sono distribuiti con licenza [Creative Commons Attribuzione - Non commerciale - Non opere derivate 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) (CC BY-NC-ND 4.0). Chiunque può usarli e condividerli, a queste condizioni:
 
-- credit **Giuseppe Cardillo**, with a link to this repository;
-- do not use them for commercial purposes;
-- do not distribute modified versions.
+- citare **Giuseppe Cardillo**, con il collegamento a questo repository;
+- nessun uso commerciale;
+- nessuna distribuzione di versioni modificate.
 
-Not covered by this licence:
+Restano fuori da questa licenza:
 
-- **Calendar:** generated with [Divinum Officium](https://github.com/DivinumOfficium/divinum-officium), MIT License ([copy included](calendario/LICENSE-DivinumOfficium)).
-- **Third-party texts and images:** sources, authors and licences are listed in the booklet, chapters *Fonti* and *Crediti e licenze*. Public domain works remain in the public domain; images under Creative Commons licences (CC BY-SA 4.0, CC BY-SA 3.0 AT, CC BY 2.5) keep their own terms.
+- **Calendario:** generato con [Divinum Officium](https://github.com/DivinumOfficium/divinum-officium), MIT ([copia inclusa](calendario/LICENSE-DivinumOfficium)).
+- **Testi e immagini di terzi:** fonti, autori e licenze sono nel libretto, capitoli *Fonti* e *Crediti e licenze*. Le opere di pubblico dominio restano tali; le immagini con licenza Creative Commons (CC BY-SA 4.0, CC BY-SA 3.0 AT, CC BY 2.5) conservano le proprie condizioni.
 
 ---
 
