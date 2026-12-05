@@ -3,7 +3,7 @@
 @media (prefers-color-scheme:dark){:root[data-tema=auto]{--fondo:#12100f;--testo:#e8e0d4;--rosso:#ff7a83;--verde:#5ccdbf;--tenue:#a39a90;--linea:#332e2a;color-scheme:dark}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--fondo);color:var(--testo);font:calc(1.08rem*var(--scala))/1.45 "Times New Roman",Tinos,"Liberation Serif",serif;padding-bottom:12rem}
-header{position:sticky;top:0;z-index:2;display:flex;gap:.6rem;align-items:center;padding:calc(.4rem + env(safe-area-inset-top)) .8rem .4rem;background:var(--fondo);border-bottom:1px solid var(--linea)}
+header{position:sticky;top:0;z-index:2;display:flex;gap:.6rem;align-items:center;padding:calc(.4rem + env(safe-area-inset-top)) .8rem .4rem;background:var(--fondo);border-bottom:3px solid var(--liturgico,var(--linea))}
 header h1{flex:1;margin:0;font-size:1.05rem;color:var(--rosso)}
 header button{font-size:1.3rem;background:none;border:0;color:var(--rosso);padding:.3rem .5rem}
 #passo{font-size:.85rem;color:var(--tenue)}

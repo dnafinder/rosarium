@@ -104,11 +104,20 @@ async function acceso(si) {
 }
 document.addEventListener('visibilitychange', () => { if (!document.hidden && location.hash.startsWith('#recita')) acceso(true); });
 
+// la fascia in cima segue il colore liturgico del giorno
+const TINTE = { bianco: '#f4efe2', rosso: '#c1121f', viola: '#5b2478', verde: '#256b2a', nero: '#000000', rosaceo: '#e8849b' };
+function tinta(voce) {
+  const c = TINTE[voce?.[2]] || TINTE.bianco;
+  $('meta[name=theme-color]').content = c;
+  document.documentElement.style.setProperty('--liturgico', c);
+}
+
 function testata(t, p = '') { $('#titolo').textContent = t; $('#passo').textContent = p; piede.hidden = true; piede.innerHTML = ''; }
 
 async function inizio() {
   testata('Rosarium');
   const d = oggi(), v = await voceDi(d), tipo = Lit.misteri(d), a = Lit.antifona(d), r = leggi('ripresa', null);
+  tinta(v);
   main.innerHTML = `
   <div class="copertina"><img src="img/01.jpg" alt=""><p class="motto">FIDES · SPES · CARITAS</p><h2>Ad Jesum<br>per Mariam</h2></div>
   <section class="giorno"><p class="data">${lunga(d)}</p>
@@ -125,7 +134,8 @@ async function inizio() {
 
 let grano = 0, ultimo = '';
 async function recita(data, tipo, i) {
-  const d = daIso(data), seq = sequenza(d, tipo, await voceDi(d));
+  const d = daIso(data), voce = await voceDi(d), seq = sequenza(d, tipo, voce);
+  tinta(voce);
   i = Math.max(0, Math.min(+i, seq.length - 1));
   const p = seq[i], id = `${data}/${tipo}/${i}`;
   if (id !== ultimo) { const r = leggi('ripresa', {}); grano = (r.data === data && r.tipo === tipo && r.i === i) ? r.grano || 0 : 0; ultimo = id; }
@@ -214,6 +224,7 @@ function opzioni() {
 function rotta() {
   const [v, ...a] = location.hash.slice(1).split('/');
   if (v !== 'recita') acceso(false);
+  if (v && v !== 'recita') voceDi(oggi()).then(tinta);
   ({ recita, libretto, calendario, opzioni }[v] || inizio)(...a);
 }
 $('#home').onclick = () => location.hash = '';
