@@ -1,0 +1,3516 @@
+Content-Type: text/calendar; charset=utf-8
+Content-Disposition: attachment; filename="Divino Afflatu - 1954 - 2037.ics"
+
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//divinumofficium.com//
+CALSCALE:GREGORIAN
+SOURCE:https://divinumofficium.com/cgi-bin/horas/kalendar.pl
+BEGIN:VEVENT
+UID:01-01-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370101
+SUMMARY:In Circumcisione Domini (dx II. cl.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=01-01-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:01-02-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370102
+SUMMARY:In Octava S. Stephani Protomartyris (splx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=01-02-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:01-03-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370103
+SUMMARY:In Octava S. Joannis Ap. et Evang. (splx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=01-03-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:01-04-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370104
+SUMMARY:Sanctissimi Nominis Jesu (dx II. cl.)
+DESCRIPTION:Commemoratio ad Laudes & Matutinum: In Octava Ss. Innocentium 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio ad Laudes & Matu
+ tinum:</FONT><I><FONT COLOR="red"> In Octava Ss. Innocentium</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=01-04-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:01-05-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370105
+SUMMARY:In Vigilia Epiphaniæ (sdx Vigilia II. cl.)
+DESCRIPTION:Commemoratio: S. Telesphori P. et M. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> S. Telesphori Papæ et Martyris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=01-05-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:01-06-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370106
+SUMMARY:In Epiphania Domini (dx I. cl.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=01-06-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:01-07-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370107
+SUMMARY:II die infra Octavam Epiphaniæ (sdx II. ordinis)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=01-07-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:01-08-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370108
+SUMMARY:III die infra Octavam Epiphaniæ (sdx II. ordinis)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=01-08-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:01-09-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370109
+SUMMARY:IV die infra Octavam Epiphaniæ (sdx II. ordinis)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=01-09-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:01-10-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370110
+SUMMARY:V die infra Octavam Epiphaniæ (sdx II. ordinis)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=01-10-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:01-11-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370111
+SUMMARY:Sanctæ Familiæ Jesu Mariæ Joseph (dxm)
+DESCRIPTION:Commemoratio: VI die infra Octavam Epiphaniæ  & S. Hygini P. et M.
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > Sexta die infra Octavam Epiphaniæ</FONT></I>  <I><FONT SIZE='-1' >&amp;<
+ /FONT><FONT COLOR="red"> S. Hygini Papæ et Martyris</FONT></I>
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=01-11-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:01-12-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370112
+SUMMARY:Septima die infra Octavam Epiphaniæ (sdx II. ordinis)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=01-12-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:01-13-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370113
+SUMMARY:In Octava Epiphaniæ (dxm II. ordinis)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=01-13-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:01-14-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370114
+SUMMARY:S. Hilarii Ep. Conf. Eccl. Doct. (dx)
+DESCRIPTION:Commemoratio: S. Felicis Presbyteri et M. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> S. Felicis Presbyteri et Martyris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=01-14-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:01-15-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370115
+SUMMARY:S. Pauli Primi Eremitæ et Conf. (dx)
+DESCRIPTION:Commemoratio: S. Mauri Abb. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > S. Mauri Abbatis</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=01-15-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:01-16-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370116
+SUMMARY:S. Marcelli P. et M. (sdx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=01-16-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:01-17-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370117
+SUMMARY:S. Antonii Abb. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=01-17-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:01-18-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370118
+SUMMARY:Dominica II post Epiphaniam (sdx Dom. min.)
+DESCRIPTION:Commemoratio: Cathedræ S. Petri Romæ  & S. Priscæ Vir. et M.
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > Cathedræ S. Petri Romæ</FONT></I>  <I><FONT SIZE='-1' >&amp;</FONT><FONT
+  COLOR="red"> S. Priscæ Virginis et Martyris</FONT></I>
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=01-18-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:01-19-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370119
+SUMMARY:Ss. Marii, Marthæ, Audifacis, et Abachum Mm. (splx)
+DESCRIPTION:Commemoratio: S. Canuti Regis et Mm. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> S. Canuti Regis et Martyrum</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=01-19-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:01-20-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370120
+SUMMARY:Ss. Fabiani et Sebastiani Mm. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=01-20-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:01-21-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370121
+SUMMARY:S. Agnetis Vir. et M. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=01-21-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:01-22-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370122
+SUMMARY:Ss. Vincentii et Anastasii Mm. (sdx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=01-22-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:01-23-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370123
+SUMMARY:S. Raymundi de Peñafort Conf. (sdx)
+DESCRIPTION:Commemoratio: S. Emerentianæ Vir. et M. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> S. Emerentianæ Virginis et Martyris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=01-23-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:01-24-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370124
+SUMMARY:S. Timothei Ep. et M. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=01-24-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:01-25-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370125
+SUMMARY:Dominica III Post Epiphaniam (sdx Dom. min.)
+DESCRIPTION:Commemoratio: In Conversione S. Pauli Ap. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > In Conversione S. Pauli Apostoli</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=01-25-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:01-26-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370126
+SUMMARY:S. Polycarpi Ep. et M. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=01-26-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:01-27-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370127
+SUMMARY:S. Joannis Chrysostomi Ep. Conf. et Eccl. Doct. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=01-27-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:01-28-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370128
+SUMMARY:S. Petri Nolasci Conf. (dx)
+DESCRIPTION:Commemoratio: S. Agnetis Vir. et M. secundo 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> S. Agnetis Virginis et Martyris secundo</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=01-28-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:01-29-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370129
+SUMMARY:S. Francisci Salesii Ep. Conf. et Eccl. Doct. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=01-29-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:01-30-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370130
+SUMMARY:S. Martinæ Vir. et M. (sdx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=01-30-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:01-31-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370131
+SUMMARY:Dominica IV Post Epiphaniam (sdx Dominica anticipata)
+DESCRIPTION:Commemoratio: S. Joannis Bosco Conf. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > S. Joannis Bosco Confessoris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=01-31-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:02-01-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370201
+SUMMARY:Dominica in Septuagesima (sdx Dominica II. cl.)
+DESCRIPTION:Commemoratio: S. Ignatii Ep. et M. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> S. Ignatii Episcopi et Martyris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=02-01-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:02-02-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370202
+SUMMARY:In Purificatione B.M.V. (dx II. cl.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=02-02-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:02-03-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370203
+SUMMARY:S. Blasii Ep. et M. (splx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=02-03-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:02-04-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370204
+SUMMARY:S. Andreæ Corsini Ep. et Conf. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=02-04-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:02-05-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370205
+SUMMARY:S. Agathæ Vir. et M. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=02-05-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:02-06-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370206
+SUMMARY:S. Titi Ep. et Conf. (dx)
+DESCRIPTION:Commemoratio: S. Dorotheæ Vir. et M. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> S. Dorotheæ Virginis et Martyris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=02-06-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:02-07-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370207
+SUMMARY:S. Romualdi Abb. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=02-07-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:02-08-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370208
+SUMMARY:Dominica in Sexagesima (sdx Dominica II. cl.)
+DESCRIPTION:Commemoratio: S. Joannis de Matha Conf. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > S. Joannis de Matha Confessoris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=02-08-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:02-09-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370209
+SUMMARY:S. Cyrilli Episc. Alexandrini Conf. et Eccl. Doct. (dx)
+DESCRIPTION:Commemoratio: S. Apolloniæ Vir. et M. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> S. Apolloniæ Virginis et Martyris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=02-09-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:02-10-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370210
+SUMMARY:S. Scholasticæ Vir. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=02-10-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:02-11-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370211
+SUMMARY:In Apparitione B.M.V. Immaculatæ (dxm)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=02-11-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:02-12-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370212
+SUMMARY:Ss. Septem Fundatorum Ordinis Servorum B. M. V. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=02-12-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:02-13-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370213
+SUMMARY:Feria VI infra Hebd. Sexagesimæ (Feria)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=02-13-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:02-14-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370214
+SUMMARY:Sanctæ Mariæ Sabbato (splx)
+DESCRIPTION:Commemoratio: S. Valentini Presbyteri et M. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> S. Valentini Presbyteri et Martyris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=02-14-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:02-15-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370215
+SUMMARY:Dominica in Quinquagesima (sdx Dominica II. cl.)
+DESCRIPTION:Commemoratio: SS. Faustini et Jovitæ 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > SS. Faustini et Jovitæ</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=02-15-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:02-16-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370216
+SUMMARY:Feria II infra Hebd. Quinquagesimæ (Feria)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=02-16-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:02-17-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370217
+SUMMARY:Feria III infra Hebd. Quinquagesimæ (Feria)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=02-17-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:02-18-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370218
+SUMMARY:Feria IV Cinerum (Fer. priv.)
+DESCRIPTION:Commemoratio: S. Simeonis Ep. et M. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> S. Simeonis Episcopi et Martyris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=02-18-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:02-19-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370219
+SUMMARY:Feria V post Cineres (Fer. maj.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=02-19-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:02-20-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370220
+SUMMARY:Feria VI post Cineres (Fer. maj.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=02-20-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:02-21-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370221
+SUMMARY:Sabbato post Cineres (Fer. maj.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=02-21-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:02-22-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370222
+SUMMARY:Dominica I in Quad. (sdx Dominica I. cl.)
+DESCRIPTION:Commemoratio: In Cathedra S. Petri Ap. Antiochiæ 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > In Cathedra S. Petri Apostoli Antiochiæ</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=02-22-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:02-23-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370223
+SUMMARY:S. Petri Damiani Ep. Conf. et Eccl. Doct. (dx)
+DESCRIPTION:Commemoratio: Feria II infra Hebd I in Quadr  & In Vigilia S. Matthiæ Ap.
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > Feria Secunda infra Hebd I in Quadr</FONT></I>  <I><FONT SIZE='-1' >&amp
+ ;</FONT><FONT COLOR="purple"> In Vigilia S. Matthiæ Ap.</FONT></I>
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=02-23-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:02-24-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370224
+SUMMARY:S. Matthiæ Ap. (dx II. cl.)
+DESCRIPTION:Commemoratio: Feria III infra Hebd I in Quadr 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > Feria Tertia infra Hebd I in Quadr</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=02-24-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:02-25-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370225
+SUMMARY:Feria IV Quattuor Temporum Quad. (Fer. maj.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=02-25-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:02-26-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370226
+SUMMARY:Feria V infra Hebd. I in Quad. (Fer. maj.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=02-26-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:02-27-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370227
+SUMMARY:S. Gabrielis a Vir. Perdolente Conf. (dx)
+DESCRIPTION:Commemoratio: Feria VI Quattuor Temporum Quad. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="purple"> Feria Sexta Quattuor Temporum Quadragesimæ</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=02-27-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:02-28-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370228
+SUMMARY:Sabbato Quattuor Temporum Quad. (Fer. maj.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=02-28-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:03-01-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370301
+SUMMARY:Dominica II in Quad. (sdx Dominica I. cl.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=03-01-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:03-02-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370302
+SUMMARY:Feria II infra Hebd. II in Quad. (Fer. maj.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=03-02-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:03-03-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370303
+SUMMARY:Feria III infra Hebd. II in Quad. (Fer. maj.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=03-03-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:03-04-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370304
+SUMMARY:S. Casimiri Conf. (sdx)
+DESCRIPTION:Commemoratio: Feria IV infra Hebd II in Quadr  & S. Lucii I P. et M.
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > Feria Quarta infra Hebd II in Quadr</FONT></I>  <I><FONT SIZE='-1' >&amp
+ ;</FONT><FONT COLOR="red"> S. Lucii I Papæ et Martyris</FONT></I>
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=03-04-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:03-05-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370305
+SUMMARY:Feria V infra Hebd. II in Quad. (Fer. maj.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=03-05-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:03-06-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370306
+SUMMARY:Ss. Perpetuæ et Felicitatis Mm. (dx)
+DESCRIPTION:Commemoratio: Feria VI infra Hebd II in Quadr 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > Feria Sexta infra Hebd II in Quadr</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=03-06-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:03-07-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370307
+SUMMARY:S. Thomæ de Aquino Conf. et Eccl. Doct. (dx)
+DESCRIPTION:Commemoratio: Sabbato infra Hebd II in Quadr 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > Sabbato infra Hebd II in Quadr</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=03-07-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:03-08-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370308
+SUMMARY:Dominica III in Quad. (sdx Dominica I. cl.)
+DESCRIPTION:Commemoratio: S. Joannis de Deo Conf. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > S. Joannis de Deo Confessoris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=03-08-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:03-09-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370309
+SUMMARY:S. Franciscæ Romanæ Vid. (dx)
+DESCRIPTION:Commemoratio: Feria II infra Hebd III in Quadr 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > Feria Secunda infra Hebd III in Quadr</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=03-09-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:03-10-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370310
+SUMMARY:Ss. Quadraginta Mm. (sdx)
+DESCRIPTION:Commemoratio: Feria III infra Hebd III in Quadr 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > Feria Tertia infra Hebd III in Quadr</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=03-10-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:03-11-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370311
+SUMMARY:Feria IV infra Hebd. III in Quad. (Fer. maj.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=03-11-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:03-12-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370312
+SUMMARY:S. Gregorii P. Conf. et Eccl. Doct. (dx)
+DESCRIPTION:Commemoratio: Feria V infra Hebd III in Quadr 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > Feria Quinta infra Hebd III in Quadr</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=03-12-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:03-13-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370313
+SUMMARY:Feria VI infra Hebd. III in Quad. (Fer. maj.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=03-13-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:03-14-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370314
+SUMMARY:Sabbato infra Hebd. III in Quad. (Fer. maj.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=03-14-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:03-15-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370315
+SUMMARY:Dominica IV in Quad. (sdx Dominica I. cl.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=03-15-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:03-16-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370316
+SUMMARY:Feria II infra Hebd. IV in Quad. (Fer. maj.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=03-16-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:03-17-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370317
+SUMMARY:S. Patricii Ep. et Conf. (dx)
+DESCRIPTION:Commemoratio: Feria III infra Hebd IV in Quadr 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > Feria Tertia infra Hebd IV in Quadr</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=03-17-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:03-18-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370318
+SUMMARY:S. Cyrilli Ep. Hierosolymitani Conf. et Eccl. Doct. (dx)
+DESCRIPTION:Commemoratio: Feria IV infra Hebd IV in Quadr 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > Feria Quarta infra Hebd IV in Quadr</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=03-18-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:03-19-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370319
+SUMMARY:S. Joseph Sponsi B.M.V. Conf. (dx I. cl.)
+DESCRIPTION:Commemoratio: Feria V infra Hebd IV in Quadr 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > Feria Quinta infra Hebd IV in Quadr</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=03-19-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:03-20-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370320
+SUMMARY:Feria VI infra Hebd. IV in Quad. (Fer. maj.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=03-20-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:03-21-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370321
+SUMMARY:S. Benedicti Abb. (dxm)
+DESCRIPTION:Commemoratio: Sabbato infra Hebd IV in Quadr 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > Sabbato infra Hebd IV in Quadr</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=03-21-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:03-22-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370322
+SUMMARY:Dominica de Passione (sdx Dominica I. cl.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=03-22-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:03-23-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370323
+SUMMARY:Feria II infra Hebd. Passionis (Fer. maj.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=03-23-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:03-24-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370324
+SUMMARY:S. Gabrielis Archangeli (dxm)
+DESCRIPTION:Commemoratio: Feria III infra Hebd Passionis 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="purple"> Feria Tertia infra Hebd Passionis</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=03-24-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:03-25-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370325
+SUMMARY:In Annuntiatione B.M.V. (dx I. cl.)
+DESCRIPTION:Commemoratio: Feria IV infra Hebd Passionis 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="purple"> Feria Quarta infra Hebd Passionis</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=03-25-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:03-26-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370326
+SUMMARY:Feria V infra Hebd. Passionis (Fer. maj.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=03-26-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:03-27-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370327
+SUMMARY:Septem Dolorum B.M.V. (dxm)
+DESCRIPTION:Commemoratio: S. Joannis Damasceni Conf. et Eccl. Doct. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > S. Joannis Damasceni Confessoris et Ecclesiæ Doctoris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=03-27-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:03-28-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370328
+SUMMARY:S. Joannis a Capistrano Conf. (sdx)
+DESCRIPTION:Commemoratio: Sabbato infra Hebd Passionis 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="purple"> Sabbato infra Hebd Passionis</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=03-28-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:03-29-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370329
+SUMMARY:Dominica in Palmis (sdx Dominica I. cl.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=03-29-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:03-30-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370330
+SUMMARY:Feria II Majoris Hebdomadæ (Fer. priv.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=03-30-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:03-31-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370331
+SUMMARY:Feria III Majoris Hebdomadæ (Fer. priv.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=03-31-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:04-01-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370401
+SUMMARY:Feria IV Majoris Hebdomadæ (Fer. priv.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=04-01-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:04-02-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370402
+SUMMARY:Feria V in Cena Domini (Fer. priv.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=04-02-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:04-03-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370403
+SUMMARY:Feria VI in Parasceve (Fer. priv.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=04-03-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:04-04-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370404
+SUMMARY:Sabbato Sancto (Fer. priv.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=04-04-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:04-05-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370405
+SUMMARY:Dominica Resurrectionis (dx I. cl.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=04-05-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:04-06-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370406
+SUMMARY:Die II infra octavam Paschæ (dx I. cl.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=04-06-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:04-07-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370407
+SUMMARY:Die III infra octavam Paschæ (dx I. cl.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=04-07-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:04-08-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370408
+SUMMARY:Die IV infra octavam Paschæ (sdx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=04-08-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:04-09-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370409
+SUMMARY:Die V infra octavam Paschæ (sdx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=04-09-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:04-10-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370410
+SUMMARY:Die VI infra octavam Paschæ (sdx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=04-10-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:04-11-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370411
+SUMMARY:Sabbato in Albis (sdx)
+DESCRIPTION:Commemoratio: S. Leonis I P. Conf. et Eccl. Doct. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > S. Leonis I Papæ Confessoris et Ecclesiæ Doctoris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=04-11-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:04-12-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370412
+SUMMARY:Dominica in Albis in Octava Paschæ (dx I. cl.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=04-12-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:04-13-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370413
+SUMMARY:S. Hermenegildi M. (sdx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=04-13-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:04-14-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370414
+SUMMARY:S. Justini M. (dx)
+DESCRIPTION:Commemoratio: Ss. Tiburtii, Valeriani, et Maximi Mm. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> Ss. Tiburtii, Valeriani, et Maximi Martyrum</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=04-14-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:04-15-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370415
+SUMMARY:Feria IV infra Hebd. I post Oct. Paschæ (Feria)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=04-15-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:04-16-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370416
+SUMMARY:Feria V infra Hebd. I post Oct. Paschæ (Feria)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=04-16-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:04-17-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370417
+SUMMARY:S. Aniceti P. et M. (splx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=04-17-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:04-18-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370418
+SUMMARY:Sanctæ Mariæ Sabbato (splx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=04-18-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:04-19-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370419
+SUMMARY:Dominica II Post Pascha (sdx Dom. min.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=04-19-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:04-20-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370420
+SUMMARY:Feria II infra Hebd. II post Oct. Paschæ (Feria)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=04-20-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:04-21-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370421
+SUMMARY:S. Anselmi Ep. Conf. et Eccl. Doct. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=04-21-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:04-22-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370422
+SUMMARY:Patrocinii St. Joseph Conf. Sponsi B.M.V. Conf. (dx I. cl.)
+DESCRIPTION:Commemoratio ad Laudes tantum: SS. Soteris et Caji Summorum Pontificum et Mm. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio ad Laudes tantum
+ :</FONT><I><FONT COLOR="red"> SS. Soteris et Caji Summorum Pontificum et M
+ artyrum</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=04-22-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:04-23-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370423
+SUMMARY:S. Georgii M. (sdx)
+DESCRIPTION:Commemoratio: De II die infra Octavam S. Joseph 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > De II die infra Octavam S. Joseph</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=04-23-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:04-24-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370424
+SUMMARY:S. Fidelis de Sigmaringa M. (dx)
+DESCRIPTION:Commemoratio: De III die infra Octavam S. Joseph 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > De III die infra Octavam S. Joseph</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=04-24-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:04-25-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370425
+SUMMARY:S. Marci Evang. (dx II. cl.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=04-25-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:04-26-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370426
+SUMMARY:Dominica III Post Pascha (sdx Dom. min.)
+DESCRIPTION:Commemoratio: SS. Cleti et Marcellini Summorum Pontificum et Mm. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> SS. Cleti et Marcellini Summorum Pontificum et Martyrum</FONT
+ ></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=04-26-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:04-27-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370427
+SUMMARY:S. Petri Canisii Conf. et Eccl. Doct. (dx)
+DESCRIPTION:Commemoratio: De VI die infra Octavam S. Joseph 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > De VI die infra Octavam S. Joseph</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=04-27-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:04-28-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370428
+SUMMARY:S. Pauli a Cruce Conf. (dx)
+DESCRIPTION:Commemoratio: De VII die infra Octavam S. Joseph  & S. Vitalis M.
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > De VII die infra Octavam S. Joseph</FONT></I>  <I><FONT SIZE='-1' >&amp;
+ </FONT><FONT COLOR="red"> S. Vitalis Martyris</FONT></I>
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=04-28-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:04-29-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370429
+SUMMARY:In Octava Patrocinii S. Joseph (dxm)
+DESCRIPTION:Commemoratio: S. Petri M. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> S. Petri Martyris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=04-29-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:04-30-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370430
+SUMMARY:S. Catharinæ Senensis Vir. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=04-30-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:05-01-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370501
+SUMMARY:Ss. Philippi et Jacobi App. (dx II. cl.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=05-01-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:05-02-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370502
+SUMMARY:S. Athanasii Ep. Conf. et Eccl. Doct. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=05-02-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:05-03-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370503
+SUMMARY:Inventione Sanctæ Crucis (dx II. cl.)
+DESCRIPTION:Commemoratio: Dominica IV Post Pascha  & Ss. Alexandri I P., Eventii et Theoduli Mm. ac Juvenalis Ep. et Conf.
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > Dominica IV Post Pascha</FONT></I>  <I><FONT SIZE='-1' >&amp;</FONT><FON
+ T > Ss. Alexandri I Papæ, Eventii et Theoduli Mm. ac Juvenalis Ep. et Conf
+ .</FONT></I>
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=05-03-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:05-04-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370504
+SUMMARY:S. Monicæ Vid. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=05-04-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:05-05-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370505
+SUMMARY:S. Pii V P. et Conf. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=05-05-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:05-06-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370506
+SUMMARY:S. Joannis Ap. ante Portam Latinam (dxm)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=05-06-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:05-07-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370507
+SUMMARY:S. Stanislai Ep. et M. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=05-07-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:05-08-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370508
+SUMMARY:In Apparitione S. Michaëlis Archangeli (dxm)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=05-08-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:05-09-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370509
+SUMMARY:S. Gregorii Nazianzeni Ep. Conf. et Eccl. Doct. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=05-09-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:05-10-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370510
+SUMMARY:Dominica V Post Pascha (sdx Dom. min.)
+DESCRIPTION:Commemoratio: S. Antonini Ep. et Conf.  & Ss. Gordiani et Epimachi Mm.
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > S. Antonini Episcopi et Confessoris</FONT></I>  <I><FONT SIZE='-1' >&amp
+ ;</FONT><FONT COLOR="red"> Ss. Gordiani et Epimachi Martyrum</FONT></I>
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=05-10-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:05-11-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370511
+SUMMARY:Feria II in Rogationibus (Fer. maj.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=05-11-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:05-12-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370512
+SUMMARY:Ss. Nerei, Achillei et Domitillæ Virg. atque Pancratii Mm. (sdx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=05-12-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:05-13-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370513
+SUMMARY:S. Roberti Bellarmino Ep. Conf. et Eccl. Doct. (dx)
+DESCRIPTION:Commemoratio ad Laudes & Matutinum: Feria IV in Rogationibus in Vigilia Ascensionis 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio ad Laudes & Matu
+ tinum:</FONT><I><FONT COLOR="purple"> Feria Quarta in Rogationibus in Vigi
+ lia Ascensionis</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=05-13-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:05-14-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370514
+SUMMARY:In Ascensione Domini (dx I. cl.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=05-14-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:05-15-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370515
+SUMMARY:S. Joannis Baptistæ de la Salle Conf. (dx)
+DESCRIPTION:Commemoratio: Feria VI infra Octavam Ascensionis 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > Feria VI infra Octavam Ascensionis</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=05-15-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:05-16-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370516
+SUMMARY:S. Ubaldi Ep. et Conf. (sdx)
+DESCRIPTION:Commemoratio: Sabbato infra Octavam Ascensionis 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > Sabbato infra Octavam Ascensionis</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=05-16-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:05-17-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370517
+SUMMARY:Dominica infra Octavam Ascensionis (sdx Dom. min.)
+DESCRIPTION:Commemoratio: S. Paschalis Baylon Conf. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > S. Paschalis Baylon Confessoris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=05-17-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:05-18-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370518
+SUMMARY:S. Venantii M. (dx)
+DESCRIPTION:Commemoratio: Feria II infra Octavam Ascensionis 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > Feria II infra Octavam Ascensionis</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=05-18-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:05-19-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370519
+SUMMARY:S. Petri Celestini P. et Conf. (dx)
+DESCRIPTION:Commemoratio: Feria III infra Octavam Ascensionis  & S. Pudentianæ Vir.
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > Feria III infra Octavam Ascensionis</FONT></I>  <I><FONT SIZE='-1' >&amp
+ ;</FONT><FONT > S. Pudentianæ Virginis</FONT></I>
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=05-19-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:05-20-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370520
+SUMMARY:S. Bernardini Senensis Conf. (sdx)
+DESCRIPTION:Commemoratio: Feria IV infra Octavam Ascensionis 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > Feria IV infra Octavam Ascensionis</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=05-20-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:05-21-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370521
+SUMMARY:In Octava Ascensionis (dxm III. ordinis)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=05-21-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:05-22-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370522
+SUMMARY:Feria VI post Oct. Ascensionis (sdx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=05-22-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:05-23-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370523
+SUMMARY:Sabbato in Vigilia Pentecostes (sdx Vigilia I. cl.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=05-23-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:05-24-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370524
+SUMMARY:Dominica Pentecostes (dx I. cl.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=05-24-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:05-25-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370525
+SUMMARY:Die II infra octavam Pentecostes (dx I. cl.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=05-25-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:05-26-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370526
+SUMMARY:Die III infra octavam Pentecostes (dx I. cl.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=05-26-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:05-27-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370527
+SUMMARY:Feria IV Quattuor Temporum Pentecostes (sdx)
+DESCRIPTION:Commemoratio: S. Bedæ Venerabilis Conf. et Eccl. Doct. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > S. Bedæ Venerabilis Confessoris et Ecclesiæ Doctoris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=05-27-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:05-28-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370528
+SUMMARY:Feria V infra octavam Pentecostes (sdx)
+DESCRIPTION:Commemoratio: S. Aug.ni Ep. et Conf. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > S. Augustini Episcopi et Confessoris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=05-28-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:05-29-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370529
+SUMMARY:Feria VI Quattuor Temporum Pentecostes (sdx)
+DESCRIPTION:Commemoratio: S. Mariæ Magdalenæ de Pazzis Vir. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > S. Mariæ Magdalenæ de Pazzis Virginis</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=05-29-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:05-30-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370530
+SUMMARY:Sabbato Quattuor Temporum Pentecostes (sdx)
+DESCRIPTION:Commemoratio: S. Felicis I P. et M. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> S. Felicis I Papæ et Martyris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=05-30-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:05-31-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370531
+SUMMARY:Dominica Sanctissimæ Trinitatis (dx I. cl.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=05-31-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:06-01-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370601
+SUMMARY:B.M.V. Reginæ (dx II. cl.)
+DESCRIPTION:Commemoratio: S. Angelæ Mericiæ Vir. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > S. Angelæ Mericiæ Virginis</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=06-01-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:06-02-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370602
+SUMMARY:Ss. Marcellini, Petri, atque Erasmi, Ep., Mm. (splx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=06-02-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:06-03-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370603
+SUMMARY:Feria IV infra Hebd. I post Oct. Pentecostes (Feria)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=06-03-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:06-04-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370604
+SUMMARY:Festum Sanctissimi Corporis Christi (dx I. cl.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=06-04-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:06-05-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370605
+SUMMARY:Feria VI infra octavam Corporis Christi (sdx II. ordinis)
+DESCRIPTION:Commemoratio: S. Bonifatii Ep. et M. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> S. Bonifatii Episcopi et Martyris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=06-05-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:06-06-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370606
+SUMMARY:Sabbato infra octavam Corporis Christi (sdx II. ordinis)
+DESCRIPTION:Commemoratio: S. Norberti Ep. et Conf. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > S. Norberti Episcopi et Confessoris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=06-06-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:06-07-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370607
+SUMMARY:Dominica II Post Pentecosten infra Octavam Corporis Christi (sdx Dom. min.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=06-07-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:06-08-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370608
+SUMMARY:Feria II infra Octavam Corporis Christi (sdx II. ordinis)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=06-08-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:06-09-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370609
+SUMMARY:Feria III infra Octavam Corporis Christi (sdx II. ordinis)
+DESCRIPTION:Commemoratio: Ss. Primi et Feliciani Mm. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> Ss. Primi et Feliciani Martyrum</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=06-09-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:06-10-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370610
+SUMMARY:Feria IV infra Octavam Corporis Christi (sdx II. ordinis)
+DESCRIPTION:Commemoratio: S. Margaritæ Reginæ Vid. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > S. Margaritæ Reginæ Viduæ</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=06-10-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:06-11-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370611
+SUMMARY:In Octava Sanctissimi Corporis Christi (dxm II. ordinis)
+DESCRIPTION:Commemoratio: S. Barnabæ Ap. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> S. Barnabæ Apostoli</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=06-11-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:06-12-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370612
+SUMMARY:Sacratissimi Cordis D.N.J.C. (dx I. cl.)
+DESCRIPTION:Commemoratio ad Laudes tantum: S. Joannis a S. Facundo Conf.  & Ss. Basilidis, Cyrini, Naboris et Nazarii Mm.
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio ad Laudes tantum
+ :</FONT><I><FONT > S. Joannis a S. Facundo Confessoris</FONT></I>  <I><FON
+ T SIZE='-1' >&amp;</FONT><FONT COLOR="red"> Ss. Basilidis, Cyrini, Naboris
+  et Nazarii Martyrum</FONT></I>
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=06-12-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:06-13-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370613
+SUMMARY:S. Antonii de Padua Conf. et Eccl. Doct. (dx)
+DESCRIPTION:Commemoratio: Die II infra Octavam SSmi Cordis Jesu 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > Die II infra Octavam SSmi Cordis Jesu</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=06-13-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:06-14-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370614
+SUMMARY:Dominica III Post Pentecosten infra Octavam SSmi Cordis D.N.J.C (sdx Dom. min.)
+DESCRIPTION:Commemoratio: S. Basilii Magni, Ep.s Conf. et Eccl. Doct. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > S. Basilii Magni, Episcopis Confessoris et Ecclesiæ Doctoris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=06-14-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:06-15-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370615
+SUMMARY:Die IV infra Octavam SSmi Cordis Jesu (sdx III. ordinis)
+DESCRIPTION:Commemoratio: Ss. Viti, Modesti atque Crescentiæ Mm. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> Ss. Viti, Modesti atque Crescentiæ Martyrum</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=06-15-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:06-16-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370616
+SUMMARY:Die V infra Octavam SSmi Cordis Jesu (sdx III. ordinis)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=06-16-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:06-17-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370617
+SUMMARY:Die VI infra Octavam SSmi Cordis Jesu (sdx III. ordinis)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=06-17-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:06-18-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370618
+SUMMARY:S. Ephræm Syri Conf. et Eccl. Doct. (dx)
+DESCRIPTION:Commemoratio: Die VII infra Octavam SSmi Cordis Jesu  & SS. Marci et Marcelliani Mm.
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > Die VII infra Octavam SSmi Cordis Jesu</FONT></I>  <I><FONT SIZE='-1' >&
+ amp;</FONT><FONT COLOR="red"> SS. Marci et Marcelliani Martyrum</FONT></I>
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=06-18-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:06-19-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370619
+SUMMARY:In Octava SSmi Cordis Jesu (dxm III. ordinis)
+DESCRIPTION:Commemoratio: S. Julianæ de Falconeriis Vir.  & Ss. Gervasii et Protasii Mm.
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > S. Julianæ de Falconeriis Virginis</FONT></I>  <I><FONT SIZE='-1' >&amp;
+ </FONT><FONT COLOR="red"> Ss. Gervasii et Protasii Martyrum</FONT></I>
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=06-19-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:06-20-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370620
+SUMMARY:Sanctæ Mariæ Sabbato (splx)
+DESCRIPTION:Commemoratio: S. Silverii P. et M. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> S. Silverii Papæ et Martyris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=06-20-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:06-21-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370621
+SUMMARY:Dominica IV Post Pentecosten (sdx Dom. min.)
+DESCRIPTION:Commemoratio: S. Aloisii Gonzagæ Conf. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > S. Aloisii Gonzagæ Confessoris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=06-21-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:06-22-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370622
+SUMMARY:S. Paulini Ep. et Conf. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=06-22-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:06-23-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370623
+SUMMARY:In Vigilia S. Joannis Baptistæ (splx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=06-23-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:06-24-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370624
+SUMMARY:In Nativitate S. Joannis Baptistæ (dx I. cl.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=06-24-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:06-25-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370625
+SUMMARY:S. Gulielmi Abb. (dx)
+DESCRIPTION:Commemoratio: Die secunda infra Octavam Nativitatis S. Joannis Baptistæ 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > Die secunda infra Octavam Nativitatis S. Joannis Baptistæ</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=06-25-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:06-26-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370626
+SUMMARY:Ss. Joannis et Pauli Mm. (dx)
+DESCRIPTION:Commemoratio: Die tertia infra Octavam Nativitatis S. Joannis Baptistæ 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > Die tertia infra Octavam Nativitatis S. Joannis Baptistæ</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=06-26-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:06-27-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370627
+SUMMARY:IV die infra Octavam Nativitatis S. Joannis Baptistæ (sdx)
+DESCRIPTION:Commemoratio: In Vigilia Ss. Petri et Pauli App. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="purple"> In Vigilia Ss. Petri et Pauli Apostolorum</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=06-27-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:06-28-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370628
+SUMMARY:Dominica V Post Pentecosten (sdx Dom. min.)
+DESCRIPTION:Commemoratio: S. Irenæi Ep. et M.  & Die quinta infra Octavam Nativitatis S. Joannis Baptistæ
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> S. Irenæi Episcopi et Martyris</FONT></I>  <I><FONT SIZE='-1'
+  >&amp;</FONT><FONT > Die quinta infra Octavam Nativitatis S. Joannis Bapt
+ istæ</FONT></I>
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=06-28-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:06-29-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370629
+SUMMARY:SS. App. Petri et Pauli (dx I. cl.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=06-29-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:06-30-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370630
+SUMMARY:In Commemoratione S. Pauli Ap. (dxm)
+DESCRIPTION:Commemoratio: Die septima infra Octavam Nativitatis S. Joannis Baptistæ 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > Die septima infra Octavam Nativitatis S. Joannis Baptistæ</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=06-30-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:07-01-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370701
+SUMMARY:Pretiosissimi Sanguinis D.N.J.C. (dx I. cl.)
+DESCRIPTION:Commemoratio ad Laudes tantum: In Octava S. Joannis Baptistæ 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio ad Laudes tantum
+ :</FONT><I><FONT > In Octava S. Joannis Baptistæ</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=07-01-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:07-02-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370702
+SUMMARY:In Visitatione B.M.V. (dx II. cl.)
+DESCRIPTION:Commemoratio ad Laudes & Matutinum: Ss. Processi et Martiniani Mm. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio ad Laudes & Matu
+ tinum:</FONT><I><FONT COLOR="red"> Ss. Processi et Martiniani Martyrum</FO
+ NT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=07-02-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:07-03-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370703
+SUMMARY:S. Leonis P. et Conf. (sdx)
+DESCRIPTION:Commemoratio: V die infra Octavam Ss. App. Petri et Pauli 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> Quinta die infra Octavam Ss. Apostolorum Petri et Pauli</FONT
+ ></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=07-03-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:07-04-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370704
+SUMMARY:VI die infra Octavam Ss. App. Petri et Pauli (sdx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=07-04-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:07-05-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370705
+SUMMARY:Dominica VI Post Pentecosten (sdx Dom. min.)
+DESCRIPTION:Commemoratio: S. Antonii Mariæ Zaccaria Conf.  & Septima die infra Octavam Ss. App. Petri et Pauli
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > S. Antonii Mariæ Zaccaria Confessoris</FONT></I>  <I><FONT SIZE='-1' >&a
+ mp;</FONT><FONT COLOR="red"> Septima die infra Octavam Ss. Apostolorum Pet
+ ri et Pauli</FONT></I>
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=07-05-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:07-06-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370706
+SUMMARY:In Octava Ss. App. Petri et Pauli (dxm)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=07-06-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:07-07-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370707
+SUMMARY:Ss. Cyrilli et Methodii Pont. et Conf. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=07-07-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:07-08-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370708
+SUMMARY:S. Elisabeth Reg. Portugaliæ Vid. (sdx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=07-08-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:07-09-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370709
+SUMMARY:Feria quinta infra Hebd. VI post Oct. Pentecostes (Feria)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=07-09-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:07-10-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370710
+SUMMARY:Ss. Septem Fratrum Mm., ac Rufinæ et Secundæ Vir. et Mm. (sdx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=07-10-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:07-11-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370711
+SUMMARY:Sanctæ Mariæ Sabbato (splx)
+DESCRIPTION:Commemoratio: S. Pii I P. et M. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> S. Pii I Papæ et Martyris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=07-11-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:07-12-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370712
+SUMMARY:Dominica VII Post Pentecosten (sdx Dom. min.)
+DESCRIPTION:Commemoratio: S. Joannis Gualberti Abb.  & Ss. Naboris et Felicis Mm.
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > S. Joannis Gualberti Abbatis</FONT></I>  <I><FONT SIZE='-1' >&amp;</FONT
+ ><FONT COLOR="red"> Ss. Naboris et Felicis Martyrum</FONT></I>
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=07-12-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:07-13-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370713
+SUMMARY:S. Anacleti P. et M. (sdx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=07-13-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:07-14-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370714
+SUMMARY:S. Bonaventuræ Ep. Conf. et Eccl. Doct. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=07-14-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:07-15-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370715
+SUMMARY:S. Henrici Imperatoris Conf. (sdx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=07-15-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:07-16-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370716
+SUMMARY:In Commemoratione B.M.V. de Monte Carmelo (dxm)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=07-16-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:07-17-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370717
+SUMMARY:S. Alexii Conf. (sdx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=07-17-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:07-18-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370718
+SUMMARY:S. Camilli de Lellis Conf. (dx)
+DESCRIPTION:Commemoratio: Ss. Symphorosæ et Septem Filiorum Mm. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> Ss. Symphorosæ et Septem Filiorum Martyrum</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=07-18-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:07-19-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370719
+SUMMARY:Dominica VIII Post Pentecosten (sdx Dom. min.)
+DESCRIPTION:Commemoratio: S. Vincentii a Paulo Conf. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > S. Vincentii a Paulo Confessoris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=07-19-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:07-20-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370720
+SUMMARY:S. Hieronymi Æmiliani Conf. (dx)
+DESCRIPTION:Commemoratio: S. Margaritæ, Vir. et M. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> S. Margaritæ, Virginis et Martyris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=07-20-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:07-21-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370721
+SUMMARY:S. Praxedis Vir. (splx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=07-21-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:07-22-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370722
+SUMMARY:S. Mariæ Magdalenæ Pœnitentis (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=07-22-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:07-23-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370723
+SUMMARY:S. Apollinaris Ep. et M. (dx)
+DESCRIPTION:Commemoratio: S. Liborii Ep. et Conf. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > S. Liborii Episcopi et Confessoris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=07-23-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:07-24-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370724
+SUMMARY:In Vigilia S. Jacobi Ap. (splx)
+DESCRIPTION:Commemoratio: S. Christinæ Vir. et M. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> S. Christinæ Virginis et Martyris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=07-24-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:07-25-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370725
+SUMMARY:S. Jacobi Ap. (dx II. cl.)
+DESCRIPTION:Commemoratio ad Laudes & Matutinum: S. Christophori M. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio ad Laudes & Matu
+ tinum:</FONT><I><FONT COLOR="red"> S. Christophori Martyris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=07-25-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:07-26-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370726
+SUMMARY:S. Annæ Matris B.M.V. (dx II. cl.)
+DESCRIPTION:Commemoratio: Dominica IX Post Pentecosten 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="green"> Dominica IX Post Pentecosten</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=07-26-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:07-27-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370727
+SUMMARY:S. Pantaleonis M. (splx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=07-27-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:07-28-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370728
+SUMMARY:Ss. Nazarii et Celsi Mm., Victoris I P. et M. ac Innocentii I P. et Conf. (sdx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=07-28-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:07-29-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370729
+SUMMARY:S. Marthæ Vir. (sdx)
+DESCRIPTION:Commemoratio: Ss. Felicis, Simplicii, Faustini et Beatricis Mm. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> Ss. Felicis, Simplicii, Faustini et Beatricis Martyrum</FONT>
+ </I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=07-29-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:07-30-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370730
+SUMMARY:S. Abdon et Sennen Mm. (splx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=07-30-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:07-31-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370731
+SUMMARY:S. Ignatii Conf. (dxm)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=07-31-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:08-01-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370801
+SUMMARY:S. Petri ad Vincula (dxm)
+DESCRIPTION:Commemoratio: Ss. Mm. Machabæorum 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> Ss. Martyrum Machabæorum</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=08-01-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:08-02-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370802
+SUMMARY:Dominica X Post Pentecosten I. Aug. (sdx Dom. min.)
+DESCRIPTION:Commemoratio: S. Alfonsi Mariæ de Ligorio Ep. Conf. et Eccl. Doct.  & S. Stephani P. M.
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > S. Alfonsi Mariæ de Ligorio Episcopi Confessoris et Ecclesiæ Doctoris</F
+ ONT></I>  <I><FONT SIZE='-1' >&amp;</FONT><FONT COLOR="red"> S. Stephani P
+ apæ Martyris</FONT></I>
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=08-02-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:08-03-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370803
+SUMMARY:De Inventione S. Stephani Protomartyris (sdx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=08-03-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:08-04-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370804
+SUMMARY:S. Dominici Conf. (dxm)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=08-04-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:08-05-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370805
+SUMMARY:Sanctæ Mariæ Vir. ad Nives (dxm)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=08-05-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:08-06-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370806
+SUMMARY:In Transfiguratione D.N.J.C. (dx II. cl.)
+DESCRIPTION:Commemoratio ad Laudes & Matutinum: Ss. Xysti II P., Felicissimi et Agapiti Mm. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio ad Laudes & Matu
+ tinum:</FONT><I><FONT COLOR="red"> Ss. Xysti II Papæ, Felicissimi et Agapi
+ ti Martyrum</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=08-06-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:08-07-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370807
+SUMMARY:S. Cajetani Conf. (dx)
+DESCRIPTION:Commemoratio: S. Donati Ep. et M. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> S. Donati Episcopi et Martyris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=08-07-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:08-08-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370808
+SUMMARY:Ss. Cyriaci, Largi et Smaragdi Mm. (sdx)
+DESCRIPTION:Commemoratio: In Vigilia S. Laurentii Mart. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="purple"> In Vigilia S. Laurentii Mart.</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=08-08-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:08-09-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370809
+SUMMARY:Dominica XI Post Pentecosten II. Aug. (sdx Dom. min.)
+DESCRIPTION:Commemoratio: S. Joannis Mariæ Vianney Conf.  & S. Romani M.
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > S. Joannis Mariæ Vianney Confessoris</FONT></I>  <I><FONT SIZE='-1' >&am
+ p;</FONT><FONT COLOR="red"> S. Romani Martyris</FONT></I>
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=08-09-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:08-10-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370810
+SUMMARY:S. Laurentii M. (dx II. cl.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=08-10-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:08-11-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370811
+SUMMARY:Ss. Tiburtii et Susannæ Vir., Mm. (splx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=08-11-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:08-12-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370812
+SUMMARY:S. Claræ Vir. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=08-12-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:08-13-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370813
+SUMMARY:Ss. Hippolyti et Cassiani Mm. (splx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=08-13-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:08-14-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370814
+SUMMARY:In Vigilia Assumptionis B.M.V. (splx)
+DESCRIPTION:Commemoratio: S. Eusebii Conf. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > S. Eusebii Confessoris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=08-14-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:08-15-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370815
+SUMMARY:In Assumptione B.M.V. (dx I. cl.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=08-15-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:08-16-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370816
+SUMMARY:S. Joachim Conf., Patris B. M. V. (dx II. cl.)
+DESCRIPTION:Commemoratio: Dominica XII Post Pentecosten III. Aug. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="green"> Dominica XII Post Pentecosten III. Augusti</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=08-16-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:08-17-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370817
+SUMMARY:S. Hyacinthi Conf. (dx)
+DESCRIPTION:Commemoratio: III die infra Octavam S. Assumptionis B.M.V.  & In Octava S. Laurentii M.
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="blue"> Tertia die infra Octavam S. Assumptionis Beatæ Mariæ Virgini
+ s</FONT></I>  <I><FONT SIZE='-1' >&amp;</FONT><FONT COLOR="red"> In Octava
+  S. Laurentii Martyris</FONT></I>
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=08-17-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:08-18-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370818
+SUMMARY:IV die infra Octavam S. Assumptionis B.M.V. (sdx)
+DESCRIPTION:Commemoratio: S. Agapiti M. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> S. Agapiti Martyris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=08-18-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:08-19-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370819
+SUMMARY:S. Joannis Eudes Conf. (dx)
+DESCRIPTION:Commemoratio: V die infra Octavam S. Assumptionis B.M.V. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="blue"> Quinta die infra Octavam S. Assumptionis Beatæ Mariæ Virgini
+ s</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=08-19-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:08-20-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370820
+SUMMARY:S. Bernardi Abb. et Eccl. Doct. (dx)
+DESCRIPTION:Commemoratio: VI die infra Octavam S. Assumptionis B.M.V. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="blue"> Sexta die infra Octavam S. Assumptionis Beatæ Mariæ Virginis
+ </FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=08-20-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:08-21-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370821
+SUMMARY:S. Joannæ Franciscæ Frémiot de Chantal Vid. (dx)
+DESCRIPTION:Commemoratio: Septima die infra Octavam Assumptionis B.M.V. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="blue"> Septima die infra Octavam Assumptionis Beatæ Mariæ Virginis<
+ /FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=08-21-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:08-22-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370822
+SUMMARY:Immaculati Cordis B.M.V. (dx II. cl.)
+DESCRIPTION:Commemoratio ad Laudes & Matutinum: In Vigilia S.Bartholomæi Ap.  & Ss. Timothei, Hippolyti et Symphoriani Martyres
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio ad Laudes & Matu
+ tinum:</FONT><I><FONT COLOR="purple"> In Vigilia S.Bartholomæi Apostoli</F
+ ONT></I>  <I><FONT SIZE='-1' >&amp;</FONT><FONT COLOR="red"> Ss. Timothei,
+  Hippolyti et Symphoriani Martyres</FONT></I>
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=08-22-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:08-23-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370823
+SUMMARY:Dominica XIII Post Pentecosten IV. Aug. (sdx Dom. min.)
+DESCRIPTION:Commemoratio: S. Philippi Benitii Conf. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > S. Philippi Benitii Confessoris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=08-23-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:08-24-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370824
+SUMMARY:S. Bartholomæi Ap. (dx II. cl.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=08-24-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:08-25-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370825
+SUMMARY:S. Ludovici Regis Franciæ Conf. (sdx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=08-25-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:08-26-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370826
+SUMMARY:S. Zephyrini P. et M. (splx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=08-26-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:08-27-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370827
+SUMMARY:S. Josephi Calasanctii Conf. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=08-27-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:08-28-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370828
+SUMMARY:S. Aug.ni Ep. et Conf. et Eccl. Doct. (dx)
+DESCRIPTION:Commemoratio: S. Hermetis M. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> S. Hermetis Martyris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=08-28-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:08-29-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370829
+SUMMARY:In Decollatione S. Joannis Baptistæ (dxm)
+DESCRIPTION:Commemoratio: S. Sabinæ M. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> S. Sabinæ Martyris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=08-29-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:08-30-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370830
+SUMMARY:Dominica XIV Post Pentecosten I. Septemb. (sdx Dom. min.)
+DESCRIPTION:Commemoratio: S. Rosæ a Sancta Maria Limanæ Vir.  & Ss. Felicis et Adaucti Mm.
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > S. Rosæ a Sancta Maria Limanæ Virginis</FONT></I>  <I><FONT SIZE='-1' >&
+ amp;</FONT><FONT COLOR="red"> Ss. Felicis et Adaucti Martyrum</FONT></I>
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=08-30-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:08-31-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370831
+SUMMARY:S. Raymundi Nonnati Conf. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=08-31-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:09-01-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370901
+SUMMARY:S. Ægidii Abb. (splx)
+DESCRIPTION:Commemoratio: Ss. Duodecim Fratrum Mártyrum 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > Ss. Duodecim Fratrum Mártyrum</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=09-01-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:09-02-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370902
+SUMMARY:S. Stephani Hungariæ Regis Conf. (sdx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=09-02-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:09-03-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370903
+SUMMARY:S. Pii X P. Conf. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=09-03-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:09-04-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370904
+SUMMARY:Feria VI infra Hebd. XIV post Oct. Pentecostes I. Septemb. (Feria)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=09-04-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:09-05-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370905
+SUMMARY:S. Laurentii Justiniani Ep. et Conf. (sdx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=09-05-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:09-06-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370906
+SUMMARY:Dominica XV Post Pentecosten II. Septemb. (sdx Dom. min.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=09-06-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:09-07-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370907
+SUMMARY:Feria II infra Hebd. XV post Oct. Pentecostes II. Septemb. (Feria)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=09-07-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:09-08-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370908
+SUMMARY:In Nativitate B.M.V. (dx II. cl.)
+DESCRIPTION:Commemoratio ad Laudes & Matutinum: S. Hadriani M. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio ad Laudes & Matu
+ tinum:</FONT><I><FONT COLOR="red"> S. Hadriani Martyris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=09-08-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:09-09-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370909
+SUMMARY:S. Gorgonii M. (splx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=09-09-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:09-10-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370910
+SUMMARY:S. Nicolai de Tolentino Conf. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=09-10-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:09-11-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370911
+SUMMARY:Ss. Proti et Hyacinthi Mm. (splx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=09-11-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:09-12-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370912
+SUMMARY:S. Nominis B.M.V. (dxm)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=09-12-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:09-13-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370913
+SUMMARY:Dominica XVI Post Pentecosten III. Septemb. (sdx Dom. min.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=09-13-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:09-14-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370914
+SUMMARY:In Exaltatione Sanctæ Crucis (dxm)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=09-14-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:09-15-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370915
+SUMMARY:Septem Dolorum B.M.V. (dx II. cl.)
+DESCRIPTION:Commemoratio ad Laudes & Matutinum: S. Nicomedis M. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio ad Laudes & Matu
+ tinum:</FONT><I><FONT COLOR="red"> S. Nicomedis Martyris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=09-15-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:09-16-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370916
+SUMMARY:Ss. Cornelii P. et Cypriani Ep., Mm. (sdx)
+DESCRIPTION:Commemoratio ad Laudes tantum: Feria IV Quattuor Temporum Septemb.  & Ss. Euphemiæ, Luciæ et Geminiani Mm.
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio ad Laudes tantum
+ :</FONT><I><FONT COLOR="purple"> Feria Quarta Quattuor Temporum Septembris
+ </FONT></I>  <I><FONT SIZE='-1' >&amp;</FONT><FONT COLOR="red"> Ss. Euphem
+ iæ, Luciæ et Geminiani Martyrum</FONT></I>
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=09-16-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:09-17-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370917
+SUMMARY:Impressionis Stigmatum S. Francisci (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=09-17-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:09-18-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370918
+SUMMARY:S. Josephi de Cupertino Conf. (dx)
+DESCRIPTION:Commemoratio ad Laudes tantum: Feria VI Quattuor Temporum Septemb. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio ad Laudes tantum
+ :</FONT><I><FONT COLOR="purple"> Feria Sexta Quattuor Temporum Septembris<
+ /FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=09-18-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:09-19-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370919
+SUMMARY:S. Januarii Ep. et Sociorum Mm. (dx)
+DESCRIPTION:Commemoratio ad Laudes tantum: Sabbato Quattuor Temporum Septemb.  & In Vigilia S. Matthæi Ap.
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio ad Laudes tantum
+ :</FONT><I><FONT COLOR="purple"> Sabbato Quattuor Temporum Septembris</FON
+ T></I>  <I><FONT SIZE='-1' >&amp;</FONT><FONT COLOR="purple"> In Vigilia S
+ . Matthæi Ap.</FONT></I>
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=09-19-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:09-20-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370920
+SUMMARY:Dominica XVII Post Pentecosten IV. Septemb. (sdx Dom. min.)
+DESCRIPTION:Commemoratio: Ss. Eustachii et Sociorum Mm. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> Ss. Eustachii et Sociorum Martyrum</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=09-20-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:09-21-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370921
+SUMMARY:S. Matthæi Ap. et Evang. (dx II. cl.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=09-21-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:09-22-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370922
+SUMMARY:S. Thomæ de Villanova Ep. et Conf. (dx)
+DESCRIPTION:Commemoratio: Ss. Mauritii et Sociorum Mm. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> Ss. Mauritii et Sociorum Martyrum</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=09-22-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:09-23-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370923
+SUMMARY:S. Lini P. et M. (sdx)
+DESCRIPTION:Commemoratio: S. Theclæ Vir. et M. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> S. Theclæ Virginis et Martyris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=09-23-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:09-24-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370924
+SUMMARY:B.M.V. de Mercede (dxm)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=09-24-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:09-25-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370925
+SUMMARY:Feria VI infra Hebd. XVII post Oct. Pentecostes IV. Septemb. (Feria)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=09-25-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:09-26-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370926
+SUMMARY:Sanctæ Mariæ Sabbato (splx)
+DESCRIPTION:Commemoratio: Ss. Cypriani et Justinæ Vir., Mm. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> Ss. Cypriani et Justinæ Virginis, Martyrum</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=09-26-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:09-27-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370927
+SUMMARY:Dominica XVIII Post Pentecosten V. Septemb. (sdx Dom. min.)
+DESCRIPTION:Commemoratio: Ss. Cosmæ et Damiani Mm. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> Ss. Cosmæ et Damiani Martyrum</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=09-27-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:09-28-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370928
+SUMMARY:S. Wenceslai Ducis et M. (sdx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=09-28-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:09-29-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370929
+SUMMARY:In Dedicatione S. Michaëlis Archangelis (dx I. cl.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=09-29-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:09-30-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20370930
+SUMMARY:S. Hieronymi Presbyteris Conf. et Eccl. Doct. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=09-30-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:10-01-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371001
+SUMMARY:S. Remigii Ep. et Conf. (splx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=10-01-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:10-02-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371002
+SUMMARY:Ss. Angelorum Custodum (dxm)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=10-02-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:10-03-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371003
+SUMMARY:S. Theresiæ a Jesu Infante Vir. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=10-03-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:10-04-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371004
+SUMMARY:Dominica XIX Post Pentecosten I. Octob. (sdx Dom. min.)
+DESCRIPTION:Commemoratio: S. Francisci Conf. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > S. Francisci Confessoris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=10-04-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:10-05-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371005
+SUMMARY:Ss. Placidi et Sociorum Mm. (splx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=10-05-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:10-06-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371006
+SUMMARY:S. Brunonis Conf. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=10-06-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:10-07-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371007
+SUMMARY:Sacratissimi Rosarii B.M.V. (dx II. cl.)
+DESCRIPTION:Commemoratio ad Laudes & Matutinum: S. Marci P. Conf.  & Ss. Sergii, Bacchi, Marcelli et Apulei Mm.
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio ad Laudes & Matu
+ tinum:</FONT><I><FONT > S. Marci Papæ Confessoris</FONT></I>  <I><FONT SIZ
+ E='-1' >&amp;</FONT><FONT COLOR="red"> Ss. Sergii, Bacchi, Marcelli et Apu
+ lei Martyrum</FONT></I>
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=10-07-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:10-08-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371008
+SUMMARY:S. Birgittæ Vid. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=10-08-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:10-09-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371009
+SUMMARY:S. Joannis Leonardi Conf. (dx)
+DESCRIPTION:Commemoratio: Ss. Dionysii Epíscopi, Rustici et Eleutherii Mm. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> Ss. Dionysii Epíscopi, Rustici et Eleutherii Martyrum</FONT><
+ /I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=10-09-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:10-10-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371010
+SUMMARY:S. Francisci Borgiæ Conf. (sdx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=10-10-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:10-11-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371011
+SUMMARY:Maternitatis B.M.V. (dx II. cl.)
+DESCRIPTION:Commemoratio: Dominica XX Post Pentecosten II. Octob. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="green"> Dominica XX Post Pentecosten II. Octobris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=10-11-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:10-12-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371012
+SUMMARY:Feria II infra Hebd. XX post Oct. Pentecostes II. Octob. (Feria)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=10-12-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:10-13-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371013
+SUMMARY:S. Eduardi Regis Conf. (sdx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=10-13-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:10-14-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371014
+SUMMARY:S. Callisti P. et M. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=10-14-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:10-15-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371015
+SUMMARY:S. Teresiæ Vir. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=10-15-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:10-16-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371016
+SUMMARY:S. Hedwigis Vid. (sdx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=10-16-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:10-17-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371017
+SUMMARY:S. Margaritæ Mariæ Alacoque Vir. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=10-17-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:10-18-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371018
+SUMMARY:S. Lucæ Evang. (dx II. cl.)
+DESCRIPTION:Commemoratio: Dominica XXI Post Pentecosten III. Octob. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="green"> Dominica XXI Post Pentecosten III. Octobris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=10-18-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:10-19-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371019
+SUMMARY:S. Petri de Alcantara Conf. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=10-19-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:10-20-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371020
+SUMMARY:S. Joannis Cantii Conf. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=10-20-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:10-21-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371021
+SUMMARY:S. Hilarionis Abb. (splx)
+DESCRIPTION:Commemoratio: Ss. Ursulæ et Sociarum Virg. et Mart. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > Ss. Ursulæ et Sociarum Virg. et Mart.</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=10-21-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:10-22-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371022
+SUMMARY:Feria V infra Hebd. XXI post Oct. Pentecostes III. Octob. (Feria)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=10-22-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:10-23-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371023
+SUMMARY:Feria VI infra Hebd. XXI post Oct. Pentecostes III. Octob. (Feria)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=10-23-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:10-24-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371024
+SUMMARY:S. Raphaëlis Archangeli (dxm)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=10-24-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:10-25-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371025
+SUMMARY:Domini Nostri Jesu Christi Regis (dx I. cl.)
+DESCRIPTION:Commemoratio: Dominica XXII Post Pentecosten IV. Octob. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="green"> Dominica XXII Post Pentecosten IV. Octobris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=10-25-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:10-26-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371026
+SUMMARY:S. Evaristi P. et M. (splx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=10-26-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:10-27-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371027
+SUMMARY:In Vigilia Ss. Simonis et Judæ Ap. (splx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=10-27-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:10-28-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371028
+SUMMARY:Ss. Simonis et Judæ App. (dx II. cl.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=10-28-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:10-29-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371029
+SUMMARY:Feria V infra Hebd. XXII post Oct. Pentecostes IV. Octob. (Feria)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=10-29-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:10-30-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371030
+SUMMARY:Feria VI infra Hebd. XXII post Oct. Pentecostes IV. Octob. (Feria)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=10-30-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:10-31-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371031
+SUMMARY:In Vigilia Omnium Sanctorum (splx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=10-31-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:11-01-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371101
+SUMMARY:Omnium Sanctorum (dx I. cl.)
+DESCRIPTION:Commemoratio: Dominica XXIII Post Pentecosten I. Novemb. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="green"> Dominica XXIII Post Pentecosten I. Novembris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=11-01-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:11-02-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371102
+SUMMARY:In Commemoratione Omnium Fidelium Defunctorum (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=11-02-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:11-03-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371103
+SUMMARY:III die infra Octavam Omnium Sanctorum (sdx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=11-03-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:11-04-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371104
+SUMMARY:S. Caroli Ep. et Conf. (dx)
+DESCRIPTION:Commemoratio: IV die infra Octavam Omnium Sanctorum  & Ss. Vitalis et Agricolæ, Mm.
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > Quarta die infra Octavam Omnium Sanctorum</FONT></I>  <I><FONT SIZE='-1'
+  >&amp;</FONT><FONT COLOR="red"> Ss. Vitalis et Agricolæ, Martyrum</FONT><
+ /I>
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=11-04-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:11-05-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371105
+SUMMARY:V die infra Octavam Omnium Sanctorum (sdx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=11-05-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:11-06-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371106
+SUMMARY:VI die infra Octavam Omnium Sanctorum (sdx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=11-06-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:11-07-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371107
+SUMMARY:Septima die infra Octavam Omnium Sanctorum (sdx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=11-07-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:11-08-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371108
+SUMMARY:Dominica V Post Epiphaniam III. Novemb. (sdx Dom. min.)
+DESCRIPTION:Commemoratio: In Octava Omnium Sanctorum  & Ss. Quatuor Coronatorum Mm.
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > In Octava Omnium Sanctorum</FONT></I>  <I><FONT SIZE='-1' >&amp;</FONT><
+ FONT COLOR="red"> Ss. Quatuor Coronatorum Martyrum</FONT></I>
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=11-08-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:11-09-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371109
+SUMMARY:In Dedicatione Archibasilicæ Ss. Salvatoris (dx II. cl.)
+DESCRIPTION:Commemoratio ad Laudes & Matutinum: S. Theodori M. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio ad Laudes & Matu
+ tinum:</FONT><I><FONT COLOR="red"> S. Theodori Martyris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=11-09-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:11-10-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371110
+SUMMARY:S. Andreæ Avellini Conf. (dx)
+DESCRIPTION:Commemoratio: Ss. Tryphonis, Respicii, et Nymphæ Virg., Mm. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> Ss. Tryphonis, Respicii, et Nymphæ Virg., Martyrum</FONT></I>
+  
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=11-10-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:11-11-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371111
+SUMMARY:S. Martini Ep. et Conf. (dx)
+DESCRIPTION:Commemoratio: S. Mennæ M. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> S. Mennæ Martyris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=11-11-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:11-12-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371112
+SUMMARY:S. Martini I P. et M. (sdx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=11-12-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:11-13-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371113
+SUMMARY:S. Didaci Conf. (sdx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=11-13-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:11-14-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371114
+SUMMARY:S. Josaphat Ep. et M. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=11-14-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:11-15-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371115
+SUMMARY:Dominica VI Post Epiphaniam IV. Novemb. (sdx Dom. min.)
+DESCRIPTION:Commemoratio: S. Alberti Magni Ep. Conf. et Eccl. Doct. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > S. Alberti Magni Episcopi Confessoris et Ecclesiæ Doctoris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=11-15-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:11-16-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371116
+SUMMARY:S. Gertrudis Vir. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=11-16-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:11-17-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371117
+SUMMARY:S. Gregorii Thaumaturgi Ep. et Conf. (sdx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=11-17-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:11-18-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371118
+SUMMARY:In Dedicatione Basilicarum Ss. App. Petri et Pauli (dxm)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=11-18-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:11-19-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371119
+SUMMARY:S. Elisabeth Vid. (dx)
+DESCRIPTION:Commemoratio: S. Pontiani P. et M. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> S. Pontiani Papæ et Martyris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=11-19-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:11-20-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371120
+SUMMARY:S. Felicis de Valois Conf. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=11-20-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:11-21-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371121
+SUMMARY:In Præsentatione B.M.V. (dxm)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=11-21-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:11-22-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371122
+SUMMARY:Dominica XXIV et Ultima Post Pentecosten V. Novemb. (sdx Dom. min.)
+DESCRIPTION:Commemoratio: S. Cæciliæ Vir. et M. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> S. Cæciliæ Virginis et Martyris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=11-22-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:11-23-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371123
+SUMMARY:S. Clementis P. et M. (dx)
+DESCRIPTION:Commemoratio: S. Felicitatis M. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> S. Felicitatis Martyris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=11-23-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:11-24-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371124
+SUMMARY:S. Joannis a Cruce Conf. et Eccl. Doct. (dx)
+DESCRIPTION:Commemoratio: S. Chrysogoni M. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> S. Chrysogoni Martyris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=11-24-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:11-25-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371125
+SUMMARY:S. Catharinæ Vir. et M. (dx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=11-25-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:11-26-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371126
+SUMMARY:S. Silvestri Abb. (dx)
+DESCRIPTION:Commemoratio: S. Petri Alexandrini Ep. et M. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> S. Petri Alexandrini Episcopi et Martyris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=11-26-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:11-27-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371127
+SUMMARY:Feria VI infra Hebd. XXIV post Oct. Pentecostes V. Novemb. (Feria)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=11-27-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:11-28-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371128
+SUMMARY:In Vigilia S. Andreæ Ap. (splx)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=11-28-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:11-29-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371129
+SUMMARY:Dominica I Adventus (sdx Dominica I. cl.)
+DESCRIPTION:Commemoratio: S. Saturnini M. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> S. Saturnini Martyris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=11-29-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:11-30-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371130
+SUMMARY:S. Andreæ Ap. (dx II. cl.)
+DESCRIPTION:Commemoratio: Feria II infra Hebd I Adventus 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="purple"> Feria II infra Hebd I Adventus</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=11-30-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:12-01-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371201
+SUMMARY:Feria III infra Hebd. I Adventus (Fer. maj.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=12-01-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:12-02-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371202
+SUMMARY:S. Bibianæ Vir. et M. (sdx)
+DESCRIPTION:Commemoratio: Feria IV infra Hebd I Adventus 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="purple"> Feria IV infra Hebd I Adventus</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=12-02-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:12-03-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371203
+SUMMARY:S. Francisci Xaverii Conf. (dxm)
+DESCRIPTION:Commemoratio: Feria V infra Hebd I Adventus 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="purple"> Feria V infra Hebd I Adventus</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=12-03-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:12-04-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371204
+SUMMARY:S. Petri Chrysologi Ep. Conf. et Eccl. Doct. (dx)
+DESCRIPTION:Commemoratio: Feria VI infra Hebd I Adventus  & S. Barbaræ Vir. et M.
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="purple"> Feria VI infra Hebd I Adventus</FONT></I>  <I><FONT SIZE='
+ -1' >&amp;</FONT><FONT COLOR="red"> S. Barbaræ Virginis et Martyris</FONT>
+ </I>
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=12-04-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:12-05-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371205
+SUMMARY:Sabbato infra Hebd. I Adventus (Fer. maj.)
+DESCRIPTION:Commemoratio: S. Sabbæ Abb. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > S. Sabbæ Abbatis</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=12-05-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:12-06-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371206
+SUMMARY:Dominica II Adventus (sdx Dominica II. cl.)
+DESCRIPTION:Commemoratio: S. Nicolai Ep. et Conf. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > S. Nicolai Episcopi et Confessoris</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=12-06-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:12-07-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371207
+SUMMARY:S. Ambrosii Ep. Conf. et Eccl. Doct. (dx)
+DESCRIPTION:Commemoratio: Feria II infra Hebd II Adventus 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="purple"> Feria II infra Hebd II Adventus</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=12-07-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:12-08-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371208
+SUMMARY:In Conceptione Immaculata B.M.V. (dx I. cl.)
+DESCRIPTION:Commemoratio: Feria III infra Hebd II Adventus 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="purple"> Feria III infra Hebd II Adventus</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=12-08-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:12-09-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371209
+SUMMARY:De II die infra Octavam Concept. Immac. B.M.V. (sdx)
+DESCRIPTION:Commemoratio: Feria IV infra Hebd II Adventus 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="purple"> Feria IV infra Hebd II Adventus</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=12-09-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:12-10-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371210
+SUMMARY:De III die infra Octavam Conceptionis Immaculatæ B.M.V. (sdx)
+DESCRIPTION:Commemoratio: Feria V infra Hebd II Adventus  & S. Melchiadis P. et M.
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="purple"> Feria V infra Hebd II Adventus</FONT></I>  <I><FONT SIZE='
+ -1' >&amp;</FONT><FONT COLOR="red"> S. Melchiadis Papæ et Martyris</FONT><
+ /I>
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=12-10-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:12-11-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371211
+SUMMARY:S. Damasi P. et Conf. (sdx)
+DESCRIPTION:Commemoratio: Feria VI infra Hebd II Adventus  & De IV die infra Octavam Concept. Immac. B.M.V.
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="purple"> Feria VI infra Hebd II Adventus</FONT></I>  <I><FONT SIZE=
+ '-1' >&amp;</FONT><FONT COLOR="blue"> De IV die infra Octavam Concept. Imm
+ ac. Beatæ Mariæ Virginis</FONT></I>
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=12-11-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:12-12-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371212
+SUMMARY:De V die infra Octavam Concept. Immac. B.M.V. (sdx)
+DESCRIPTION:Commemoratio: Sabbato infra Hebd II Adventus 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="purple"> Sabbato infra Hebd II Adventus</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=12-12-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:12-13-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371213
+SUMMARY:Dominica III Adventus (sdx Dominica II. cl.)
+DESCRIPTION:Commemoratio: S. Luciæ Vir. et M.  & De VI die infra Octavam Concept. Immac. B.M.V.
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="red"> S. Luciæ Virginis et Martyris</FONT></I>  <I><FONT SIZE='-1' 
+ >&amp;</FONT><FONT COLOR="blue"> De VI die infra Octavam Concept. Immac. B
+ eatæ Mariæ Virginis</FONT></I>
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=12-13-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:12-14-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371214
+SUMMARY:De VII die infra Octavam Concept. Immac. B.M.V. (sdx)
+DESCRIPTION:Commemoratio: Feria II infra Hebd III Adventus 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="purple"> Feria II infra Hebd III Adventus</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=12-14-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:12-15-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371215
+SUMMARY:In Octava Concept. Immac. B.M.V. (dxm)
+DESCRIPTION:Commemoratio: Feria III infra Hebd III Adventus 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="purple"> Feria III infra Hebd III Adventus</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=12-15-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:12-16-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371216
+SUMMARY:S. Eusebii Ep. et M. (sdx)
+DESCRIPTION:Commemoratio: Feria IV Quattuor Temporum in Adventu 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="purple"> Feria IV Quattuor Temporum in Adventu</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=12-16-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:12-17-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371217
+SUMMARY:Feria V infra Hebd. III Adventus (Fer. maj.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=12-17-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:12-18-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371218
+SUMMARY:Feria VI Quattuor Temporum in Adventu (Fer. maj.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=12-18-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:12-19-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371219
+SUMMARY:Sabbato Quattuor Temporum in Adventu (Fer. maj.)
+DESCRIPTION:Commemoratio  ad Missam tantum: In Vigilia S. Thomæ Ap. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio  ad Missam tantu
+ m:</FONT><I><FONT COLOR="purple"> In Vigilia S. Thomæ Ap.</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=12-19-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:12-20-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371220
+SUMMARY:Dominica IV Adventus (sdx Dominica II. cl.)
+DESCRIPTION:Transfer: In Vigilia S. Thomæ Ap. 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Transfer:</FONT><I><FONT COLO
+ R="purple"> In Vigilia S. Thomæ Ap.</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=12-20-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:12-21-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371221
+SUMMARY:S. Thomæ Ap. (dx II. cl.)
+DESCRIPTION:Commemoratio: Feria II infra Hebd IV Adventus 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="purple"> Feria II infra Hebd IV Adventus</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=12-21-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:12-22-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371222
+SUMMARY:Feria III infra Hebd. IV Adventus (Fer. maj.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=12-22-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:12-23-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371223
+SUMMARY:Feria IV infra Hebd. IV Adventus (Fer. maj.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=12-23-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:12-24-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371224
+SUMMARY:In Vigilia Nativitatis Domini (dx I. cl.)
+DESCRIPTION:Commemoratio: Feria V infra Hebd IV Adventus 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ COLOR="purple"> Feria V infra Hebd IV Adventus</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=12-24-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:12-25-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371225
+SUMMARY:In Nativitate Domini (dx I. cl.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=12-25-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:12-26-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371226
+SUMMARY:S. Stephani Protomartyris (dx II. cl.)
+DESCRIPTION:Commemoratio: Diei II infra Octavam Nativitatis 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > Diei II infra Octavam Nativitatis</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=12-26-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:12-27-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371227
+SUMMARY:S. Joannis Ap. et Evang. (dx II. cl.)
+DESCRIPTION:Commemoratio: Diei III infra Octavam Nativitatis 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > Diei III infra Octavam Nativitatis</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=12-27-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:12-28-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371228
+SUMMARY:Ss. Innocentium (dx II. cl.)
+DESCRIPTION:Commemoratio: Diei IV infra Octavam Nativitatis 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > Diei IV infra Octavam Nativitatis</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=12-28-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:12-29-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371229
+SUMMARY:S. Thomæ Cantuariensis Ep. et M. (dx)
+DESCRIPTION:Commemoratio: Diei V infra Octavam Nativitatis 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > Diei V infra Octavam Nativitatis</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=12-29-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:12-30-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371230
+SUMMARY:Dominica Infra Octavam Nativitatis (sdx Dom. min.)
+DESCRIPTION: 
+X-ALT-DESC;FMTTYPE=text/html: 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=12-30-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+BEGIN:VEVENT
+UID:12-31-2037-DivinoAfflatu-1954@divinumofficium
+DTSTAMP:20261205T211930
+DTSTART;VALUE=DATE:20371231
+SUMMARY:S. Silvestri P. et Conf. (dx)
+DESCRIPTION:Commemoratio: Diei VII infra Octavam Nativitatis 
+X-ALT-DESC;FMTTYPE=text/html:<FONT SIZE='-1' >Commemoratio:</FONT><I><FONT 
+ > Diei VII infra Octavam Nativitatis</FONT></I> 
+URL:https://divinumofficium.com/cgi-bin/horas/officium.pl?date1=12-31-2037&version=Divino%20Afflatu%20-%201954&dioecesis=Generale
+END:VEVENT
+END:VCALENDAR
