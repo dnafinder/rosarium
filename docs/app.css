@@ -44,3 +44,4 @@ footer{position:fixed;bottom:0;left:0;right:0;background:var(--fondo);border-top
 #corona i{width:1.1rem;height:1.1rem;border-radius:50%;border:2px solid var(--rosso)}
 #corona .detto{background:var(--rosso)}#corona .ora{box-shadow:0 0 0 3px var(--linea)}
 :root[data-lingua=due] .riga .it:has(>p.c:only-child){border:0!important;padding:0!important;margin-top:0!important}
+#daccapo{display:block;margin:.4rem auto 0;font:inherit;font-size:.85rem;background:none;border:0;color:var(--tenue);text-decoration:underline;padding:.3rem 1rem}

@@ -3,7 +3,7 @@ const main = $('#main'), piede = $('#piede');
 const leggi = (k, d) => { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch { return d; } };
 const salva = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
 
-const OPZ = Object.assign({ lingua: 'due', corpo: 1, tema: 'auto', vibra: true, salta: [] }, leggi('opzioni', {}));
+const OPZ = Object.assign({ lingua: 'due', corpo: 1, tema: 'auto', salta: [] }, leggi('opzioni', {}));
 const range = (a, b) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
 
 // numeri = posizione del blocco nel documento di origine (vedi strumenti/estrai.py)
@@ -117,9 +117,10 @@ async function inizio() {
     <p><b>${MISTERI[tipo].nome}</b></p>
     <p class="grado">${a ? ANTIFONE[a][0] : 'Triduo Sacro: nessuna antifona mariana'}${Lit.festaMariana(d, v) ? ' · festa mariana' : ''}</p></section>
   ${r && r.data === iso(d) ? `<a class="grande" href="#recita/${r.data}/${r.tipo}/${r.i}">Riprendi la recita</a>` : ''}
-  <a class="grande" href="#recita/${iso(d)}/${tipo}/0">Inizia il Rosario</a>
+  <a class="grande" id="inizia" href="#recita/${iso(d)}/${tipo}/0">${r && r.data === iso(d) ? 'Ricomincia da capo' : 'Inizia il Rosario'}</a>
   <p class="altri">Altri misteri: ${Object.keys(MISTERI).filter(k => k !== tipo).map(k => `<a href="#recita/${iso(d)}/${k}/0">${k}</a>`).join(' · ')}</p>
   <nav><a href="#libretto">Libretto</a><a href="#calendario">Calendario</a><a href="#opzioni">Opzioni</a></nav>`;
+  $('#inizia').onclick = () => { try { localStorage.removeItem('ripresa'); } catch {} grano = 0; ultimo = ''; };
 }
 
 let grano = 0, ultimo = '';
@@ -133,18 +134,28 @@ async function recita(data, tipo, i) {
   main.innerHTML = blocchi(p.l);
   window.scrollTo(0, 0); ricorda(); acceso(true);
   const vai = n => location.replace(`#recita/${data}/${tipo}/${n}`);
-  const vibra = x => { if (OPZ.vibra && navigator.vibrate) navigator.vibrate(x); };
   piede.hidden = false;
-  piede.innerHTML = `${p.grani ? '<div id="corona"></div>' : ''}<div class="comandi"><button id="indietro">‹ Indietro</button><button id="avanti"></button></div>`;
+  piede.innerHTML = `${p.grani ? '<div id="corona"></div>' : ''}<div class="comandi"><button id="indietro">‹ Indietro</button><button id="avanti"></button></div><button id="daccapo">Ricomincia da capo</button>`;
   const disegna = () => {
     if (p.grani) $('#corona').innerHTML = range(1, p.grani).map(n => `<i class="${n <= grano ? 'detto' : n === grano + 1 ? 'ora' : ''}"></i>`).join('');
     $('#avanti').textContent = p.grani && grano < p.grani ? `Ave ${grano + 1} di ${p.grani}` : i === seq.length - 1 ? 'Fine' : 'Avanti ›';
+  };
+  $('#daccapo').onclick = e => {
+    const t = e.currentTarget;
+    if (!t.dataset.sicuro) {
+      t.dataset.sicuro = '1'; t.textContent = 'Tocca ancora per ricominciare';
+      setTimeout(() => { delete t.dataset.sicuro; t.textContent = 'Ricomincia da capo'; }, 3000);
+      return;
+    }
+    try { localStorage.removeItem('ripresa'); } catch {}
+    grano = 0; ultimo = '';
+    if (i) vai(0); else recita(data, tipo, 0);
   };
   $('#indietro').onclick = () => {
     if (p.grani && grano > 0) { grano--; ricorda(); disegna(); } else if (i) vai(i - 1); else location.hash = '';
   };
   $('#avanti').onclick = () => {
-    if (p.grani && grano < p.grani) { grano++; ricorda(); disegna(); vibra(grano === p.grani ? [300, 150, 300] : 100); return; }
+    if (p.grani && grano < p.grani) { grano++; ricorda(); disegna(); return; }
     if (i === seq.length - 1) { try { localStorage.removeItem('ripresa'); } catch {} location.hash = ''; } else vai(i + 1);
   };
   disegna();
@@ -191,21 +202,12 @@ function opzioni() {
     <label>Lingua ${sel('lingua', [['due', 'Latino e italiano'], ['la', 'Solo latino'], ['it', 'Solo italiano']])}</label>
     <label>Grandezza del testo ${sel('corpo', [[0.9, 'Piccolo'], [1, 'Normale'], [1.2, 'Grande'], [1.45, 'Molto grande']])}</label>
     <label>Tema ${sel('tema', [['auto', 'Come il telefono'], ['chiaro', 'Chiaro'], ['notte', 'Notte']])}</label>
-    <label><input type="checkbox" id="vibra" ${OPZ.vibra ? 'checked' : ''}> Vibrazione ai grani</label>
-    <button type="button" id="prova">Prova la vibrazione</button>
-    <p class="grado" id="esito"></p>
     <fieldset><legend>Parti da includere nella recita</legend>
     ${Object.entries(FACOLTATIVE).map(([k, n]) => `<label><input type="checkbox" data-parte="${k}" ${OPZ.salta.includes(k) ? '' : 'checked'}> ${n}</label>`).join('')}</fieldset></form>`;
   main.querySelector('form').onchange = () => {
     main.querySelectorAll('select').forEach(s => OPZ[s.dataset.k] = s.dataset.k === 'corpo' ? +s.value : s.value);
-    OPZ.vibra = $('#vibra').checked;
     OPZ.salta = [...main.querySelectorAll('[data-parte]')].filter(c => !c.checked).map(c => c.dataset.parte);
     salva('opzioni', OPZ); applica();
-  };
-  $('#prova').onclick = () => {
-    const ok = navigator.vibrate ? navigator.vibrate([300, 150, 300]) : false;
-    $('#esito').textContent = ok ? 'Comando inviato. Se non senti nulla, controlla le impostazioni di vibrazione del telefono e il risparmio energetico.'
-      : 'Questo browser non permette la vibrazione.';
   };
 }
 
