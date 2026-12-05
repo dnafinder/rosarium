@@ -1,0 +1,1225 @@
+# English column. "@key | source" then one line per paragraph of the Italian original.
+# Sources: R=The Raccolta (London 1910) number; DO=Divinum Officium (MIT, see calendario/LICENSE-DivinumOfficium);
+# DR=Douay-Rheims; T=translated by Claude (AI) for this app, to be reviewed; U=received form in common use, written from memory.
+# Ephesians (@21.1) and the Magnificat are Douay-Rheims; the Magnificat and Psalm 90 were checked against Divinum Officium,
+# Ephesians was written from memory and not checked word for word.
+# After editing: python3 strumenti/inglese.py
+
+@7 | DR Ps 113:9
+Not to us, O Lord, not to us; but to thy name give glory · Ps 115:1
+@11 | T
+Spiritual preparation for the Holy Rosary
+@13.0 | T
+SIGN OF THE CROSS
+@13.1 | DO
+In the name of the Father ✠ and of the Son, and of the Holy Ghost. Amen.
+V. O Lord, open thou my lips,
+R. And my mouth shall declare thy praise.
+V. Our help is in the name of the Lord,
+R. Who made heaven and earth.
+@15.0 | T
+CONFITEOR
+@15.1 | DO Ordo
+I confess to almighty God, to blessed Mary ever Virgin, to blessed Michael the Archangel, to blessed John the Baptist, to the holy Apostles Peter and Paul, to all the Saints, and to you, brethren, that I have sinned exceedingly in thought, word and deed: through my fault, through my fault, through my most grievous fault. Therefore I beseech blessed Mary ever Virgin, blessed Michael the Archangel, blessed John the Baptist, the holy Apostles Peter and Paul, all the Saints, and you, brethren, to pray to the Lord our God for me.
+@17.0 | T
+ACT OF CONTRITION
+@17.1 | T
+O my God, with all my heart I am sorry for all my sins and I detest them, because by sinning I have not only deserved the punishments justly established by Thee, but above all because I have offended Thee, the Sovereign Good, worthy to be loved above all things. Therefore I firmly resolve, with the help of thy grace, to sin no more and to avoid the near occasions of sin. Amen.
+@17.2 | T
+GLORIA
+@17.3 | DO Ordo
+Glory be to God on high, and on earth peace to men of good will. We praise Thee. We bless Thee. We adore Thee. We glorify Thee. We give Thee thanks for Thy great glory. O Lord God, heavenly King, God the Father almighty. O Lord Jesus Christ, the only begotten Son. O Lord God, Lamb of God, Son of the Father. Who takest away the sins of the world, have mercy on us. Who takest away the sins of the world, receive our prayer. Who sittest at the right hand of the Father, have mercy on us. For Thou only art holy. Thou only art the Lord. Thou only art most high, O Jesus Christ. Together with the Holy Ghost in the glory of God the Father. Amen.
+@19.0 | T
+THE ARMOUR OF GOD
+@19.1 | T
+O Breastplate of the Redeemer's Blood, defend me in all my ways and in my spiritual combats; surround my thoughts, my strength and my senses with thy protecting breastplate; pour thy Power into my body. Let not the fiery arrows of the wicked one strike me in body or in soul; let neither poison, spell nor occult art harm me; let no spirit, with or without a body, disturb me. May Satan and the legions of the wicked flee from me when they see the protection of the breastplate of thy Blood. From every evil and danger deliver me, O glorious Blood of the Redeemer, that I may fulfil the mission entrusted to me and give glory to God. Freely and willingly I consecrate myself and my family to the power of thy redeeming Blood. Lord Jesus, deliver me, my family and all my dear ones from every evil and danger. Amen.
+@21.0 | T
+LETTER TO THE EPHESIANS
+6:10–18
+@21.1 | DR Eph 6:10-18
+Finally, brethren, be strengthened in the Lord, and in the might of his power. Put you on the armour of God, that you may be able to stand against the deceits of the devil. For our wrestling is not against flesh and blood; but against principalities and powers, against the rulers of the world of this darkness, against the spirits of wickedness in the high places. Therefore take unto you the armour of God, that you may be able to resist in the evil day, and to stand in all things perfect. Stand therefore, having your loins girt about with truth, and having on the breastplate of justice, and your feet shod with the preparation of the gospel of peace: in all things taking the shield of faith, wherewith you may be able to extinguish all the fiery darts of the most wicked one. And take unto you the helmet of salvation, and the sword of the Spirit, which is the word of God. By all prayer and supplication praying at all times in the spirit; and in the same watching with all instance and supplication for all the saints.
+@23.0 | T
+PSALM 90
+Heb. 91
+@23.1 | DO/DR Psalm 90
+He that dwelleth in the aid of the most High, shall abide under the protection of the God of Jacob. He shall say to the Lord: Thou art my protector, and my refuge: my God, in him will I trust. For he hath delivered me from the snare of the hunters: and from the sharp word. He will overshadow thee with his shoulders: and under his wings thou shalt trust. His truth shall compass thee with a shield: thou shalt not be afraid of the terror of the night. Of the arrow that flieth in the day, of the business that walketh about in the dark: of invasion, or of the noonday devil. A thousand shall fall at thy side, and ten thousand at thy right hand: but it shall not come nigh thee. But thou shalt consider with thy eyes: and shalt see the reward of the wicked. Because thou, O Lord, art my hope: thou hast made the most High thy refuge. There shall no evil come to thee: nor shall the scourge come near thy dwelling. For he hath given his angels charge over thee; to keep thee in all thy ways. In their hands they shall bear thee up: lest thou dash thy foot against a stone. Thou shalt walk upon the asp and the basilisk: and thou shalt trample under foot the lion and the dragon. Because he hoped in me I will deliver him: I will protect him because he hath known my name. He shall cry to me, and I will hear him: I am with him in tribulation, I will deliver him, and I will glorify him. I will fill him with length of days; and I will shew him my salvation.
+@26.0 | T
+TO SAINT MICHAEL THE ARCHANGEL
+@26.1 | U
+Saint Michael the Archangel, defend us in battle; be our protection against the wickedness and snares of the devil. May God rebuke him, we humbly pray: and do thou, O Prince of the heavenly host, by the power of God, thrust into hell Satan and all the evil spirits who prowl about the world seeking the ruin of souls. Amen.
+@29.0 | T
+CROSS OF SAINT BENEDICT
+@29.1 | T
+May the holy Cross be my light,
+never let the dragon be my guide.
+Begone, Satan!
+Never tempt me with vain things:
+evil is what thou offerest,
+drink thy poison thyself!
+@32.0 | T
+CROSS OF SAINT ZACHARY
+@34 | T
+Against pestilence
+@35.0 | T
+May the Cross of Christ save me.
+@35.1 | T
+May the zeal of thy house deliver me.
+@35.2 | T
+The Cross of Christ conquers, reigns, commands; by the sign of the Cross deliver me, O Lord, from this pestilence.
+@35.3 | T
+My God, drive the pestilence from this place and deliver me.
+@35.4 | T
+Into thy hands I commend my spirit, my heart and my body.
+@35.5 | T
+Before heaven and earth God was, and God is mighty to deliver me from this pestilence.
+@35.6 | T
+The Cross of Christ is mighty to drive the pestilence from this place and from my body.
+@35.7 | T
+It is good to wait in silence for the help of God, that he may drive the pestilence from me.
+@35.8 | T
+I have inclined my heart to do thy justifications; let me not be confounded, for I call upon thee.
+@35.9 | T
+I envied the unjust, seeing the prosperity of the wicked, and I have hoped in thee.
+@35.10 | T
+May the Cross of Christ put the demons to flight and drive away corrupt air and pestilence.
+@35.11 | T
+I am salvation, saith the Lord; call upon me and I will hear thee, and deliver thee from this pestilence.
+@35.12 | T
+Deep calleth on deep, and with thy voice thou hast cast out demons: deliver me from this pestilence.
+@35.13 | T
+Blessed is the man whose hope is the name of the Lord, and who hath not had regard to vanities and lying follies.
+@35.14 | T
+May the Cross of Christ, once a reproach and a scorn and now glory and nobility, be my salvation and drive from me the devil, corrupt air and pestilence.
+@35.15 | T
+May zeal for the honour of God convert me before I die, and in thy name save me from this pestilence.
+@37.0 | T
+May the sign of the Cross deliver the people of God, and from this pestilence those who trust in it.
+@37.1 | T
+Is this the return thou makest to the Lord, O foolish and senseless people? Pay thy vows to the most High.
+@37.2 | T
+Let my tongue cleave to my jaws if I do not bless thee: deliver those that hope in thee; in thee I trust, deliver me, O God, from this pestilence, and this place wherein thy name is invoked.
+@37.3 | T
+There was darkness over the whole earth at thy death, O Lord my God: may the power of the devil become weak and darkened, for to this end the Son of God came, to destroy the works of the devil; by thy power drive this pestilence from this place and from me thy servant, and let the corrupt air depart from me into the outer darkness.
+@37.4 | T
+May the Cross of Christ defend us and drive the pestilence from this place and from me thy servant, for thou art good and merciful, of great compassion, and faithful.
+@37.5 | T
+Blessed is the man who hath not had regard to vanities and lying follies: in the evil day the Lord will deliver him. O Lord, in thee have I hoped: deliver me from this pestilence.
+@37.6 | T
+The Lord is become my refuge, for in thee have I hoped: deliver me from this pestilence.
+@37.7 | T
+Look upon me and have mercy on me, O Lord my God Adonai, from thy holy dwelling of majesty, and in thy mercy deliver me from this pestilence.
+@37.8 | T
+Thou art my salvation: heal me and I shall be healed, save me and I shall be saved.
+@41 | T
+Introductory prayers of the Rosary
+@44.0 | T
+Come, Holy Ghost
+@44.1 | T
+Come, Holy Ghost, and send from heaven a ray of thy light. Come, Father of the poor; come, giver of gifts; come, light of hearts. Best comforter, sweet guest of the soul, sweetest relief. In labour rest, in heat coolness, in weeping solace. O most blessed light, fill the inmost heart of thy faithful. Without thy power there is nothing in man, nothing that is without fault. Wash what is soiled, water what is parched, heal what is wounded. Bend what is stiff, warm what is cold, straighten what is gone astray. Grant to thy faithful, who trust in thee, the sevenfold sacred gifts. Grant the reward of virtue, grant a happy death, grant eternal joy. Amen.
+@46 | T
+Indulgence: 5 years; plenary monthly
+@48.0 | DO
+HAIL, HOLY QUEEN
+@48.1 | DO Mariaant
+Hail, holy Queen, Mother of Mercy, our life, our sweetness, and our hope, hail. To thee do we cry, poor banished children of Eve. To thee do we send up our sighs, mourning and weeping in this valley of tears. Turn then, most gracious Advocate, thine eyes of mercy toward us. And after this our exile show unto us the blessed fruit of thy womb, Jesus. O clement, O loving, O sweet Virgin Mary.
+V. Allow me to praise thee, holy Virgin.
+R. Give me strength against thine enemies.
+@50 | T
+Indulgence: 5 years; 7 years in the month of May; plenary monthly
+@52.0 | T
+LET US PRAY
+@52.1 | T
+O almighty God, as we meditate upon the venerable mysteries of the most holy Rosary, faithfully dedicated by thy Church in honour of the Mother of God and ever Virgin Mary, accompany them with thy gracious favour: that to all who hope in Thee Thou mayest show the gift of thy help, and that the virtue of the mysteries and the fruit of our desires may be obtained. Through the same Christ our Lord. Amen.
+@54.0 | T
+OFFERING TO OUR LADY OF POMPEII
+@54.1 | T
+O Mary, Queen of the Rosary, dispenser of graces in the Valley of Pompeii, sweet Lady of my heart, accept today this chaplet which I offer Thee, that Thou mayest deign to spread thy Love in my heart and in the hearts of all who honour Thee with this homage. I would that the whole world might know thy wonders and graces from thy most dear Shrine of Pompeii, that the whole world might love Thee and experience the power of thy intercession, which is the fruit of thy abundant mercy. Grant that all sinners on earth may come to thy feet and, repentant, find Jesus, who is the fount of peace and of true happiness; and by thy intercession grant that I too, at the end of my life, may find Him. My Guardian Angel, Saint Dominic my father and Saint Catherine my mother, Saint Michael the Archangel and all ye nine Choirs of Angels, quicken in me the wounds of Jesus Christ and clothe Mary with a precious crown.
+@58 | T
+Recitation of the Holy Rosary
+@61 | T
+For the recitation of the Rosary: 5 years; plenary monthly
+@65.0 | DO
+O GOD, COME TO MY ASSISTANCE
+@65.1 | DO Prayers
+V. O God, come to my assistance;
+R. O Lord, make haste to help me.
+@67.0 | T
+GLORY BE
+@67.1 | DO Prayers
+Glory be to the Father, and to the Son, and to the Holy Ghost. As it was in the beginning, is now, and ever shall be, world without end. Amen.
+@69.0 | T
+ANGEL OF GOD
+@69.1 | R 296
+O Angel of God, whom God hath appointed to be my guardian, enlighten and protect, direct and govern me. Amen.
+@71 | T
+Indulgence: 300 days; plenary monthly and on the feast of the Guardian Angels
+@75 | T
+At the beginning of the Holy Rosary
+@77.0 | T
+CREDO
+On the Crucifix
+@77.1 | DO Ordo (Nicene)
+I believe in one God, the Father almighty, Maker of heaven and earth, and of all things, visible and invisible. And in one Lord Jesus Christ, the only begotten Son of God. And born of the Father, before all ages. God of God: Light of Light: true God of true God. Begotten, not made, consubstantial with the Father, by whom all things were made. Who, for us men, and for our salvation, came down from heaven. (Here kneel down.) And became incarnate by the Holy Ghost of the Virgin Mary: and was made man. He was crucified also for us, suffered under Pontius Pilate, and was buried. And the third day He rose again according to the Scriptures. And ascended into heaven, and sitteth at the right hand of the Father. And He shall come again with glory to judge both the living and the dead, of whose kingdom there shall be no end. And in the Holy Ghost, the Lord and Giver of Life, proceeding from the Father and the Son. Who together, with the Father and the Son, is adored and glorified: Who spoke by the prophets. And in one, holy, Catholic and Apostolic Church. I confess one baptism for the remission of sins. And I look for the resurrection of the dead. And the life of the world to come. Amen.
+@79.0 | T
+OUR FATHER
+On the first large bead
+@79.1 | DO Prayers
+Our Father, who art in heaven, hallowed be thy name. Thy kingdom come. Thy will be done on earth as it is in heaven. Give us this day our daily bread. And forgive us our trespasses, as we forgive those who trespass against us. And lead us not into temptation: but deliver us from evil.
+@81.0 | T
+ACT OF FAITH
+On the first small bead
+@81.1 | T + DO
+O Lord God, with firm faith I believe and confess each and every truth which the holy Catholic Church proposes: because Thou, O God, hast revealed them all, Thou who art eternal Truth and Wisdom, who canst neither deceive nor be deceived. In this faith I wish to live and die.
+Hail Mary, full of grace, the Lord is with thee; blessed art thou among women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.
+@83.0 | T
+ACT OF HOPE
+On the second small bead
+@83.1 | T + DO
+O Lord God, by thy grace I hope for the pardon of all my sins and, after this life, eternal happiness: because Thou hast promised it, who art infinitely powerful, faithful, kind and merciful. In this hope I wish to live and die.
+Hail Mary, full of grace, the Lord is with thee; blessed art thou among women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.
+@83.2 | T
+ACT OF CHARITY
+On the third small bead
+@83.3 | T + DO
+O Lord God, I love Thee above all things, and my neighbour for love of Thee, because Thou art the sovereign, infinite and most perfect Good, worthy of all love. In this charity I wish to live and die.
+Hail Mary, full of grace, the Lord is with thee; blessed art thou among women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.
+@85.0 | T
+GLORY BE
+On the second large bead
+@85.1 | DO Prayers
+Glory be to the Father, and to the Son, and to the Holy Ghost. As it was in the beginning, is now, and ever shall be, world without end. Amen.
+@87.0 | R 196
+REMEMBER
+At the centre piece
+@87.1 | R 196
+Remember, O most gracious Virgin Mary, that never was it known that anyone who fled to thy protection, implored thy help, or sought thy intercession, was left unaided. Inspired with this confidence, I fly unto thee, O Virgin of virgins, my mother; to thee I come, before thee I stand, sinful and sorrowful; O Mother of the Word Incarnate, despise not my petitions; but in thy clemency hear and answer me.
+@89 | T
+Indulgence: 3 years; plenary monthly
+@91 | T (poem kept in Italian)
+From Dante, «Paradiso» XXXIII – Saint Bernard's prayer to the Virgin (Italian original)
+@114 | T
+General form of the Rosary
+@116.0 | T
+ON THE LARGE BEADS
+@116.1 | DO Prayers
+Our Father, who art in heaven, hallowed be thy name. Thy kingdom come. Thy will be done on earth as it is in heaven. Give us this day our daily bread. And forgive us our trespasses, as we forgive those who trespass against us. And lead us not into temptation: but deliver us from evil.
+@118.0 | T
+ON THE SMALL BEADS
+@118.1 | DO Prayers
+Hail Mary, full of grace, the Lord is with thee; blessed art thou among women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.
+@120.0 | T
+AT THE END OF THE DECADE
+@120.1 | DO Prayers
+Glory be to the Father, and to the Son, and to the Holy Ghost. As it was in the beginning, is now, and ever shall be, world without end. Amen.
+@122.0 | T
+O MY JESUS
+@122.1 | U
+O my Jesus, forgive us our sins, save us from the fire of hell, lead all souls to heaven, especially those most in need of thy mercy. Amen.
+@124.0 | T
+ACT OF REPARATION
+@124.1 | T
+My God, I believe, I adore, I hope in Thee and I love Thee. I ask pardon for those who do not believe, do not adore, do not hope and do not love Thee. Most Holy Trinity, Father, Son and Holy Ghost, I adore Thee profoundly and I offer Thee the most precious Body, Blood, Soul and Divinity of thy most beloved Son, our Lord Jesus Christ, present in all the tabernacles of the world, in reparation for the outrages, sacrileges and indifference by which He Himself is offended. And through the infinite merits of his most Sacred Heart and the intercession of the Immaculate Heart of Mary, I beg of Thee the conversion of poor sinners. Amen.
+@124.3 | U
+Jesus, Mary, Joseph!
+@126 | T
+Indulgence: 7 years; plenary monthly
+@127.1 | R 56
+Jesus, meek and humble of heart, make our heart like unto thine.
+@129 | T
+Indulgence: 500 days; plenary monthly
+@130.1 | R 486
+All for Thee, most Sacred Heart of Jesus.
+@131 | T
+Indulgence: 300 days
+@132.1 | R 162
+Sweet Heart of my Jesus, make me love Thee ever more and more!
+@134 | T
+Indulgence: 300 days; plenary monthly
+@135.1 | R 259
+Sweet Heart of Mary, be my salvation.
+@137 | T
+Indulgence: 300 days; plenary monthly
+@138.1 | R 248
+Blessed be the holy and Immaculate Conception of the most blessed Virgin Mary, Mother of God.
+@140 | T
+Indulgence: 300 days; plenary monthly
+@141.1 | R 249
+O Mary, conceived without sin, pray for us who have recourse to thee.
+@143 | T
+Indulgence: 300 days; plenary monthly
+@144.1 | T
+Queen of the most holy Rosary, pray for us.
+@146 | T
+Indulgence: 300 days
+@147.1 | T
+Mary, Mother of grace,
+Mother of mercy,
+do thou protect us from the enemy
+and receive us at the hour of death.
+@149 | T
+Indulgence: 300 days; plenary monthly
+@150.1 | T
+Remember, O Virgin Mother of God, when thou shalt stand in the sight of the Lord, to speak good things for us, and to turn away his indignation from us.
+@152 | T
+Indulgence: 300 days; plenary monthly
+@156 | T
+Joyful Mysteries
+@158 | T
+Monday and Thursday
+@159.0 | T
+WHOM THOU, O VIRGIN, DIDST CONCEIVE.
+First Mystery
+@159.1 | T
+In the first joyful mystery we contemplate how it was announced to most holy Mary by the Archangel Gabriel that she was to be the Mother of our Lord Jesus Christ (Lk 1:26-38).
+O Mary, spotless lily of purity, by that joy which thou didst feel when, at the message of the Archangel Gabriel, thou didst become Mother of God, obtain for me the virtue of purity and humility, that I may become thy worthy child and a brother of Jesus Christ.
+@161.0 | T
+WHOM THOU, O VIRGIN, DIDST CARRY WHEN VISITING ELIZABETH.
+Second Mystery
+@161.1 | T
+In the second joyful mystery we contemplate how the most holy Virgin visited Saint Elizabeth and remained with her three months (Lk 1:39-56).
+O Mary, Mother of grace and charity, by that joy which thou didst feel when, visiting Saint Elizabeth, thou didst bring gladness to the house of Zachary and the Baptist was sanctified at the sound of thy voice, visit my soul; let it hear the sound of thy motherly voice, and fill it with love of God and of neighbour.
+@164.0 | T
+WHOM THOU, O VIRGIN, DIDST BRING FORTH.
+Third Mystery
+@164.1 | T
+In the third joyful mystery we contemplate how, when her time was come, the Virgin Mary brought forth our Redeemer Jesus Christ in the city of Bethlehem (Lk 2:1-7).
+O Mary, mirror of humility and poverty, by that joy which thou didst feel when, turned away by the people of Bethlehem and forced to take shelter in a cold and dark stable, thou didst there give birth to the divine Redeemer, grant that I, loving contempt and poverty, may remain faithful to Grace and by good works deserve to obtain eternal salvation.
+@166.0 | T
+WHOM THOU, O VIRGIN, DIDST PRESENT IN THE TEMPLE.
+Fourth Mystery
+@166.1 | T
+In the fourth joyful mystery we contemplate how most holy Mary, on the day of her Purification, presented Jesus Christ our Lord in the Temple, in the arms of the holy old man Simeon (Lk 2:22-32).
+O Mary, perfect example of obedience and sacrifice, who, as Mediatrix between God and men, didst offer Jesus for us to the Eternal Father: lay thy Child upon my heart, that together with thee I may offer Him the sacrifice of my sorrows and of myself.
+@169.0 | T
+WHOM THOU, O VIRGIN, DIDST FIND IN THE TEMPLE.
+Fifth Mystery
+@169.1 | T
+In the fifth joyful mystery we contemplate how the Virgin Mary, having lost her Son and sought Him for three days, found Him on the third day in the Temple in the midst of the doctors, disputing, at the age of twelve years (Lk 2:41-52).
+O Mary, most shining example of patience, by that joy which thou didst feel when, after three days of anxious search, thou didst find Jesus in the Temple: grant that I too, imitating thee, seeking Jesus with loving sorrow at every moment of my life, may at last find Him in thy Arms at the hour of my death, never to lose Him again.
+@173 | T
+Sorrowful Mysteries
+@175 | T
+Tuesday and Friday
+@176.0 | T
+WHO SWEATED BLOOD.
+First Mystery
+@176.1 | T
+In the first sorrowful mystery we contemplate how our Lord Jesus Christ, praying in the garden, sweated blood (Mk 14:32-42).
+O Sorrowful Virgin, by the anguish of that most sad night, in which Jesus, in his agony in the garden of Olives, poured out a living sweat of blood for my ingratitude, and, betrayed, was bound like a criminal: obtain for me a perfect sorrow for my sins and perseverance in prayer, that I may never again betray the most loving Heart of Jesus.
+@178.0 | T
+WHO WAS SCOURGED.
+Second Mystery
+@178.1 | T
+In the second sorrowful mystery we contemplate how our Lord Jesus Christ was scourged in the house of Pilate with countless and most cruel blows (Mk 15:12-15).
+O most afflicted Mother, by that sorrow which thou didst suffer on seeing thy Son, Innocent and Holy, publicly stripped and torn with cruel scourges unto blood, obtain for me the spirit of true penance, and the virtue of chastity and of mortification of the senses, whose sins were the cause of the scourging of Jesus.
+@181.0 | T
+WHO WAS CROWNED WITH THORNS.
+Third Mystery
+@181.1 | T
+In the third sorrowful mystery we contemplate how our Lord Jesus Christ was crowned with most sharp thorns (Jn 19:2-4).
+O Sorrowful Mother, by that dreadful torment which pierced thy Heart when thou didst see Jesus, the King of glory, made the King of sorrow, crowned with thorns and ignominy, a reed in his hands, exposed to the mockery of the people: gird my mind and my heart with those thorns, that I may offend Him no more with depraved thoughts and affections; and obtain for me purity of mind and a right intention in all I do.
+@183.0 | T
+WHO CARRIED THE CROSS.
+Fourth Mystery
+@183.1 | T
+In the fourth sorrowful mystery we contemplate how our Lord Jesus Christ was condemned to death and, to his greater shame and pain, the heavy wood of the Cross was laid upon his shoulders (Jn 19:14-18).
+O desolate Mother, by the martyrdom of thy Heart, when thou didst meet thy Son bowed down under the weight of the Cross, marking with his Blood the way to Calvary: grant that I, embracing the Cross of Jesus, may follow Him with courage, bearing each day the cross of my sufferings with meekness and perfect conformity to the Will of God.
+@186.0 | T
+WHO WAS CRUCIFIED.
+Fifth Mystery
+@186.1 | T
+In the fifth sorrowful mystery we contemplate how our Lord Jesus Christ, having reached Mount Calvary, was stripped of his garments, and, fastened to the Cross with most cruel nails, died in the presence of his most afflicted Mother (Jn 19:25-30).
+O Queen of Martyrs, by the utmost torment of thy Heart, when thou didst see Jesus die on the Cross, amid a thousand pains, forsaken and without comfort: grant that I may die to myself, to the world and to sin, and live only in the Heart of Jesus, abandoned in his most holy Arms.
+@190 | T
+Glorious Mysteries
+@192 | T
+Wednesday and Saturday
+@193.0 | T
+WHO ROSE FROM THE DEAD.
+First Mystery
+@193.1 | T
+In the first glorious mystery we contemplate how our Lord Jesus Christ, on the third day after his death, gloriously rose again (Mt 28:1-10).
+O most holy Mother of God, by that joy which thou didst feel on seeing Jesus risen from the dead, encompassed with glory, obtain for me, I pray thee, that I too may rise from the death of sin to the life of Grace and Faith, and persevere in it to the last breath of my life.
+@195.0 | T
+WHO ASCENDED INTO HEAVEN.
+Second Mystery
+@195.1 | T
+In the second glorious mystery we contemplate how our Lord Jesus Christ, on the fortieth day after his Resurrection, ascended into heavenly glory (Lk 24:50-53).
+O supreme Queen of Heaven, by that joy which thou didst feel when thou sawest Jesus ascend in triumph into Heaven, as King of the universe and our Advocate with the Father: obtain for me also his blessing, that from a sinner it may change me into a saint, and, drawing me away from all earthly affection, kindle in me by the gift of hope the desire of Paradise.
+@198.0 | T
+WHO SENT THE HOLY GHOST.
+Third Mystery
+@198.1 | T
+In the third glorious mystery we contemplate how our Lord Jesus Christ sent the Holy Ghost from Heaven upon the Apostles, ten days after his Ascension (Acts 2:1-4).
+O Queen of the universe, by the joy which thou didst feel when the Holy Ghost descended upon thee and upon the Apostles: grant that He may come into my soul, and fill it with his gifts and his heavenly fruits: Charity, Joy, Patience and Peace of heart.
+@200.0 | T
+WHO ASSUMED THEE INTO HEAVEN.
+Fourth Mystery
+@200.1 | T
+In the fourth glorious mystery we contemplate how the Virgin Mary, her earthly life being ended, was assumed into heaven by the Angels (Apoc 12:1-4).
+O Queen, Lady of the Angels, by that joy which thou didst feel when, amid the Angelic Choirs, thou wast raised by thy Son, body and soul, to the Glory of Paradise: come, I pray thee, with Jesus to me at the hour of death, to help me and lead me with thee to eternal happiness.
+@203.0 | T
+WHO CROWNED THEE IN HEAVEN.
+Fifth Mystery
+@203.1 | T
+In the fifth glorious mystery we contemplate how the Virgin Mary, exalted above all the Saints, was crowned in heaven by the Lord as Queen of Angels and of men (Ps 45:10).
+O Lady of all the Saints, honour and joy of the human race, by the joy which thou didst feel when by the Most Holy Trinity thou wast crowned Queen of heaven and earth: kindle my heart with thy love and the love of God, that I may love and serve thee on earth, and after this life glorify thee in heaven, Queen of my heart.
+@207.0 | T
+THE MAGNIFICAT
+At the centre piece
+@207.1 | DR Lk 1:46-55
+My soul doth magnify the Lord.
+And my spirit hath rejoiced in God my Saviour.
+Because he hath regarded the humility of his handmaid; for behold from henceforth all generations shall call me blessed.
+Because he that is mighty hath done great things to me; and holy is his name.
+And his mercy is from generation unto generations, to them that fear him.
+He hath shewed might in his arm: he hath scattered the proud in the conceit of their heart.
+He hath put down the mighty from their seat, and hath exalted the humble.
+He hath filled the hungry with good things; and the rich he hath sent empty away.
+He hath received Israel his servant, being mindful of his mercy:
+As he spoke to our fathers, to Abraham and to his seed for ever.
+@209 | T
+Indulgence: 3 years; plenary monthly
+@222 | T
+Litany of Loreto
+@224.0 | R 189
+Lord, have mercy on us.
+@224.1 | R 189
+Christ, have mercy on us.
+@224.2 | R 189
+Lord, have mercy on us.
+@224.3 | R 189
+Christ, hear us.
+@224.4 | R 189
+Christ, graciously hear us.
+@224.5 | R 189
+God the Father of heaven, have mercy on us.
+@224.6 | R 189
+God the Son, Redeemer of the world, have mercy on us.
+@224.7 | R 189
+God the Holy Ghost, have mercy on us.
+@224.8 | R 189
+Holy Trinity, one God, have mercy on us.
+@225 | T
+To each invocation: pray for us
+@226.0 | R 189
+Holy Mary,
+@226.1 | R 189
+Holy Mother of God,
+@226.2 | R 189
+Holy Virgin of virgins,
+@226.3 | R 189
+Mother of Christ,
+@226.4 | R 189
+Mother of divine grace,
+@226.5 | R 189
+Mother most pure,
+@226.6 | R 189
+Mother most chaste,
+@226.7 | U
+Mother ever virgin,
+@226.8 | U
+Mother immaculate,
+@226.9 | R 189
+Mother most amiable,
+@226.10 | R 189
+Mother most admirable,
+@226.11 | R 189
+Mother of Good Counsel,
+@226.12 | R 189
+Mother of our Creator,
+@226.13 | R 189
+Mother of our Saviour,
+@226.14 | R 189
+Virgin most prudent,
+@226.15 | R 189
+Virgin most venerable,
+@226.16 | R 189
+Virgin most renowned,
+@226.17 | R 189
+Virgin most powerful,
+@226.18 | R 189
+Virgin most merciful,
+@226.19 | R 189
+Virgin most faithful,
+@226.20 | R 189
+Mirror of justice,
+@226.21 | R 189
+Seat of wisdom,
+@226.22 | U
+Cause of our joy,
+@226.23 | U
+Spiritual vessel,
+@226.24 | U
+Vessel of honour,
+@226.25 | U
+Singular vessel of devotion,
+@226.26 | U
+Mystical rose,
+@226.27 | U
+Tower of David,
+@228.0 | U
+Tower of ivory,
+@228.1 | U
+House of gold,
+@228.2 | U
+Ark of the covenant,
+@228.3 | U
+Gate of heaven,
+@228.4 | U
+Morning star,
+@228.5 | U
+Health of the sick,
+@228.6 | U
+Refuge of sinners,
+@228.7 | U
+Comforter of the afflicted,
+@228.8 | U
+Help of Christians,
+@228.9 | U
+Queen of Angels,
+@228.10 | U
+Queen of Patriarchs,
+@228.11 | U
+Queen of Prophets,
+@228.12 | U
+Queen of Apostles,
+@228.13 | U
+Queen of Martyrs,
+@228.14 | U
+Queen of Confessors,
+@228.15 | U
+Queen of Virgins,
+@228.16 | U
+Queen of all Saints,
+@228.17 | U
+Queen conceived without original sin,
+@228.18 | U
+Queen assumed into heaven,
+@228.19 | U
+Queen of the most holy Rosary,
+@228.20 | U
+Queen of peace,
+@228.21 | U
+Lamb of God, who takest away the sins of the world, spare us, O Lord.
+@228.22 | U
+Lamb of God, who takest away the sins of the world, graciously hear us, O Lord.
+@228.23 | U
+Lamb of God, who takest away the sins of the world, have mercy on us.
+@230 | T
+Indulgence: 7 years; plenary monthly
+@250 | T
+Litany of the Blessed Virgin Mary — Order of Preachers
+@252.0 | R 189
+Lord, have mercy on us.
+@252.1 | R 189
+Christ, have mercy on us.
+@252.2 | R 189
+Lord, have mercy on us.
+@252.3 | R 189
+Christ, hear us.
+@252.4 | R 189
+Christ, graciously hear us.
+@252.5 | R 189
+God the Father of heaven, have mercy on us.
+@252.6 | R 189
+God the Son, Redeemer of the world, have mercy on us.
+@252.7 | R 189
+God the Holy Ghost, have mercy on us.
+@252.8 | R 189
+Holy Trinity, one God, have mercy on us.
+@253 | T
+To each invocation «Holy Mary» is prefixed and «pray for us» added
+@254 | T
+Monday
+@255.0 | T
+hope of the wretched and sweet consolation of the troubled,
+@255.1 | T
+most holy Mother of Christ,
+@255.2 | T
+Virgin Mother of God,
+@255.3 | T
+Mother unwedded,
+@255.4 | T
+Mother inviolate,
+@255.5 | T
+Virgin of virgins,
+@255.6 | T
+Virgin perpetual,
+@255.7 | T
+full of the grace of God,
+@255.8 | T
+daughter of the eternal King,
+@255.9 | T
+Mother and Spouse of Christ,
+@255.10 | T
+temple of the Holy Ghost,
+@255.11 | T
+Queen of heaven,
+@255.12 | T
+Lady of the Angels,
+@255.13 | T
+ladder of God,
+@255.14 | T
+gate of Paradise,
+@255.15 | T
+our Mother and Lady,
+@255.16 | T
+our true hope,
+@255.17 | T
+new Mother,
+@255.18 | T
+faith of all the faithful,
+@260 | T
+Tuesday
+@261.0 | T
+perfect charity of God,
+@261.1 | T
+our empress,
+@261.2 | T
+fount of sweetness,
+@261.3 | T
+Mother of mercy,
+@261.4 | T
+Mother of the eternal Prince,
+@261.5 | T
+Mother of true counsel,
+@261.6 | T
+Mother of true faith,
+@261.7 | T
+our resurrection,
+@261.8 | T
+through whom every creature is renewed,
+@261.9 | T
+who bringest forth the eternal Light,
+@261.10 | T
+who bearest Him that upholdeth all things,
+@261.11 | T
+strength of the divine Incarnation,
+@262 | T
+Wednesday
+@263.0 | T
+bridal chamber of the heavenly treasure,
+@263.1 | T
+who bringest forth the Creator of all things,
+@263.2 | T
+secret of the heavenly counsel,
+@263.3 | T
+our true salvation,
+@263.4 | T
+treasure of the faithful,
+@263.5 | T
+most beautiful Lady,
+@263.6 | T
+rainbow full of gladness,
+@263.7 | T
+Mother of true joy,
+@263.8 | T
+our way to the Lord,
+@263.9 | T
+our advocate,
+@263.10 | T
+most radiant star of heaven,
+@263.11 | T
+brighter than the moon,
+@263.12 | T
+who dost surpass the sun in splendour,
+@263.13 | T
+Mother of the eternal God,
+@263.14 | T
+who dispellest the darkness of eternal night,
+@264 | T
+Thursday
+@265.0 | T
+who blottest out the decree of our perdition,
+@265.1 | T
+fount of true wisdom,
+@265.2 | T
+light of right knowledge,
+@265.3 | T
+our inestimable joy,
+@265.4 | T
+our reward,
+@265.5 | T
+desire of the heavenly country,
+@265.6 | T
+mirror of divine contemplation,
+@265.7 | T
+most blessed among all the Blessed,
+@265.8 | T
+most worthy of all praise,
+@265.9 | T
+most clement Lady,
+@265.10 | T
+comforter of those who fly to thee,
+@265.11 | T
+full of pity,
+@265.12 | T
+overflowing with all sweetness,
+@267 | T
+Friday
+@268.0 | T
+beauty of the Angels,
+@268.1 | T
+flower of the Patriarchs,
+@268.2 | T
+humility of the Prophets,
+@268.3 | T
+treasure of the Apostles,
+@268.4 | T
+praise of the Martyrs,
+@268.5 | T
+glory of Priests,
+@268.6 | T
+ornament of Virgins,
+@268.7 | T
+lily of chastity,
+@268.8 | T
+blessed above all women,
+@268.9 | T
+ransom of all the lost,
+@268.10 | T
+praise of all the just,
+@268.11 | T
+knowing the secrets of God,
+@268.12 | T
+most holy among all women,
+@269 | T
+Saturday
+@270.0 | T
+most resplendent Lady,
+@270.1 | T
+pearl of the heavenly Spouse,
+@270.2 | T
+palace of Christ,
+@270.3 | T
+immaculate Virgin,
+@270.4 | T
+temple of the Lord,
+@270.5 | T
+glory of Jerusalem,
+@270.6 | T
+joy of Israel,
+@270.7 | T
+daughter of God,
+@270.8 | T
+most beloved Spouse of Christ,
+@270.9 | T
+star of the sea,
+@270.10 | T
+stretch forth thy hand and touch our heart,
+@270.11 | T
+to enlighten and deliver us sinners,
+@270.12 | T
+diadem upon the head of the Most High King,
+@270.13 | T
+most worthy of all honour,
+@270.14 | T
+full of all sweetness,
+@270.15 | T
+merit of the heavenly Kingdom,
+@271 | T
+Sunday
+@272.0 | T
+gate of heavenly life,
+@272.1 | T
+gate shut and open,
+@272.2 | T
+through which one enters to the Lord,
+@272.3 | T
+unfading rose,
+@272.4 | T
+more precious than the whole world,
+@272.5 | T
+more desirable than all treasure,
+@272.6 | T
+higher than heaven,
+@272.7 | T
+purer than the Angels,
+@272.8 | T
+joy of the Archangels,
+@272.9 | T
+exultation of all the Saints,
+@272.10 | T
+our honour, praise, glory and trust,
+@273 | T
+Conclusion
+@274.0 | T
+Daughter of God, Mary, look upon us.
+@274.1 | T
+Daughter of Joachim, Mary, love us.
+@274.2 | T
+Daughter of Anne, Mary, receive us.
+@274.3 | T
+Lamb of God, Thou gate of hope, lead us to thy Son.
+@274.4 | T
+Lamb of God, unite us to Him, virginal lily.
+@274.5 | T
+Lamb of God, grant the Kingdom of rest after our exile.
+@278 | T
+Final antiphons
+@280.0 | T
+O GLORIOUS LADY
+@280.1 | T
+O glorious Lady, / exalted above the stars, / thou didst nurse at thy sacred breast / Him who in his providence created thee.
+What unhappy Eve took from us, / thou dost restore through thy holy Offspring; / that the sorrowful may enter among the stars, / thou art become the window of heaven.
+Thou art the door of the high King / and the shining gateway of light; / O ransomed nations, acclaim / the life given through the Virgin.
+Glory to Thee, O Lord, / who wast born of the Virgin, / with the Father and the Holy Ghost, / for everlasting ages. Amen.
+@282 | T
+Indulgence: 3 years; plenary monthly
+@284 | T
+Nine Hail Marys
+@285.0 | T
+Hail Mary, for thy most holy charity,
+@285.1 | T
+Hail Mary, for thy most profound humility,
+@285.2 | T
+Hail Mary, for thy most perfect obedience,
+@285.3 | T
+Hail Mary, for thy most pure chastity,
+@285.4 | T
+Hail Mary, for thy most ardent devotion,
+@285.5 | T
+Hail Mary, for thy most abundant compassion,
+@285.6 | T
+Hail Mary, for thy most resplendent purity,
+@285.7 | T
+Hail Mary, for thy most tender sweetness,
+@285.8 | T
+Hail Mary, for thy most magnificent praise,
+@288 | T
+On the Feasts of the Blessed Virgin Mary
+@289.1 | DO
+V. Pray for us, Queen of the most holy Rosary.
+R. That we may be made worthy of the promises of Christ.
+@290 | T
+Let us pray
+@291.1 | T
+O God, whose only-begotten Son, by his life, death and resurrection, has purchased for us the rewards of eternal salvation: grant, we beseech Thee, that, venerating these mysteries in the most holy Rosary of the Blessed Virgin Mary, we may imitate what they contain and obtain what they promise. Through the same Christ our Lord. Amen.
+@292 | T
+Antiphon
+@293.1 | T
+We fly to thy protection, O holy Mother of God: despise not the petitions of us who are in trial, but deliver us always from all danger, O glorious and blessed Virgin.
+@294 | T
+Indulgence: 5 years; plenary monthly
+@296 | T
+From the Vigil of the First Sunday
+@297 | T
+of Advent to Christmas Eve
+@298.1 | DO Mariaant
+V. The Angel of the Lord announced unto Mary.
+R. And she conceived of the Holy Spirit.
+@299 | T
+Let us pray
+@300.1 | T
+O God, who didst will that thy Word, at the message of the Angel, should take flesh in the womb of the Blessed Virgin Mary: grant to us thy suppliants that, believing her to be truly the Mother of God, we may be helped before Thee by her intercession. Through the same Christ our Lord. Amen.
+@301 | T
+Antiphon
+@302.1 | T
+O holy Mother of the Redeemer, ever open gate of heaven and star of the sea, succour thy falling people who long to rise. Thou who, while nature marvelled, didst bring forth thy holy Creator, Virgin before and after childbirth, who didst receive from the mouth of Gabriel that «Ave», have mercy on sinners.
+@304 | T
+Indulgence: 5 years; plenary monthly
+@307 | T
+From Christmas to the Vigil of the
+@308 | T
+Purification of the B.V. Mary
+@309.1 | DO Mariaant
+V. After childbirth thou didst remain a virgin.
+R. Intercede for us, O Mother of God.
+@310 | T
+Let us pray
+@311.1 | DO Mariaant
+O God, who, by the fruitful virginity of blessed Mary, hast bestowed upon mankind the reward of eternal salvation: grant, we beseech thee, that we may experience her intercession, through whom we have been made worthy to receive the author of life, Our Lord Jesus Christ thy Son. Amen.
+@312 | T
+Antiphon
+@313.1 | T
+Hail, star of the sea, nurturing Mother of God and ever Virgin, happy gate of heaven. Receiving that «Ave» from the mouth of Gabriel, establish us in peace, changing the name of Eve. Loose the bonds of the guilty, bring light to the blind, drive away our ills, ask for us all good things. Show thyself a Mother: may He receive our prayers through thee who, born for us, chose to be thy Son. Peerless Virgin, meek above all, make us, freed from our faults, meek and chaste. Grant us a pure life, prepare a safe way, that, seeing Jesus, we may rejoice with thee for ever. Praise be to God the Father, glory to Christ most high, and to the Holy Ghost, one honour to the three. Amen.
+@314 | T
+Indulgence: 3 years
+@316 | T
+From the Purification of the B.V. Mary
+@317 | T
+to Wednesday in Holy Week
+@318.1 | DO Mariaant
+V. Allow me to praise thee, holy Virgin.
+R. Give me strength against thine enemies.
+@319 | T
+Let us pray
+@320.1 | DO Mariaant
+Grant, O merciful God, to our weak natures thy protection, that we who commemorate the holy Mother of God may, by the help of her intercession, arise from our iniquities. Through the same Christ our Lord. Amen.
+@321 | T
+Antiphon
+@322.1 | T
+Hail, Queen of heaven; hail, Lady of the Angels; hail, root; hail, gate, from which the Light arose upon the world. Rejoice, O glorious Virgin, fairest above all; farewell, O most resplendent, and pray to Christ for us.
+@324 | T
+Indulgence: 5 years; plenary monthly
+@327 | T
+From Easter Sunday to the
+@328 | T
+Friday within the Octave of Pentecost
+@329.1 | DO Mariaant
+V. Rejoice and be glad, O Virgin Mary, alleluia.
+R. Because the Lord is truly risen, alleluia.
+@330 | T
+Let us pray
+@331.1 | DO Mariaant
+O God, who gave joy to the world through the resurrection of thy Son, our Lord Jesus Christ; grant, we beseech thee, that through his Mother, the Virgin Mary, we may obtain the joys of everlasting life. Through the same Christ our Lord. Amen.
+@332 | T
+Antiphon
+@333.1 | DO Mariaant
+O Queen of heaven rejoice, alleluia: for He whom thou didst merit to bear, alleluia, hath arisen as he said, alleluia. Pray for us to God, alleluia.
+@335 | T
+From the Saturday within the Octave of
+@336 | T
+Pentecost to the First
+@337 | T
+Sunday of Advent
+@338.1 | DO Mariaant
+V. Pray for us, O Holy Mother of God.
+R. That we may be made worthy of the promises of Christ.
+@339 | T
+Let us pray
+@340.1 | T
+Grant to us thy servants, we beseech Thee, O Lord God, to enjoy perpetual health of mind and body, and, by the glorious intercession of the Blessed Mary ever Virgin, to be delivered from present sorrow and to enjoy eternal gladness. Through Christ our Lord. Amen.
+@341 | T
+Antiphon
+@342.1 | DO Mariaant
+Hail, holy Queen, Mother of Mercy, our life, our sweetness, and our hope, hail. To thee do we cry, poor banished children of Eve. To thee do we send up our sighs, mourning and weeping in this valley of tears. Turn then, most gracious Advocate, thine eyes of mercy toward us. And after this our exile show unto us the blessed fruit of thy womb, Jesus. O clement, O loving, O sweet Virgin Mary.
+@344 | T
+Indulgence: 5 years; 7 years in the month of May; plenary monthly
+@347 | T
+Concluding prayers
+@350.0 | R 308
+TO THEE, O BLESSED JOSEPH
+@350.1 | R 308
+To thee, O blessed Joseph, do we fly in our tribulation, and having implored the help of thy most holy spouse, we confidently crave thy patronage also. Through that charity which bound thee to the Immaculate Virgin Mother of God, and through the paternal love with which thou didst embrace the Child Jesus, we humbly beseech thee graciously to regard the inheritance which Jesus Christ hath purchased by his Blood, and with thy power and strength to aid us in our necessities. O most watchful Guardian of the Divine Family, defend the chosen children of Jesus Christ; O most loving Father, ward off from us every contagion of error and corrupting influence; O our most mighty protector, be propitious to us and from Heaven assist us in this our struggle with the power of darkness; and, as once thou didst rescue the Child Jesus from deadly peril, so now protect God's holy Church from the snares of the enemy and from all adversity: shield, too, each one of us by thy constant protection, so that, supported by thine example and thine aid, we may be able to live piously, to die holily, and to obtain eternal happiness in Heaven. Amen.
+@352.0 | T
+TO SAINT MICHAEL THE ARCHANGEL
+Prayer of Leo XIII
+@352.1 | T
+Most glorious Prince of the heavenly host, Saint Michael the Archangel, defend us in the battle and in the struggle which we wage against principalities and powers, against the rulers of the world of this darkness, against the spirits of wickedness in the high places. Come to the help of men, whom God created immortal, made in the image of his likeness, and redeemed at a great price from the tyranny of the devil. Fight this day, with the army of the blessed Angels, the battles of the Lord, as of old thou didst fight against Lucifer, the leader of pride, and his apostate angels: and they prevailed not, nor was their place found any more in heaven. But that great dragon was cast out, the old serpent, who is called the devil and satan, who seduceth the whole world; and he was cast unto the earth, and his angels were thrown down with him. Behold, the ancient enemy and murderer hath violently risen up. Transformed into an angel of light, with the whole host of wicked spirits he goeth about in secret and invadeth the earth, to blot out therein the Name of God and of his Christ, and to seize, cast down and destroy in everlasting perdition the souls destined for the crown of glory. The evil dragon poureth out the poison of his malice, like a most filthy river, upon men depraved in mind and corrupt in heart: the spirit of lying, of impiety and of blasphemy; and the deadly breath of lust, of all vices and iniquities. Most crafty enemies have filled the Church, the Spouse of the immaculate Lamb, with bitterness, and have given her wormwood to drink; upon all that she holds most dear they have laid impious hands. Where the see of the most blessed Peter and the Chair of truth was set up for a light to the nations, there they have placed the throne of their abominable impiety; so that, the Shepherd being struck, they may scatter the flock. Be present therefore, O most invincible Leader, to the people of God against the inroads of spiritual wickedness, and give them the victory. Holy Church venerateth Thee as her guardian and patron; she glorieth in Thee as her defender against the wicked powers of earth and hell; to Thee the Lord hath entrusted the souls of the redeemed, to be set in heavenly bliss. Pray the God of peace to crush satan under our feet, that he may no longer be able to hold men captive and to harm the Church. Offer our prayers in the sight of the Most High, that the mercies of the Lord may quickly come to meet us, and do thou lay hold of the dragon, the old serpent, which is the devil and satan, and cast him bound into the abyss, that he may no more seduce the nations. Wherefore, trusting in thy protection and guardianship,
+by the sacred authority of Holy Mother Church
+[Priest: by the authority of our sacred ministry]
+we confidently and securely undertake to repel the assaults of diabolical deceit, in the Name of Jesus Christ, our God and Lord.
+@354.1 | T
+V. Behold the Cross of the Lord: flee, ye hostile powers.
+R. The Lion of the tribe of Juda, the root of David, hath conquered.
+V. May thy mercy, O Lord, be upon us.
+R. As we have hoped in Thee.
+V. O Lord, hear my prayer.
+R. And let my cry come unto Thee.
+V. [Priest] The Lord be with you.
+R. And with thy spirit.
+@355 | T
+Let us pray
+@356.1 | T (cf. R 292)
+O God, and Father of our Lord Jesus Christ, we call upon thy holy Name and humbly implore thy clemency: that by the intercession of the Immaculate and ever Virgin Mary, Mother of God, of blessed Michael the Archangel, of blessed Joseph, Spouse of the same blessed Virgin, of the blessed Apostles Peter and Paul and of all the Saints, Thou wouldst deign to help us against satan and all other unclean spirits, who wander about the world to injure the human race and to ruin souls. Through the same Christ our Lord. Amen.
+@358 | T
+Prayers for the souls in Purgatory
+@361.0 | DO Psalm 129
+OUT OF THE DEPTHS
+@361.1 | DO Psalm 129
+Out of the depths I have cried to thee, O Lord: Lord, hear my voice.
+Let thy ears be attentive to the voice of my supplication.
+If thou, O Lord, wilt mark iniquities: Lord, who shall stand it.
+For with thee there is merciful forgiveness: and by reason of thy law, I have waited for thee, O Lord.
+My soul hath relied on his word: my soul hath hoped in the Lord.
+From the morning watch even until night, let Israel hope in the Lord.
+Because with the Lord there is mercy: and with him plentiful redemption.
+And he shall redeem Israel from all his iniquities.
+@361.2 | DO
+V. O Lord, hear my prayer.
+R. And let my cry come unto thee.
+@363 | T
+Indulgence: 3 years; 5 years each day of November; plenary monthly
+@365 | T
+Let us pray
+@366.0 | T
+O GOD, CREATOR AND REDEEMER
+@366.1 | T
+O God, Creator and Redeemer of all the faithful, grant to the souls of thy servants and handmaids the remission of all their sins, that through our devout supplications they may obtain the pardon which they have always desired.
+Who livest and reignest world without end. Amen.
+@366.2 | DO
+V. Eternal rest grant unto them, O Lord.
+R. And let perpetual light shine upon them.
+V. May they rest in peace. R. Amen.
+@369 | T
+Indulgence: 7 years; plenary
+@370 | T
+Sunday
+@371.1 | T
+O Lord God Almighty, I humbly beseech Thee, by the Precious Blood which thy divine Son, our Lord Jesus Christ, shed in the Garden, deliver the souls in Purgatory, and among them all especially that which is most forsaken, and lead it into thy Glory, that it may bless and glorify Thee for ever and ever. Amen.
+@373 | T
+Monday
+@374.1 | T
+O Lord God Almighty, I humbly beseech Thee, by the Precious Blood which thy divine Son, our Lord Jesus Christ, shed in his most cruel scourging, deliver the souls in Purgatory, and among them all especially that which is most bound to Thee, and lead it into thy Glory, that it may bless and glorify Thee for ever and ever. Amen.
+@377 | T
+Tuesday
+@378.1 | T
+O Lord God Almighty, I humbly beseech Thee, by the Precious Blood which thy divine Son, our Lord Jesus Christ, shed in his most bitter crowning with thorns, deliver the souls in Purgatory, and among them all especially that which is most in debt to thy Majesty, and lead it into thy Glory, that it may bless and glorify Thee for ever and ever. Amen.
+@380 | T
+Wednesday
+@381.1 | T
+O Lord God Almighty, I humbly beseech Thee, by the Precious Blood which thy divine Son, our Lord Jesus Christ, shed in carrying the Cross, deliver the souls in Purgatory, and among them all especially that which is most devoted to the Motherhood of the Blessed Mary, and lead it into thy Glory, that it may bless and glorify Thee for ever and ever. Amen.
+@383 | T
+Thursday
+@384.1 | T
+O Lord God Almighty, I humbly beseech Thee, by the Precious Sacrament of the Body and Blood, which thy divine Son, our Lord Jesus Christ, gave to his disciples on the eve of his Passion, and which is still faithfully ministered and received in the whole Church, deliver the souls in Purgatory, and among them all especially that which most loved this Sacrament, that by its virtue it may be brought into thy Glory, and bless and glorify Thee for ever and ever. Amen.
+@386 | T
+Friday
+@387.1 | T
+O Lord God Almighty, I humbly beseech Thee, by the Precious Blood which thy divine Son, our Lord Jesus Christ, shed this day upon the wood of the Cross, deliver the souls in Purgatory, and among them all especially that which is most in debt to thy Majesty for its neglect of thy Passion, and lead it into thy Glory, that it may bless and glorify Thee for ever and ever. Amen.
+@389 | T
+Saturday
+@390.1 | T
+O Lord God Almighty, I humbly beseech Thee, by the Precious Blood which thy divine Son, our Lord Jesus Christ, shed from his pierced Side, deliver the souls in Purgatory, and among them all especially that which most honoured the Motherhood of the Blessed Virgin Mary, and lead it into thy Glory, that it may bless and glorify Thee for ever and ever. Amen.
+@393.0 | T
+Eternal Father, I offer Thee
+@393.1 | U
+Eternal Father, I offer Thee the most Precious Blood of thy divine Son Jesus, in union with all the Masses said throughout the world today, for all the holy souls in Purgatory, for sinners everywhere, for sinners in the universal Church, for those in my own home and within my family. Amen
+@393.2 | T
+SUCCOUR THY SERVANTS
+@393.3 | T
+We beseech Thee therefore, help thy servants, whom Thou hast redeemed with thy precious Blood.
+@394 | T
+Five Our Fathers and Hail Marys
+@396 | T
+Indulgence: 300 days
+@397.0 | T
+O MARY, HAVE PITY
+@397.1 | T
+O Mary, have pity on those poor Souls who, shut up in the dark prisons of the place of expiation, have no one on earth to think of them. Deign, O good Mother, to turn a look of mercy upon those forsaken ones; inspire many charitable Christians with the thought of praying for them, and seek in thy motherly Heart the means of mercifully succouring them. O Mother of Perpetual Succour, have pity on the most abandoned Souls in Purgatory. O merciful Jesus, grant them eternal rest.
+@398 | T
+Three Hail, holy Queens
+@399.1 | DO Mariaant
+Hail, holy Queen, Mother of Mercy, our life, our sweetness, and our hope, hail. To thee do we cry, poor banished children of Eve. To thee do we send up our sighs, mourning and weeping in this valley of tears. Turn then, most gracious Advocate, thine eyes of mercy toward us. And after this our exile show unto us the blessed fruit of thy womb, Jesus. O clement, O loving, O sweet Virgin Mary.
+@403 | T
+Soul of Christ
+@406.0 | U
+Soul of Christ, sanctify me.
+@406.1 | U
+Body of Christ, save me.
+@406.2 | U
+Blood of Christ, inebriate me.
+@406.3 | U
+Water from the side of Christ, wash me.
+@406.4 | U
+Passion of Christ, strengthen me.
+@406.5 | U
+O good Jesus, hear me.
+@406.6 | U
+Within thy wounds hide me.
+@406.7 | U
+Suffer me not to be separated from Thee.
+@406.8 | U
+From the malignant enemy defend me.
+@406.9 | U
+In the hour of my death call me,
+@406.10 | U
+and bid me come to Thee,
+@406.11 | U
+that with thy Saints I may praise Thee
+@406.12 | U
+for ever and ever. Amen.
+@408 | T
+Indulgence: 300 days; 7 years after Communion; plenary monthly
+@411 | T
+The five Wounds of our Lord
+@413.0 | T
+TO THE CROSS
+@413.1 | T
+O good Jesus, hide me within thy wounds.
+@414 | T
+Indulgence: 300 days
+@415.1 | T
+Most loving Lord Jesus Crucified, profoundly prostrate I adore, with most holy Mary, with all the Angels and the Blessed of heaven, the sacred sign of the most holy Wound of thy right Hand; and I ask Thee the grace, O Lord, by the infinite love with which Thou didst will, with all thy mind, body and spirit, to bear so many and such dreadful pains in expiation of my sins, which I detest with all my heart; and that Thou wouldst grant the Church victory over her enemies, and all her children to walk holily in the way of thy commandments. Amen.
+@419.1 | T
+Most loving Lord Jesus Crucified, profoundly prostrate I adore, with most holy Mary, with all the Angels and the Blessed of heaven, the sacred sign of the most holy Wound of thy left Hand; and I ask Thee the grace, O Lord, for poor sinners and the dying, especially for those who will not be reconciled to Thee. Amen.
+@421.1 | T
+Most loving Lord Jesus Crucified, profoundly prostrate I adore, with most holy Mary, with all the Angels and the Blessed of heaven, the sacred sign of the most holy Wound of thy right Foot; and I ask Thee the grace, O Lord, that among all the clergy and the persons consecrated to Thee many flowers of holiness may blossom. Amen.
+@423.1 | T
+Most loving Lord Jesus Crucified, profoundly prostrate I adore, with most holy Mary, with all the Angels and the Blessed of heaven, the sacred sign of the most holy Wound of thy left Foot; and I ask Thee the grace, O Lord, for the deliverance of the Souls in Purgatory, especially of those who in life were most devoted to thy Holy Wounds. Amen.
+@425.1 | T
+Most loving Lord Jesus Crucified, profoundly prostrate I adore, with most holy Mary, with all the Angels and the Blessed of heaven, the sacred sign of the most holy Wound of thy Sacred Side; and I ask Thee the grace, O Lord, that Thou wouldst bless and hear all those persons who commend themselves to my prayers. Amen.
+@427.1 | T
+V. Most sorrowful Virgin.
+R. Pray for us.
+@428 | T
+(three times)
+@429.0 | T
+JESUS CRUCIFIED
+@429.1 | T
+Jesus Crucified, by the merits of thy Passion strengthen these prayers: give me holiness of life, the grace to receive the holy Sacraments at the point of death, and eternal glory. Amen.
+@431 | T
+Indulgence: 3 years for the whole exercise
+@432.0 | T
+BEHOLD, O GOOD JESUS
+@432.1 | T
+Behold, O good and most sweet Jesus, I cast myself upon my knees in thy sight and with the most fervent desire of my soul I pray and beseech Thee to impress upon my heart lively sentiments of faith, hope and charity, true sorrow for my sins and a most firm purpose of amendment; while with deep affection and grief of soul I contemplate and ponder within myself thy five Wounds, having before my eyes that which the prophet David put in thy mouth concerning Thee, O good Jesus: «They have pierced my hands and my feet; they have numbered all my bones».
+@434 | T
+Indulgence: 10 years; plenary with confession and Communion
+@435.0 | T
+O GOD, WHO BY THE PASSION
+@435.1 | T
+O God, who by the Passion of thy only-begotten Son and by the shedding of Blood through his five Wounds didst repair human nature lost through sin: grant to us, we beseech Thee, that, venerating on earth the Wounds which He received, we may deserve to obtain in heaven the fruit of his most Precious Blood. Through the same Christ our Lord. Amen.
+@437 | T
+Indulgence: 5 years; plenary monthly
+@439.0 | T
+GRANT, O LORD JESUS CHRIST
+@439.1 | T
+Grant, O Lord Jesus Christ, that we who devoutly venerate thy Wounds may keep them impressed on our hearts, in our conduct and in our life.
+@440 | T
+Five Glory be
+@441 | T
+indulgence 3 years
+@444 | T
+Prayer for the Sovereign Pontiff
+@446.1 | T
+I commend to Thee, O Lord, thy spouse the Church, the Sovereign Pontiff, who is her visible head, the exaltation and triumph of the Catholic Church, the rooting out of heresy and idolatry, peace among Catholic Princes, the conversion of sinners, all who are with us, our relatives, friends, enemies, spiritual and temporal benefactors, all who commend themselves to our prayers, and especially the Associates of the Shrine of Pompeii, the benefactors of the sons and daughters of prisoners and of the orphan girls of Our Lady of Pompeii, and all the members of the Pious Union for the dying. May all avail for the holy Souls in Purgatory.
+@447 | T
+Our Father · Hail Mary · Glory be, for the intentions of the Sovereign Pontiff
+@450 | T
+Indulgence: 3 years; plenary monthly
+@455 | T
+Eucharistic hymn
+@457.1 | T
+Sing, my tongue, the mystery of the glorious Body and of the precious Blood, which the King of nations, fruit of a noble womb, shed as the ransom of the world.
+Given to us, born for us of an untouched Virgin, and having lived in the world, after sowing the seed of the word, He closed the time of his sojourn in wondrous order.
+On the night of the last Supper, reclining at table with his brethren, having fully observed the law in the prescribed foods, with his own hands He gives Himself as food to the twelve.
+The Word made flesh by his word changes bread into flesh; and wine becomes the Blood of Christ; and if the senses fail, faith alone suffices to assure a sincere heart.
+Let us therefore, falling down, adore so great a Sacrament; and let the ancient figure give way to the new rite; let faith supply the failing of the senses.
+To the Father and to the Son be praise and jubilation, salvation, honour and might, and blessing; and to Him who proceedeth from both be equal praise.  Amen.
+@459 | T
+Indulgence: 7 years; 10 years before the Blessed Sacrament; plenary monthly
+@463 | T
+Divine Praises
+@466.0 | U
+Blessed be God.
+@466.1 | U
+Blessed be his holy Name.
+@466.2 | U
+Blessed be Jesus Christ, true God and true Man.
+@466.3 | U
+Blessed be the Name of Jesus.
+@466.4 | U
+Blessed be his most Sacred Heart.
+@466.5 | U
+Blessed be his most Precious Blood.
+@466.6 | U
+Blessed be Jesus in the most Holy Sacrament of the altar.
+@466.7 | U
+Blessed be the Holy Ghost, the Paraclete.
+@466.8 | U
+Blessed be the great Mother of God, Mary most holy.
+@466.9 | U
+Blessed be her holy and Immaculate Conception.
+@466.10 | U
+Blessed be her glorious Assumption.
+@466.11 | U
+Blessed be the Name of Mary, Virgin and Mother.
+@466.12 | U
+Blessed be Saint Joseph, her most chaste Spouse.
+@466.13 | U
+Blessed be God in his Angels and in his Saints.
+@466.14 | U
+Amen.
+@468 | T
+Indulgence: 3 years; 5 years if recited publicly; plenary monthly
+@471 | DO
+In the name of the Father ✠ and of the Son, and of the Holy Ghost. Amen.
+@497 | T
+Note: where a plenary indulgence is granted «on the usual conditions», sacramental confession, holy Communion and prayer for the intentions of the Sovereign Pontiff are required. The «Ench.» numbers refer to the Enchiridion Indulgentiarum, ed. altera, Vatican Polyglot Press 1952; the measure of those grants in days and years was later changed.
+@500 | T
+Sources
+@503 | T
+Italian text of Ephesians and Psalm 90 translated from the Latin by Giuseppe Cardillo · English text: Douay-Rheims
+@516 | T
+Credits
+@517 | T
+Images and photographs
+@518 | T
+OUR LADY
+@519 | T
+=<span class="b red s">p. 7</span> <span class="s">Titian, Madonna and Child with Saints Anthony and Roch, Prado  ·  public domain</span>
+@520 | T
+=<span class="b red s">p. 10</span> <span class="s">Our Lady of the Rosary of Pompeii, unknown artist  ·  public domain</span>
+@521 | T
+=<span class="b red s">p. 11</span> <span class="s">Lorenzo Lotto, Madonna of the Rosary (1539), Cingoli  ·  public domain</span>
+@522 | T
+=<span class="b red s">p. 15</span> <span class="s">Leonardo da Vinci, Annunciation, Uffizi Gallery, Florence  ·  public domain</span>
+@523 | T
+=<span class="b red s">p. 16</span> <span class="s">Diego Velázquez, Coronation of the Virgin, Prado Museum  ·  public domain</span>
+@524 | T
+=<span class="b red s">p. 17</span> <span class="s">Fra Angelico, Annunciation, Convent of San Marco, Florence  ·  public domain; cropped</span>
+@525 | T
+=<span class="b red s">p. 19</span> <span class="s">Statue of Our Lady of Succour, parish of Santa Maria del Soccorso all’Arenella, Naples  ·  photograph by Giuseppe Cardillo</span>
+@526 | T
+=<span class="b red s">p. 22</span> <span class="s">William Bouguereau, La Vierge au lys  ·  public domain</span>
+@527 | T
+=<span class="b red s">p. 25</span> <span class="s">Our Lady of Sorrows of Castelpetroso, attributed to G. B. Gagliardi, Shrine Archive  ·  public domain</span>
+@528 | T
+=<span class="b red s">p. 28</span> <span class="s">Annibale Carracci, Assumption of the Virgin, Prado Museum  ·  public domain</span>
+@529 | T
+=<span class="b red s">p. 29</span> <span class="s">Domenico Ghirlandaio, Visitation (1491), Louvre  ·  public domain; colours retouched</span>
+@530 | T
+=<span class="b red s">p. 31</span> <span class="s">Our Lady of Loreto, inspired by the image of the Holy House  ·  AI-generated image</span>
+@531 | T
+=<span class="b red s">p. 35</span> <span class="s">Our Lady of Guadalupe, unknown artist  ·  public domain</span>
+@532 | T
+=<span class="b red s">p. 36</span> <span class="s">Our Lady of La Salette, statue at the shrine of La Salette; photograph by Tylwyth Eldar  ·  CC BY-SA 4.0; cropped and lightened</span>
+@533 | T
+=<span class="b red s">p. 37</span> <span class="s">Raphael, Sistine Madonna, Gemäldegalerie Dresden  ·  public domain; colours retouched</span>
+@534 | T
+=<span class="b red s">p. 38</span> <span class="s">Bartolomé Esteban Murillo, Immaculate Conception of El Escorial; photograph by Jl FilpoC  ·  CC BY-SA 4.0</span>
+@535 | T
+=<span class="b red s">p. 39</span> <span class="s">Guido Reni, Presentation of Jesus in the Temple, Louvre  ·  public domain</span>
+@536 | T
+=<span class="b red s">p. 40</span> <span class="s">Michelangelo, Pietà, St Peter’s Basilica; photograph by Stanislav Traykov  ·  CC BY 2.5; cropped</span>
+@537 | T
+=<span class="b red s">p. 47</span> <span class="s">Luca Giordano, Madonna and Child with souls in Purgatory, Houston  ·  public domain</span>
+@538 | T
+=<span class="b red s">p. 51</span> <span class="s">Piero della Francesca, Madonna of Mercy, Sansepolcro  ·  public domain</span>
+@539 | T
+CHRIST, THE HOLY GHOST AND THE CHURCH
+@540 | T
+=<span class="b red s">p. 8</span> <span class="s">Dove of the Holy Ghost in Gian Lorenzo Bernini’s Cathedra Petri, St Peter’s Basilica; photograph by Dnalor 01  ·  CC BY-SA 3.0 AT</span>
+@541 | T
+=<span class="b red s">p. 13</span> <span class="s">Raphael, Disputation of the Holy Sacrament (1509-1510), Vatican Rooms  ·  public domain; cropped</span>
+@542 | T
+=<span class="b red s">p. 41</span> <span class="s">Guercino, The risen Christ appears to his Mother, Cento  ·  public domain; lightened</span>
+@543 | T
+=<span class="b red s">p. 42</span> <span class="s">Jean II Restout, Pentecost  ·  public domain</span>
+@544 | T
+=<span class="b red s">p. 46</span> <span class="s">Lion of Judah, in the style of a steel engraving  ·  AI-generated image</span>
+@545 | T
+=<span class="b red s">p. 55</span> <span class="s">Pietro Perugino, Delivery of the Keys (1481-1482), Sistine Chapel  ·  public domain</span>
+@546 | T
+=<span class="b red s">p. 56</span> <span class="s">Alessandro Allori, Last Supper, 1582, Astino Monastery (Bergamo)  ·  public domain</span>
+@547 | T
+=<span class="b red s">p. 57</span> <span class="s">Albrecht Dürer, Adoration of the Trinity (Landauer Altarpiece), Vienna  ·  public domain; cropped</span>
+@548 | T
+=<span class="b red s">p. 58</span> <span class="s">Christ the King, in the style of a steel engraving  ·  AI-generated image</span>
+@549 | T
+SAINTS, ANGELS AND SYMBOLS
+@550 | T
+=<span class="b red s">cop.</span> <span class="s">Camargue Cross (faith, hope, charity), inspired by the symbol designed in 1926 by Hermann-Paul at the request of the Marquis Folco de Baroncelli  ·  AI-generated image</span>
+@551 | T
+=<span class="b red s">p. 3</span> <span class="s">Spiritual armour  ·  AI-generated image</span>
+@552 | T
+=<span class="b red s">p. 5</span> <span class="s">Medal of Saint Benedict (reverse), vector graphic by SajoR  ·  CC BY-SA 4.0</span>
+@553 | T
+=<span class="b red s">p. 12</span> <span class="s">Domenichino, Guardian Angel, Capodimonte Museum, Naples  ·  public domain</span>
+@554 | T
+=<span class="b red s">p. 43</span> <span class="s">Statue of Saint Joseph, parish of Santa Maria del Soccorso all’Arenella, Naples  ·  photograph by Giuseppe Cardillo</span>
+@555 | T
+=<span class="b red s">p. 44</span> <span class="s">Guido Reni, Saint Michael the Archangel  ·  public domain; lightened</span>
+@556 | T
+NOTES
+@557 | T
+The old paintings and engravings are in the public domain; the reproductions come mostly from Wikimedia Commons and Google Arts &amp; Culture. Where stated, the images were cropped, lightened or colour-retouched for print.
+@558 | T
+The AI-generated images were created with Gemini (Google) from instructions by Giuseppe Cardillo.
+@559 | T
+Licences: CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0), CC BY-SA 3.0 AT (creativecommons.org/licenses/by-sa/3.0/at), CC BY 2.5 (creativecommons.org/licenses/by/2.5).
+@4 | T
+The Holy Rosary

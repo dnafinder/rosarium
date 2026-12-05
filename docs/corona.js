@@ -50,7 +50,7 @@ const Corona = (() => {
     const detti = new Set(percorso.slice(0, Math.max(pos, 0))), ora = percorso[pos];
     const classe = id => id === ora ? 'ora' : detti.has(id) ? 'detto' : '';
     const ids = Object.keys(punti).sort((a, b) => (a === ora) - (b === ora));   // il grano acceso sopra gli altri
-    return `<svg viewBox="0 0 360 174" role="img" aria-label="Corona del Rosario">
+    return `<svg viewBox="0 0 360 174" role="img" aria-label="${typeof t === 'function' ? t('Corona del Rosario') : 'Corona del Rosario'}">
       <ellipse class="filo" cx="${CX}" cy="${CY}" rx="${RX}" ry="${RY}"/><path class="filo" d="M${CX} 55V${CY + RY}"/>
       ${ids.map(id => forma(id, classe(id))).join('')}</svg>`;
   }
