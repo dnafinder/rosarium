@@ -68,13 +68,15 @@ const lunga = d => { const x = d.toLocaleDateString(luogo(), { weekday: 'long', 
 // ---------- sequenza della recita ----------
 function sequenza(d, tipo, voce) {
   const s = [], salta = k => OPZ.salta.includes(k);
-  const agg = (titolo, l, extra = {}) => s.push({ titolo, l, ...extra });
+  let gr = '';
+  const G = n => { gr = n; };
+  const agg = (titolo, l, extra = {}) => s.push({ titolo, l, gr, ...extra });
   if (!salta('preparazione')) {
-    agg('Preparazione', range(10, 17)); agg('Gloria e Armatura di Dio', [19]); agg('Efesini 6', [21, 22]);
+    G('Preparazione spirituale'); agg('Preparazione', range(10, 17)); agg('Gloria e Armatura di Dio', [19]); agg('Efesini 6', [21, 22]);
     agg('Salmo 90', [23]); agg('San Michele e San Benedetto', [26, 28, 29]); agg('Croce di San Zaccaria', range(32, 38));
   }
-  if (!salta('introduttive')) agg('Preghiere introduttive', range(40, 55));
-  agg('Inizio del Rosario', range(57, 71).concat(73), { corona: -1 });
+  if (!salta('introduttive')) { G('Preghiere introduttive'); agg('Preghiere introduttive', range(40, 55)); }
+  G('Recita del Santo Rosario'); agg('Inizio del Rosario', range(57, 71).concat(73), { corona: -1 });
   agg('Credo', [74, 75, 77, 78], { corona: 0 }); agg('Padre Nostro', [79], { corona: 1 });
   agg('Atto di fede', [81], { corona: 2 }); agg('Atto di speranza', [[83, 0, 2]], { corona: 3 });
   agg('Atto di carità', [[83, 2, 4]], { corona: 4 }); agg('Gloria', [84, 85], { corona: 5 });
@@ -89,19 +91,20 @@ function sequenza(d, tipo, voce) {
     agg(`${et} · ${t('Gloria')}`, [120, 122], { corona: gloria });
     agg(`${et} · ${t('Riparazione e giaculatorie')}`, range(124, 152), { corona: gloria });
   });
-  agg('Magnificat', range(206, 210));
+  G('Magnificat e litanie'); agg('Magnificat', range(206, 210));
   if (!salta('lauretane')) agg('Litanie Lauretane', range(221, 232));
   if (!salta('domenicana')) agg('Litania domenicana', range(249, 253).concat(LIT_OP[d.getDay()], range(273, 275)));
+  G('Antifone finali');
   if (!salta('antifone')) agg('Antifone finali', range(276, 286));
   if (Lit.festaMariana(d, voce)) agg('Nelle feste della B.V. Maria', range(287, 294));
   const a = Lit.antifona(d);
   if (a) agg(ANTIFONE[a][0], ANTIFONE[a][1]);
-  if (!salta('preci')) agg('Preci conclusive', range(346, 356));
-  if (!salta('purgatorio')) agg('Per le anime del Purgatorio', range(357, 369).concat(SUFFRAGI[d.getDay()], range(393, 400)));
-  if (!salta('anima')) { agg('Anima Christi', range(402, 408)); agg('Le cinque Piaghe', range(410, 441)); }
-  if (!salta('papa')) agg('Per il Sommo Pontefice', range(443, 451));
-  if (!salta('eucaristia')) { agg('Pange lingua', range(454, 460)); agg('Lodi Divine', range(462, 469)); }
-  agg('Segno della Croce', [470, 471]);
+  if (!salta('preci')) { G('Preci conclusive'); agg('Preci conclusive', range(346, 356)); }
+  if (!salta('purgatorio')) { G('Per le anime del Purgatorio'); agg('Per le anime del Purgatorio', range(357, 369).concat(SUFFRAGI[d.getDay()], range(393, 400))); }
+  if (!salta('anima')) { G('Anima Christi e cinque Piaghe'); agg('Anima Christi', range(402, 408)); agg('Le cinque Piaghe', range(410, 441)); }
+  if (!salta('papa')) { G('Per il Sommo Pontefice'); agg('Per il Sommo Pontefice', range(443, 451)); }
+  if (!salta('eucaristia')) { G('Pange lingua e Lodi divine'); agg('Pange lingua', range(454, 460)); agg('Lodi Divine', range(462, 469)); }
+  G('Segno della Croce'); agg('Segno della Croce', [470, 471]);
   return s;
 }
 
@@ -161,7 +164,7 @@ async function recita(data, tipo, i) {
   window.scrollTo(0, 0); ricorda(); acceso(true);
   const vai = n => location.replace(`#recita/${data}/${tipo}/${n}`);
   piede.hidden = false;
-  piede.innerHTML = `${p.corona !== undefined ? '<div id="corona"></div>' : ''}<div class="comandi"><button id="indietro">‹ ${t('Indietro')}</button><button id="avanti"></button></div><button id="daccapo">${t('Ricomincia da capo')}</button>`;
+  piede.innerHTML = `${p.corona !== undefined ? '<div id="corona"></div>' : ''}<div class="comandi"><button id="indietro">‹ ${t('Indietro')}</button><button id="avanti"></button></div><div class="salti"><select id="vaia" aria-label="${t('Vai a…')}"></select><button id="salta">${t('Salta sezione ››')}</button><button id="daccapo">${t('Ricomincia da capo')}</button></div>`;
   const disegna = () => {
     if (p.corona !== undefined) $('#corona').innerHTML = Corona.disegna(p.corona + (p.grani ? grano : 0));
     $('#avanti').textContent = p.grani && grano < p.grani ? `Ave ${grano + 1} ${t('di')} ${p.grani}` : i === seq.length - 1 ? t('Fine') : `${t('Avanti')} ›`;
@@ -177,6 +180,11 @@ async function recita(data, tipo, i) {
     grano = 0; ultimo = '';
     if (i) vai(0); else recita(data, tipo, 0);
   };
+  const gruppi = seq.map((x, n) => [x.gr, n]).filter((x, n, a) => !n || x[0] !== a[n - 1][0]);
+  const mio = gruppi.filter(g => g[1] <= i).length - 1;
+  $('#vaia').innerHTML = `<option value="">${t('Vai a…')}</option>` + gruppi.map(g => `<option value="${g[1]}">${t(g[0])}</option>`).join('') + `<option value="${seq.length - 1}">${t('Alla fine')}</option>`;
+  $('#vaia').onchange = e => { if (e.target.value !== '') { grano = 0; vai(+e.target.value); } };
+  $('#salta').onclick = () => { grano = 0; vai(mio + 1 < gruppi.length ? gruppi[mio + 1][1] : seq.length - 1); };
   $('#indietro').onclick = () => {
     if (p.grani && grano > 0) { grano--; ricorda(); disegna(); } else if (i) vai(i - 1); else location.hash = '';
   };
