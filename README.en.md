@@ -6,9 +6,9 @@
 
 ## 📖 Overview
 
-Rosarium is an installable web app that guides the recitation of the Holy Rosary in Latin and Italian. It is built on the booklet *Ad Jesum per Mariam* by Giuseppe Cardillo and follows the pre-conciliar tradition: texts and indulgences are reproduced as they appear in the booklet.
+Rosarium is an installable web app that guides the recitation of the Holy Rosary in Latin, with Italian or English alongside. It is built on the booklet *Ad Jesum per Mariam* by Giuseppe Cardillo and follows the pre-conciliar tradition: texts and indulgences are reproduced as they appear in the booklet.
 
-The interface is in Italian. The app works in the browser, can be added to the phone's home screen and runs offline after the first visit.
+The interface is in Italian or English. The app works in the browser, can be added to the phone's home screen and runs offline after the first visit.
 
 ## ✨ Features
 
@@ -18,7 +18,7 @@ The interface is in Italian. The app works in the browser, can be added to the p
 - Liturgical calendar from 2026 to 2060 (*Divino Afflatu*, 1954), with feast, rank, colour and commemorations. The top band of the app takes the colour of the day.
 - Full booklet, browsable by chapter.
 - Resume where you left off, or start again.
-- Latin and Italian, Latin only or Italian only; four text sizes; light and night themes.
+- Latin with Italian or English alongside, Latin only or translation only; four text sizes; light and night themes.
 - Optional parts of the recitation can be switched off.
 - The screen stays on during the recitation, where the browser allows it.
 
@@ -127,6 +127,7 @@ The app code and Giuseppe Cardillo's original material (arrangement and layout o
 Not covered by this licence:
 
 - **Calendar:** generated with [Divinum Officium](https://github.com/DivinumOfficium/divinum-officium), MIT License ([copy included](calendario/LICENSE-DivinumOfficium)).
+- **English text:** *The Raccolta* (1910), [Divinum Officium](https://github.com/DivinumOfficium/divinum-officium) (MIT), the Douay-Rheims version; the rest was translated by Claude (AI). The source of each text is recorded in [strumenti/inglese.txt](strumenti/inglese.txt).
 - **Third-party texts and images:** sources, authors and licences are listed in the booklet, chapters *Fonti* and *Crediti e licenze*. Public domain works remain in the public domain; images under Creative Commons licences (CC BY-SA 4.0, CC BY-SA 3.0 AT, CC BY 2.5) keep their own terms.
 
 ---
