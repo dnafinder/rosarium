@@ -121,7 +121,7 @@ Applicatio annos 2026–2060 servat. Ad alios annos etiam `docs/sw.js` et `docs/
 
 - Calendarium est universale, sine propriis locorum vel Ordinis Prædicatorum. Hic illic probatum est, non autem versum pro versu cum *Ordine* typis impresso collatum.
 - Festum B. Mariæ Virginis Reginæ continet, mense Octobri anni 1954 institutum.
-- In qualibet editione `VERSIONE` in `docs/sw.js` augenda est, alioquin telephona documenta vetera retinent.
+- Ante qualibet editionem `strumenti/guida.sh` (README in `docs/guida/` transcribit, unde applicatio ea in pagina *Leggimi* legit) et `strumenti/stampa.sh` (versionem in `docs/versione.js` auget) exsequenda sunt, alioquin telephona documenta vetera retinent.
 - Index libelli impressi in applicatione non apparet.
 
 ## 📚 Quomodo citetur

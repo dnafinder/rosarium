@@ -249,7 +249,7 @@ async function inizio() {
   ${r && r.data === iso(d) ? `<a class="grande" href="#recita/${r.data}/${r.tipo}/${r.i}">${t('Riprendi la recita')}</a>` : ''}
   <a class="grande" id="inizia" href="#recita/${iso(d)}/${tipo}/0">${t(r && r.data === iso(d) ? 'Ricomincia da capo' : 'Inizia il Rosario')}</a>
   <p class="altri">${t('Altri misteri')}: ${Object.keys(MISTERI).filter(k => k !== tipo).map(k => `<a href="#recita/${iso(d)}/${k}/0">${t(k)}</a>`).join(' · ')}</p>
-  <p class="altri"><a href="#promesse">${t('Le promesse del Rosario')}</a></p>
+  <p class="altri"><a href="#promesse">${t('Le promesse del Rosario')}</a> · <a href="#guida">${t('Leggimi')}</a></p>
   <nav><a href="#libretto">${t('Libretto')}</a><a href="#calendario">${t('Calendario')}</a><a href="#opzioni">${t('Opzioni')}</a></nav>
   ${indulgenzeHome()}
   <p class="scelta-lingua"><label>🌐 <select id="lingua-home" aria-label="Language">${LINGUE.map(l => `<option value="${l[0]}" ${l[0] === volgare() ? 'selected' : ''}>${l[1]}</option>`).join('')}</select></label></p>
@@ -379,7 +379,7 @@ function rotta() {
   const [v, ...a] = location.hash.slice(1).split('/');
   if (v !== 'recita') acceso(false);
   if (v && v !== 'recita') voceDi(oggi()).then(tinta);
-  ({ recita, libretto, calendario, opzioni, indulgenze, promesse }[v] || inizio)(...a);
+  ({ recita, libretto, calendario, opzioni, indulgenze, promesse, guida }[v] || inizio)(...a);
 }
 $('#home').onclick = () => location.hash = '';
 addEventListener('hashchange', rotta);

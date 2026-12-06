@@ -121,7 +121,7 @@ Die App speichert die Jahre 2026–2060 zwischen. Für einen anderen Zeitraum m�
 
 - Es handelt sich um den allgemeinen Kalender, ohne örtliche oder dominikanische Eigenfeiern. Er wurde stichprobenweise geprüft, nicht Zeile für Zeile mit einem gedruckten *Ordo* verglichen. Die Festnamen sind lateinisch.
 - Er enthält das im Oktober 1954 eingeführte Fest Maria Königin.
-- Bei jeder Veröffentlichung muss `VERSIONE` in `docs/sw.js` erhöht werden, sonst behalten die Telefone die alten Dateien.
+- Vor jeder Veröffentlichung werden `strumenti/guida.sh` (kopiert die READMEs nach `docs/guida/`, wo die App sie für die Seite *Lies mich* liest) und `strumenti/stampa.sh` (erhöht die Version in `docs/versione.js`) ausgeführt, sonst behalten die Telefone die alten Dateien.
 - Das Inhaltsverzeichnis der Druckausgabe erscheint in der App nicht.
 
 ## 📚 Zitierweise

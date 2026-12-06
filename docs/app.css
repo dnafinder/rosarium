@@ -83,3 +83,8 @@ footer{position:fixed;bottom:0;left:0;right:0;background:var(--fondo);border-top
 .promesse h3{margin:1.4rem 0 .4rem;font-weight:400;font-style:italic;color:var(--rosso)}.promesse ol{padding-left:1.4rem}.promesse li{margin:.5rem 0}.promesse .nota{color:var(--tenue);font-size:.9em}
 
 .home .versione{text-align:center;color:var(--tenue);font-size:.75em;margin:.8rem 0 0}
+
+.guida{font-size:.95em}.guida h2{margin:1.6rem 0 .4rem;font-weight:400;font-style:italic;color:var(--rosso);font-size:1.15em}.guida h3{margin:1.2rem 0 .3rem}
+.guida .tab{overflow-x:auto}.guida table{border-collapse:collapse;font-size:.9em}.guida th,.guida td{border:1px solid var(--linea);padding:.3rem .5rem;text-align:left}
+.guida pre{overflow-x:auto;background:rgba(128,128,128,.12);padding:.6rem;border-radius:.4rem;font-size:.85em}.guida code{font-size:.9em;background:rgba(128,128,128,.12);padding:0 .2em;border-radius:.2em}.guida pre code{background:none;padding:0}
+.guida .mdimg{height:1.2em;vertical-align:middle}.guida hr{border:0;border-top:1px solid var(--linea)}.guida a{color:var(--rosso)}.guida .nota{color:var(--tenue)}

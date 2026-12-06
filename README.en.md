@@ -121,7 +121,7 @@ The app caches the years 2026–2060. A different range also requires changes to
 
 - The calendar is the universal one: it has no local or Dominican propers. It has been spot-checked, not collated line by line against a printed *Ordo*. Feast names are in Latin.
 - It includes the Queenship of Mary, instituted in October 1954.
-- When publishing a change, bump `VERSIONE` in `docs/sw.js`, otherwise installed phones keep the cached files.
+- Before each publication run `strumenti/guida.sh` (copies the READMEs into `docs/guida/`, where the app reads them for the *Read me* page) and `strumenti/stampa.sh` (raises the version in `docs/versione.js`), otherwise installed phones keep the cached files.
 - The booklet's paper index is not shown in the app.
 
 ## 📚 Citation

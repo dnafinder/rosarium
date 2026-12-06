@@ -121,7 +121,7 @@ L'app memorizza gli anni 2026–2060. Per un intervallo diverso vanno modificati
 
 - Il calendario è quello universale, senza propri locali o domenicani. È stato controllato a campione, non confrontato riga per riga con un *Ordo* stampato. I nomi delle feste sono in latino.
 - Comprende la festa di Maria Regina, istituita nell'ottobre 1954.
-- A ogni pubblicazione va aggiornata `VERSIONE` in `docs/sw.js`, altrimenti i telefoni tengono i file vecchi.
+- Prima di ogni pubblicazione si lanciano `strumenti/guida.sh` (copia i README in `docs/guida/`, da cui l'app li legge nella pagina *Leggimi*) e `strumenti/stampa.sh` (aumenta la versione in `docs/versione.js`), altrimenti i telefoni tengono i file vecchi.
 - L'indice del libretto cartaceo non compare nell'app.
 
 ## 📚 Citazione

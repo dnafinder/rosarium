@@ -121,7 +121,7 @@ L’app se stipa ll’anne 2026–2060. Pe’ n’ati anne s’hanno ’a cagnà
 
 - ’O calannario è chillo universale, senza ’e feste lucale o d’ ’e Dumenicane. È stato cuntrullato a campione, no riga pe’ riga cu n’*Ordo* stampato. ’E nomme d’ ’e feste stanno ’n latino.
 - Ce sta pure ’a festa ’e Maria Regina, stabbilita a uttombre d’ ’o 1954.
-- A ogne pubblicazzione s’ha da cagnà `VERSIONE` dint’ a `docs/sw.js`, si no ’e telefone se tèneno ’a rrobba vecchia.
+- Primma ’e ogne pubblicazzione s’hanno ’a lancià `strumenti/guida.sh` (copia ’e README dint’ a `docs/guida/`, e l’app ’e legge ’a llà dint’ a ll’a paggina *Leggimi*) e `strumenti/stampa.sh` (auménta ’a versione dint’ a `docs/versione.js`), si no ’e telefone se tèneno ’a rrobba vecchia.
 - L’indice d’ ’o libbretto ’e carta dint’ a ll’app nun se vede.
 
 ## 📚 Comme se cita

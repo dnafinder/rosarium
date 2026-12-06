@@ -121,7 +121,7 @@ L’application met en cache les années 2026–2060. Un autre intervalle exige 
 
 - Le calendrier est le calendrier universel, sans propres locaux ni dominicains. Il a été vérifié par sondage, non collationné ligne par ligne avec un *Ordo* imprimé. Les noms des fêtes sont en latin.
 - Il comprend la fête de Marie Reine, instituée en octobre 1954.
-- À chaque publication, il faut incrémenter `VERSIONE` dans `docs/sw.js`, sinon les téléphones conservent les anciens fichiers.
+- Avant chaque publication, lancer `strumenti/guida.sh` (copie les README dans `docs/guida/`, où l’app les lit pour la page *Lisez-moi*) et `strumenti/stampa.sh` (augmente la version dans `docs/versione.js`), sinon les téléphones conservent les anciens fichiers.
 - La table du livret imprimé n’apparaît pas dans l’application.
 
 ## 📚 Citation

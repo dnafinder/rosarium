@@ -121,7 +121,7 @@ La aplicación guarda en caché los años 2026–2060. Otro intervalo exige modi
 
 - El calendario es el universal, sin propios locales ni dominicos. Se ha comprobado por muestreo, no cotejado línea por línea con un *Ordo* impreso. Los nombres de las fiestas están en latín.
 - Incluye la fiesta de María Reina, instituida en octubre de 1954.
-- En cada publicación hay que actualizar `VERSIONE` en `docs/sw.js`; si no, los teléfonos conservan los archivos antiguos.
+- Antes de cada publicación hay que ejecutar `strumenti/guida.sh` (copia los README en `docs/guida/`, de donde la app los lee para la página *Léame*) y `strumenti/stampa.sh` (sube la versión en `docs/versione.js`); si no, los teléfonos conservan los archivos antiguos.
 - El índice del librito impreso no aparece en la aplicación.
 
 ## 📚 Cita

@@ -2,6 +2,8 @@
 window.UI = { en: {
 "Magnificat e litanie": "Magnificat and litanies",
 "Vai a…": "Go to…",
+"Leggimi": "Read me",
+"Non disponibile senza rete.": "Not available offline.",
 "Versione": "Version",
 "Nuova versione": "newer version available: close and reopen the app",
 "Salta sezione ››": "Skip section ››",
@@ -143,6 +145,8 @@ window.UI = { en: {
 fr: {
 "Magnificat e litanie": "Magnificat et litanies",
 "Vai a…": "Aller à…",
+"Leggimi": "Lisez-moi",
+"Non disponibile senza rete.": "Indisponible hors ligne.",
 "Versione": "Version",
 "Nuova versione": "nouvelle version disponible : fermez et rouvrez l’app",
 "Salta sezione ››": "Passer la section ››",
@@ -284,6 +288,8 @@ fr: {
 es: {
 "Magnificat e litanie": "Magnificat y letanías",
 "Vai a…": "Ir a…",
+"Leggimi": "Léame",
+"Non disponibile senza rete.": "No disponible sin conexión.",
 "Versione": "Versión",
 "Nuova versione": "nueva versión disponible: cierra y vuelve a abrir la app",
 "Salta sezione ››": "Saltar sección ››",
@@ -425,6 +431,8 @@ es: {
 de: {
 "Magnificat e litanie": "Magnificat und Litaneien",
 "Vai a…": "Gehe zu…",
+"Leggimi": "Lies mich",
+"Non disponibile senza rete.": "Offline nicht verfügbar.",
 "Versione": "Version",
 "Nuova versione": "neue Version verfügbar: App schließen und neu öffnen",
 "Salta sezione ››": "Abschnitt überspringen ››",
