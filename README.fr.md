@@ -20,6 +20,8 @@ L’interface est en italien, anglais, français, espagnol ou allemand. L’appl
 - Reprise là où l’on s’était arrêté, ou depuis le début.
 - Latin avec italien, anglais, français, espagnol ou allemand en regard, latin seul ou traduction seule ; quatre tailles de texte ; thème clair et thème nuit.
 - Les parties facultatives peuvent être exclues.
+- Une page avec les quinze promesses du Rosaire et celles de Fatima, des premiers samedis et de Pompéi, avec les sources.
+- Compteur des indulgences, selon l’*Enchiridion Indulgentiarum* de 1952 (voir ci-dessous).
 - L’écran reste allumé pendant la récitation, si le navigateur le permet.
 
 ## 🧭 Règles de sélection
@@ -48,6 +50,21 @@ L’interface est en italien, anglais, français, espagnol ou allemand. L’appl
 | Reste de l’année | Après la Pentecôte |
 
 **Fêtes mariales.** Les prières des fêtes de la Sainte Vierge s’ajoutent les jours que le calendrier désigne comme mariaux (office de la Sainte Vierge le samedi excepté) et toujours le 8 mai (Notre-Dame de Pompéi).
+
+## 🎛️ Options et indulgences
+
+**Options.** Sur l’écran d’accueil, touchez *Opzioni*.
+
+- Langue à côté du latin ; latin et traduction, latin seul ou traduction seule ; quatre tailles de texte ; thème (comme le téléphone, clair, nuit).
+- Parties facultatives, à garder ou à retirer : préparation spirituelle, prières d’introduction, litanies de Lorette, litanie dominicaine, « O gloriosa Domina » avec les neuf Ave, prières de conclusion, prières pour les âmes du Purgatoire, Anima Christi et cinq Plaies, oraison pour le Souverain Pontife, Pange lingua et Louanges divines. Le Rosaire, le Magnificat, l’antienne du jour et le signe de croix restent toujours.
+- Bonus pour les indulgences : en public, après la sainte Communion, devant le Saint-Sacrement. À cocher seulement s’ils valent pour la récitation que vous allez faire ; ils se décochent tout seuls à la fin.
+
+**Compteur des indulgences.** Il suit l’*Enchiridion Indulgentiarum* de 1952, comme le livret. Il apparaît sur l’écran d’accueil après la première récitation terminée ; en le touchant, on ouvre la page avec le total et le bouton de remise à zéro.
+
+- Il compte une fois chaque fois que vous arrivez au bout du Rosaire, du début jusqu’au signe de croix final. Les parties facultatives n’entrent pas dans le compte ; si vous vous arrêtez à mi-chemin, rien n’est compté.
+- Pour chaque prière, il retient la concession de base, plus les bonus liés à la date (mai, octobre, novembre, fête des Saints Anges gardiens) ou aux cases cochées.
+- On ne compte qu’une indulgence plénière par jour (can. 928 du Code de 1917). La plénière accordée aux prières « répétées chaque jour pendant un mois entier » (pour le Rosaire, le n° 395) est accordée le dernier jour du mois, si le Rosaire a été récité en entier chaque jour.
+- Les conditions habituelles (confession sacramentelle, sainte Communion, prière aux intentions du Souverain Pontife) restent à la charge du fidèle : le compteur vous fait confiance. Les données restent sur l’appareil.
 
 ## 📲 Installation
 

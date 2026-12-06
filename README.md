@@ -20,6 +20,8 @@ Verba quibus applicatio regitur Italica, Anglica, Gallica, Hispanica vel Germani
 - Recitatio resumi potest ubi intermissa est, vel ab initio repeti.
 - Latine cum Italico, Anglico, Gallico, Hispanico vel Germanico, Latine tantum vel sine Latino; quattuor magnitudines litterarum; aspectus clarus et nocturnus.
 - Partes ad libitum omitti possunt.
+- Pagina de quindecim Rosarii promissionibus et de iis quæ Fatimæ, de primis sabbatis et Pompeiis traduntur, cum fontibus.
+- Numerator indulgentiarum, secundum *Enchiridion Indulgentiarum* anni 1952 (vide infra).
 - Dum recitatur, lumen telephoni non exstinguitur, si navigatrum sinit.
 
 ## 🧭 Regulæ eligendi
@@ -48,6 +50,21 @@ Verba quibus applicatio regitur Italica, Anglica, Gallica, Hispanica vel Germani
 | Reliquo anni tempore | Post Pentecosten |
 
 **Festa Mariana.** Preces in festis Beatæ Mariæ Virginis adduntur diebus quos calendarium ut Marianos signat (excepto officio Sanctæ Mariæ in Sabbato) et semper die 8 Maji (B. M. V. de Pompeis).
+
+## 🎛️ Optiones et indulgentiæ
+
+**Optiones.** In prima pagina tange *Opzioni*.
+
+- Lingua juxta Latinam; Latine cum versione, Latine tantum vel versio sola; quattuor magnitudines litterarum; aspectus (ut telephonum, clarus, nocturnus).
+- Partes ad libitum, retinendæ vel omittendæ: præparatio spiritualis, orationes introductoriæ, Litaniæ Lauretanæ, litania Dominicana, «O gloriosa Domina» cum novem Ave, preces finales, preces pro animabus in Purgatorio, Anima Christi et quinque Vulnera, oratio pro Summo Pontifice, Pange lingua et Laudes Divinæ. Rosarium, Magnificat, antiphona diei et signum Crucis semper manent.
+- Additamenta indulgentiarum: publice, post sacram Communionem, coram Sanctissimo Sacramento. Notentur tantum si recitationi, quam incipis, conveniunt; in fine ipsa delentur.
+
+**Numerator indulgentiarum.** Sequitur *Enchiridion Indulgentiarum* anni 1952, sicut libellus. In prima pagina apparet post primam recitationem perfectam; tactus paginam aperit cum summa et clavi ad numerum ad nihilum redigendum.
+
+- Semel numerat quoties ad finem Rosarii pervenis, ab initio usque ad signum Crucis ultimum. Partes ad libitum in numerum non veniunt; si in medio desinis, nihil numeratur.
+- Pro singulis precibus concessionem basicam sumit, additis iis quæ a die (maio, octobri, novembri, festo Angelorum Custodum) vel a notis pendent.
+- Una tantum plenaria in die numeratur (can. 928 Codicis anni 1917). Plenaria precibus concessa «quotidie per integrum mensem repetitis» (pro Rosario n. 395) ultimo mensis die tribuitur, si Rosarium integrum quotidie recitatum est.
+- Conditiones consuetæ (confessio sacramentalis, sacra Communio, oratio ad mentem Summi Pontificis) fideli manent: numerator tibi fidit. Data in instrumento remanent.
 
 ## 📲 Institutio
 

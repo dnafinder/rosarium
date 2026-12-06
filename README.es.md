@@ -20,6 +20,8 @@ La interfaz está en italiano, inglés, francés, español o alemán. La aplicac
 - Se reanuda donde se dejó o se empieza de nuevo.
 - Latín con italiano, inglés, francés, español o alemán al lado, solo latín o solo la traducción; cuatro tamaños de letra; tema claro y nocturno.
 - Las partes facultativas se pueden omitir.
+- Una página con las quince promesas del Rosario y las de Fátima, los primeros sábados y Pompeya, con las fuentes.
+- Contador de indulgencias, según el *Enchiridion Indulgentiarum* de 1952 (véase abajo).
 - La pantalla permanece encendida durante el rezo, si el navegador lo permite.
 
 ## 🧭 Reglas de selección
@@ -48,6 +50,21 @@ La interfaz está en italiano, inglés, francés, español o alemán. La aplicac
 | Resto del año | Después de Pentecostés |
 
 **Fiestas marianas.** Las oraciones para las fiestas de la Santísima Virgen se añaden los días que el calendario señala como marianos (excepto el oficio de Santa María en sábado) y siempre el 8 de mayo (Nuestra Señora de Pompeya).
+
+## 🎛️ Opciones e indulgencias
+
+**Opciones.** En la pantalla inicial toque *Opzioni*.
+
+- Idioma junto al latín; latín y traducción, solo latín o solo traducción; cuatro tamaños de texto; tema (como el teléfono, claro, noche).
+- Partes facultativas, para dejar o quitar: preparación espiritual, oraciones introductorias, Letanías lauretanas, letanía dominicana, «O gloriosa Domina» con las nueve Ave, preces finales, oraciones por las almas del Purgatorio, Anima Christi y cinco Llagas, oración por el Sumo Pontífice, Pange lingua y Alabanzas divinas. El Rosario, el Magníficat, la antífona del día y la señal de la cruz están siempre.
+- Bonos para las indulgencias: en público, después de la santa Comunión, ante el Santísimo Sacramento. Márquelos solo si valen para el rezo que va a hacer; se desmarcan solos al terminar.
+
+**Contador de indulgencias.** Sigue el *Enchiridion Indulgentiarum* de 1952, como el librito. Aparece en la pantalla inicial después del primer rezo terminado; al tocarlo se abre la página con el total y el botón para ponerlo a cero.
+
+- Cuenta una vez cada vez que se llega al final del Rosario, desde el principio hasta la señal de la cruz final. Las partes facultativas no entran en la cuenta; si se para a mitad, no se cuenta nada.
+- Para cada oración toma la concesión base, más los bonos ligados a la fecha (mayo, octubre, noviembre, fiesta de los Santos Ángeles Custodios) o a las marcas.
+- Solo se cuenta una indulgencia plenaria al día (can. 928 del Código de 1917). La plenaria concedida a las oraciones «repetidas cada día durante un mes entero» (para el Rosario, el n.º 395) se concede el último día del mes, si el Rosario se rezó entero cada día.
+- Las condiciones habituales (confesión sacramental, santa Comunión, oración por las intenciones del Sumo Pontífice) quedan a cargo del fiel: el contador se fía de usted. Los datos se quedan en el dispositivo.
 
 ## 📲 Instalación
 

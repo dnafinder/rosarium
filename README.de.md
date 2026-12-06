@@ -20,6 +20,8 @@ Die Oberfläche ist italienisch, englisch, französisch, spanisch oder deutsch. 
 - Weiterbeten an der unterbrochenen Stelle oder Neubeginn.
 - Latein mit Italienisch, Englisch, Französisch, Spanisch oder Deutsch daneben, nur Latein oder nur die Übersetzung; vier Schriftgrößen; helles und dunkles Design.
 - Fakultative Teile lassen sich ausblenden.
+- Eine Seite mit den fünfzehn Verheißungen des Rosenkranzes und denen von Fatima, der ersten Samstage und von Pompeji, mit Quellen.
+- Ablasszähler nach dem *Enchiridion Indulgentiarum* von 1952 (siehe unten).
 - Der Bildschirm bleibt während des Betens an, sofern der Browser es erlaubt.
 
 ## 🧭 Auswahlregeln
@@ -48,6 +50,21 @@ Die Oberfläche ist italienisch, englisch, französisch, spanisch oder deutsch. 
 | Übrige Zeit des Jahres | Nach Pfingsten |
 
 **Marienfeste.** Die Gebete für die Feste der seligen Jungfrau kommen an den Tagen hinzu, die der Kalender als marianisch kennzeichnet (ausgenommen das Marienoffizium am Samstag), und immer am 8. Mai (Unsere Liebe Frau von Pompeji).
+
+## 🎛️ Optionen und Ablässe
+
+**Optionen.** Auf dem Startbildschirm *Opzioni* antippen.
+
+- Sprache neben dem Latein; Latein und Übersetzung, nur Latein oder nur Übersetzung; vier Schriftgrößen; Design (wie das Telefon, hell, Nacht).
+- Fakultative Teile, zum Behalten oder Abwählen: geistliche Vorbereitung, einleitende Gebete, Lauretanische Litanei, dominikanische Litanei, „O gloriosa Domina“ mit den neun Ave, Schlussgebete, Gebete für die Seelen im Fegfeuer, Anima Christi und fünf Wunden, Gebet für den Papst, Pange lingua und Göttliche Lobpreisungen. Der Rosenkranz, das Magnificat, die Antiphon des Tages und das Kreuzzeichen sind immer dabei.
+- Zusätze für die Ablässe: öffentlich, nach der heiligen Kommunion, vor dem Allerheiligsten Sakrament. Nur ankreuzen, wenn sie für das bevorstehende Gebet gelten; die Haken verschwinden am Ende von selbst.
+
+**Ablasszähler.** Er folgt dem *Enchiridion Indulgentiarum* von 1952, wie das Büchlein. Er erscheint auf dem Startbildschirm nach dem ersten vollständig gebeteten Rosenkranz; ein Antippen öffnet die Seite mit der Summe und der Schaltfläche zum Zurücksetzen.
+
+- Er zählt einmal, jedes Mal wenn man den Rosenkranz bis zum Ende betet, vom Anfang bis zum abschließenden Kreuzzeichen. Fakultative Teile zählen nicht mit; wer auf halbem Weg aufhört, bekommt nichts gezählt.
+- Für jedes Gebet nimmt er die Grundgewährung, plus die vom Datum abhängigen Zusätze (Mai, Oktober, November, Fest der heiligen Schutzengel) oder von den Haken.
+- Gezählt wird nur ein vollkommener Ablass pro Tag (can. 928 des Codex von 1917). Der vollkommene Ablass, den Gebete bekommen, die „jeden Tag einen ganzen Monat lang wiederholt“ werden (beim Rosenkranz Nr. 395), wird am letzten Tag des Monats vergeben, wenn der Rosenkranz jeden Tag vollständig gebetet wurde.
+- Die üblichen Bedingungen (sakramentale Beichte, heilige Kommunion, Gebet in den Anliegen des Papstes) bleiben Sache des Gläubigen: Der Zähler vertraut dir. Die Daten bleiben auf dem Gerät.
 
 ## 📲 Installation
 
