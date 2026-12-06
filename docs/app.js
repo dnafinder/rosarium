@@ -128,10 +128,10 @@ function tinta(voce) {
 function testata(titolo, p = '') { $('#titolo').textContent = t(titolo); $('#passo').textContent = p; piede.hidden = true; piede.innerHTML = ''; document.body.style.paddingBottom = ''; }
 
 async function inizio() {
-  testata('Rosarium');
+  testata('Rosarium'); document.body.style.paddingBottom = '0';
   const d = oggi(), v = await voceDi(d), tipo = Lit.misteri(d), a = Lit.antifona(d), r = leggi('ripresa', null);
   tinta(v);
-  main.innerHTML = `
+  main.innerHTML = `<div class="home">
   <div class="copertina"><img src="img/01.jpg" alt=""><p class="motto">FIDES · SPES · CARITAS</p><h2>Ad Jesum<br>per Mariam</h2></div>
   <section class="giorno"><p class="data">${lunga(d)}</p>
     ${v ? `<p class="festa"><i class="colore ${v[2]}" title="${t(v[2])}"></i>${v[0]}</p><p class="grado">${v[1]} · ${t(v[2])}</p>
@@ -143,7 +143,7 @@ async function inizio() {
   <p class="altri">${t('Altri misteri')}: ${Object.keys(MISTERI).filter(k => k !== tipo).map(k => `<a href="#recita/${iso(d)}/${k}/0">${t(k)}</a>`).join(' · ')}</p>
   <nav><a href="#libretto">${t('Libretto')}</a><a href="#calendario">${t('Calendario')}</a><a href="#opzioni">${t('Opzioni')}</a></nav>
   <p class="scelta-lingua"><label>🌐 <select id="lingua-home" aria-label="Language">${LINGUE.map(l => `<option value="${l[0]}" ${l[0] === volgare() ? 'selected' : ''}>${l[1]}</option>`).join('')}</select></label></p>
-  <p class="admdg">Ad majórem Dei glóriam</p>`;
+  <p class="admdg">Ad majórem Dei glóriam</p></div>`;
   $('#lingua-home').onchange = e => { OPZ.volgare = e.target.value; salva('opzioni', OPZ); applica(); inizio(); };
   $('#inizia').onclick = () => { try { localStorage.removeItem('ripresa'); } catch {} grano = 0; ultimo = ''; };
 }
