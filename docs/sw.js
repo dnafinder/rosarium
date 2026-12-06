@@ -1,7 +1,7 @@
-// Cambiare VERSIONE a ogni pubblicazione, per aggiornare i telefoni.
-const VERSIONE = 'rosarium-19';
-importScripts('images.js');
-const FILE = ['./', 'index.html', 'app.css', 'app.js', 'liturgia.js', 'corona.js', 'data.js', 'tr-en.js','tr-fr.js','tr-es.js','tr-de.js', 'ui.js', 'images.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png',
+// La versione viene da versione.js, aggiornato da strumenti/stampa.sh a ogni pubblicazione.
+importScripts('versione.js', 'images.js');
+const VERSIONE = 'rosarium-' + APP.build;
+const FILE = ['./', 'index.html', 'app.css', 'app.js', 'liturgia.js', 'corona.js', 'data.js', 'versione.js', 'tr-en.js','tr-fr.js','tr-es.js','tr-de.js', 'ui.js', 'images.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png',
   ...IMAGES, ...Array.from({ length: 35 }, (_, i) => `cal/${2026 + i}.json`)];
 self.addEventListener('install', e => e.waitUntil(caches.open(VERSIONE).then(c => c.addAll(FILE.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys()

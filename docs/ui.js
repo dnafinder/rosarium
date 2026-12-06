@@ -2,6 +2,8 @@
 window.UI = { en: {
 "Magnificat e litanie": "Magnificat and litanies",
 "Vai a…": "Go to…",
+"Versione": "Version",
+"Nuova versione": "newer version available: close and reopen the app",
 "Salta sezione ››": "Skip section ››",
 "Alla fine": "To the end",
 "Misteri Gaudiosi": "Joyful Mysteries",
@@ -141,6 +143,8 @@ window.UI = { en: {
 fr: {
 "Magnificat e litanie": "Magnificat et litanies",
 "Vai a…": "Aller à…",
+"Versione": "Version",
+"Nuova versione": "nouvelle version disponible : fermez et rouvrez l’app",
 "Salta sezione ››": "Passer la section ››",
 "Alla fine": "À la fin",
 "Misteri Gaudiosi": "Mystères joyeux",
@@ -280,6 +284,8 @@ fr: {
 es: {
 "Magnificat e litanie": "Magnificat y letanías",
 "Vai a…": "Ir a…",
+"Versione": "Versión",
+"Nuova versione": "nueva versión disponible: cierra y vuelve a abrir la app",
 "Salta sezione ››": "Saltar sección ››",
 "Alla fine": "Al final",
 "Misteri Gaudiosi": "Misterios gozosos",
@@ -419,6 +425,8 @@ es: {
 de: {
 "Magnificat e litanie": "Magnificat und Litaneien",
 "Vai a…": "Gehe zu…",
+"Versione": "Version",
+"Nuova versione": "neue Version verfügbar: App schließen und neu öffnen",
 "Salta sezione ››": "Abschnitt überspringen ››",
 "Alla fine": "Zum Schluss",
 "Misteri Gaudiosi": "Freudenreiche Geheimnisse",

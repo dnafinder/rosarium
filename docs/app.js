@@ -253,9 +253,18 @@ async function inizio() {
   <nav><a href="#libretto">${t('Libretto')}</a><a href="#calendario">${t('Calendario')}</a><a href="#opzioni">${t('Opzioni')}</a></nav>
   ${indulgenzeHome()}
   <p class="scelta-lingua"><label>🌐 <select id="lingua-home" aria-label="Language">${LINGUE.map(l => `<option value="${l[0]}" ${l[0] === volgare() ? 'selected' : ''}>${l[1]}</option>`).join('')}</select></label></p>
-  <p class="admdg">Ad majórem Dei glóriam</p></div>`;
+  <p class="admdg">Ad majórem Dei glóriam</p>
+  <p class="versione" id="versione">${t('Versione')} ${APP.build} · ${APP.data} · ${APP.base.slice(0, 7)}</p></div>`;
   $('#lingua-home').onchange = e => { OPZ.volgare = e.target.value; salva('opzioni', OPZ); applica(); inizio(); };
   $('#inizia').onclick = () => { try { localStorage.removeItem('ripresa'); } catch {} grano = 0; ultimo = ''; };
+  verificaVersione().then(r => { const e = $('#versione'); if (e && r !== null) e.append(r ? ' ✓' : ` · ${t('Nuova versione')}`); });
+}
+
+// Confronta con l’ultimo commit che ha toccato docs/ su GitHub: se il suo genitore è la base di questa copia, questa è l’ultima.
+let _ver;
+function verificaVersione() {
+  return _ver ??= fetch('https://api.github.com/repos/dnafinder/rosarium/commits?path=docs&per_page=1', { cache: 'no-store' })
+    .then(r => r.ok ? r.json() : null).then(j => j?.[0] ? j[0].parents.some(p => p.sha === APP.base) : null).catch(() => null);
 }
 
 let grano = 0, ultimo = '', contate = [];
