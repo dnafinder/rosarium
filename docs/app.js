@@ -3,7 +3,7 @@ const main = $('#main'), piede = $('#piede');
 const leggi = (k, d) => { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch { return d; } };
 const salva = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
 
-const OPZ = Object.assign({ lingua: 'due', volgare: 'it', corpo: 1, tema: 'auto', salta: [] }, leggi('opzioni', {}));
+const OPZ = Object.assign({ lingua: 'due', volgare: 'it', corpo: 1, tema: 'auto', salta: [], bonus: [] }, leggi('opzioni', {}));
 // lingua accanto al latino: i testi stanno in en.js, le scritte dell'app in ui-en.js; dove manca resta l'italiano
 const LINGUE = [['it', 'Italiano', 'it-IT'], ['en', 'English', 'en-GB'], ['fr', 'Français', 'fr-FR'], ['es', 'Español', 'es-ES'], ['de', 'Deutsch', 'de-DE']];
 const volgare = () => LINGUE.some(l => l[0] === OPZ.volgare) ? OPZ.volgare : 'it';
@@ -26,6 +26,7 @@ const ANTIFONE = {
 };
 const LIT_OP = [range(271, 272), range(254, 259), range(260, 261), range(262, 263), range(264, 265), range(267, 268), range(269, 270)];
 const SUFFRAGI = [range(370, 372), range(373, 375), range(377, 379), range(380, 382), range(383, 385), range(386, 388), range(389, 391)];
+const BONUS = { pubblico: 'Recito in pubblico', comunione: 'Dopo la santa Comunione', santissimo: 'Davanti al Santissimo Sacramento' };
 const FACOLTATIVE = {
   preparazione: 'Preparazione spirituale', introduttive: 'Preghiere introduttive', lauretane: 'Litanie Lauretane',
   domenicana: 'Litania domenicana', antifone: 'O gloriosa Domina e nove Ave', preci: 'Preci conclusive',
@@ -63,12 +64,13 @@ const indulgenza = (v, data) => {
   const [, mese, giorno] = data.split('-').map(Number);
   let gg = 0;
   // misure parziali: la base vale sempre; i bonus solo se la data li prevede (mese, o «ogni giorno di» un mese).
-  // «dopo la Comunione», «in pubblico», «davanti al Santissimo» dipendono da come preghi: non si contano.
+  // «dopo la Comunione», «in pubblico», «davanti al Santissimo» dipendono da come preghi: si contano solo se spuntati nelle Opzioni.
   for (const seg of x.replace(/^.*?indulgenza:?/i, '').split(';')) {
     const m = seg.match(/(\d+)\s*(giorni|anni)/i);
     if (!m || /plenaria/i.test(seg)) continue;
     const mm = seg.match(/mese di (\w+)|giorno di (\w+)/i), nome = mm && (mm[1] || mm[2]).toLowerCase();
-    if (mm ? MESI_IND[nome] === mese : !/dopo|pubblico|davanti/i.test(seg)) gg = Math.max(gg, +m[1] * (/anni/i.test(m[2]) ? 365 : 1));
+    const cond = /pubblico/i.test(seg) ? 'pubblico' : /dopo la Comunione/i.test(seg) ? 'comunione' : /davanti/i.test(seg) ? 'santissimo' : '';
+    if (mm ? MESI_IND[nome] === mese : !cond || OPZ.bonus.includes(cond)) gg = Math.max(gg, +m[1] * (/anni/i.test(m[2]) ? 365 : 1));
   }
   return { gg, pl: /plenaria/i.test(x), ang: /Angeli Custodi/i.test(x) && mese === 10 && giorno === 2 };
 };
@@ -183,7 +185,7 @@ function indulgenzeHome() {
   return `<p class="indul"><a href="#indulgenze" title="${t('Indulgenze lucrate')}">✠ ${durata(c.gg)}${pl}</a></p>`;
 }
 
-const NOTA_INDUL = 'Il computo segue l’Enchiridion Indulgentiarum del 1952, come nel libretto, e prende la concessione base di ogni preghiera, più i bonus che dipendono dalla data (maggio, ottobre, novembre, festa degli Angeli Custodi). Non conta quelli che dipendono da come preghi: in pubblico, dopo la Comunione, davanti al Santissimo. L’indulgenza plenaria è contata una volta al mese, alle condizioni consuete: confessione sacramentale, santa Comunione e preghiera secondo le intenzioni del Sommo Pontefice. Il contatore si fida di te: conta le sezioni che hai percorso fino in fondo.';
+const NOTA_INDUL = 'Il computo segue l’Enchiridion Indulgentiarum del 1952, come nel libretto, e prende la concessione base di ogni preghiera, più i bonus che dipendono dalla data (maggio, ottobre, novembre, festa degli Angeli Custodi). Quelli che dipendono da come preghi (in pubblico, dopo la Comunione, davanti al Santissimo) si contano solo se li spunti nelle Opzioni. L’indulgenza plenaria è contata una volta al mese, alle condizioni consuete: confessione sacramentale, santa Comunione e preghiera secondo le intenzioni del Sommo Pontefice. Il contatore si fida di te: conta le sezioni che hai percorso fino in fondo.';
 function indulgenze() {
   testata('Indulgenze lucrate');
   const c = leggi('indulgenze', { gg: 0, mesi: [] });
@@ -311,9 +313,12 @@ function opzioni() {
     <label>${t('Grandezza del testo')} ${sel('corpo', [[0.9, 'Piccolo'], [1, 'Normale'], [1.2, 'Grande'], [1.45, 'Molto grande']])}</label>
     <label>${t('Tema')} ${sel('tema', [['auto', 'Come il telefono'], ['chiaro', 'Chiaro'], ['notte', 'Notte']])}</label>
     <fieldset><legend>${t('Parti da includere nella recita')}</legend>
-    ${Object.entries(FACOLTATIVE).map(([k, n]) => `<label><input type="checkbox" data-parte="${k}" ${OPZ.salta.includes(k) ? '' : 'checked'}> ${t(n)}</label>`).join('')}</fieldset></form>`;
+    ${Object.entries(FACOLTATIVE).map(([k, n]) => `<label><input type="checkbox" data-parte="${k}" ${OPZ.salta.includes(k) ? '' : 'checked'}> ${t(n)}</label>`).join('')}</fieldset>
+    <fieldset><legend>${t('Bonus per le indulgenze')}</legend><p class="nota">${t('Spunta solo ciò che è vero per la recita che stai per fare.')}</p>
+    ${Object.entries(BONUS).map(([k, n]) => `<label><input type="checkbox" data-bonus="${k}" ${OPZ.bonus.includes(k) ? 'checked' : ''}> ${t(n)}</label>`).join('')}</fieldset></form>`;
   main.querySelector('form').onchange = () => {
     main.querySelectorAll('select').forEach(s => OPZ[s.dataset.k] = s.dataset.k === 'corpo' ? +s.value : s.value);
+    OPZ.bonus = [...main.querySelectorAll('[data-bonus]')].filter(c => c.checked).map(c => c.dataset.bonus);
     OPZ.salta = [...main.querySelectorAll('[data-parte]')].filter(c => !c.checked).map(c => c.dataset.parte);
     const prima = document.documentElement.lang;
     salva('opzioni', OPZ); applica();
