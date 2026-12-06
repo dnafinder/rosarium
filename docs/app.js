@@ -74,23 +74,32 @@ const indulgenza = (v, data) => {
   }
   return { gg, pl: /plenaria/i.test(x), ang: /Angeli Custodi/i.test(x) && mese === 10 && giorno === 2 };
 };
-const indulgenzeDi = (l, data) => l.reduce((r, v) => { const x = indulgenza(v, data); if (x) { r.gg += x.gg; r.pl ||= x.pl; r.ang ||= x.ang; } return r; }, { gg: 0, pl: false, ang: false });
+const indulgenzeDi = (l, data) => l.reduce((r, v) => {
+  const x = indulgenza(v, data);
+  if (x) { r.gg += x.gg; if (x.pl) r.pl.push([].concat(v).join('.')); if (x.ang) r.ang.push([].concat(v).join('.')); }
+  return r;
+}, { gg: 0, pl: [], ang: [] });
 const durata = gg => {
   const A = Math.floor(gg / 365), G = gg % 365, v = [];
   if (A) v.push(`${A} ${t(A === 1 ? 'anno' : 'anni')}`);
   if (G || !A) v.push(`${G} ${t(G === 1 ? 'giorno' : 'giorni')}`);
   return v.join(` ${t('e')} `);
 };
+// una sola plenaria al giorno (can. 928 del Codice del 1917), e per ogni preghiera una volta al mese («semel in mense»);
+// nella festa degli Angeli Custodi la plenaria della festa è una concessione in più per quella preghiera
 const conta = (l, data) => {
   const x = indulgenzeDi(l, data);
-  if (!x.gg && !x.pl) return '';
-  const c = leggi('indulgenze', { gg: 0, mesi: [] }), mese = data.slice(0, 7), nuove = [];
+  if (!x.gg && !x.pl.length) return '';
+  const c = leggi('indulgenze', { gg: 0, mesi: [] });
+  c.usate ||= [];
   c.gg += x.gg;
-  if (x.pl && !c.mesi.includes(mese)) { c.mesi.push(mese); nuove.push(mese); }
-  const ang = `${data.slice(0, 4)}-angeli`;
-  if (x.ang && !c.mesi.includes(ang)) { c.mesi.push(ang); nuove.push(ang); }
+  let nuova = false;
+  if (x.pl.length && !c.mesi.includes(data)) {
+    const cand = x.pl.map(b => `${data.slice(0, 7)}:${b}`).concat(x.ang.map(b => `${data.slice(0, 4)}-angeli:${b}`)).filter(k => !c.usate.includes(k));
+    if (cand.length) { c.usate.push(cand[0]); c.mesi.push(data); nuova = true; }
+  }
   salva('indulgenze', c);
-  return [x.gg ? `+${durata(x.gg)}` : '', nuove.length ? `+${nuove.length} ${t(nuove.length === 1 ? 'plenaria' : 'plenarie')}` : ''].filter(Boolean).join(' · ');
+  return [x.gg ? `+${durata(x.gg)}` : '', nuova ? `+1 ${t('plenaria')}` : ''].filter(Boolean).join(' · ');
 };
 function avviso(m) {
   if (!m) return;
@@ -185,7 +194,7 @@ function indulgenzeHome() {
   return `<p class="indul"><a href="#indulgenze" title="${t('Indulgenze lucrate')}">✠ ${durata(c.gg)}${pl}</a></p>`;
 }
 
-const NOTA_INDUL = 'Il computo segue l’Enchiridion Indulgentiarum del 1952, come nel libretto, e prende la concessione base di ogni preghiera, più i bonus che dipendono dalla data (maggio, ottobre, novembre, festa degli Angeli Custodi). Quelli che dipendono da come preghi (in pubblico, dopo la Comunione, davanti al Santissimo) si contano solo se li spunti nelle Opzioni. L’indulgenza plenaria è contata una volta al mese, alle condizioni consuete: confessione sacramentale, santa Comunione e preghiera secondo le intenzioni del Sommo Pontefice. Il contatore si fida di te: conta le sezioni che hai percorso fino in fondo.';
+const NOTA_INDUL = 'Il computo segue l’Enchiridion Indulgentiarum del 1952, come nel libretto, e prende la concessione base di ogni preghiera, più i bonus che dipendono dalla data (maggio, ottobre, novembre, festa degli Angeli Custodi). Quelli che dipendono da come preghi (in pubblico, dopo la Comunione, davanti al Santissimo) si contano solo se li spunti nelle Opzioni; le spunte si tolgono da sole a fine recita. Si conta una sola indulgenza plenaria al giorno (can. 928 del Codice del 1917), e per ogni preghiera una volta al mese, come dice il libretto. Si applica a te o ai defunti, alle condizioni consuete: confessione sacramentale, santa Comunione e preghiera secondo le intenzioni del Sommo Pontefice. Il contatore si fida di te: conta le sezioni che hai percorso fino in fondo.';
 function indulgenze() {
   testata('Indulgenze lucrate');
   const c = leggi('indulgenze', { gg: 0, mesi: [] });
@@ -263,7 +272,7 @@ async function recita(data, tipo, i) {
   $('#avanti').onclick = () => {
     if (p.grani && grano < p.grani) { grano++; ricorda(); disegna(); return; }
     if (!contate.includes(i)) { contate = [...contate, i]; ricorda(); avviso(conta(p.l, data)); }
-    if (i === seq.length - 1) { try { localStorage.removeItem('ripresa'); } catch {} location.hash = ''; } else vai(i + 1);
+    if (i === seq.length - 1) { try { localStorage.removeItem('ripresa'); } catch {} OPZ.bonus = []; salva('opzioni', OPZ); location.hash = ''; } else vai(i + 1);
   };
   disegna();
   document.body.style.paddingBottom = `${piede.offsetHeight + 24}px`;   // il testo non finisce sotto la corona
