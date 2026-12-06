@@ -53,7 +53,7 @@ footer{position:fixed;bottom:0;left:0;right:0;background:var(--fondo);border-top
 #corona circle.ora,#corona .croce.ora{stroke:#1c1204;stroke-width:2}
 #corona .ora{--g:#b3122a;filter:drop-shadow(0 0 3px #fff) drop-shadow(0 0 5px #fff) drop-shadow(0 0 8px var(--g))}
 :root[data-lingua=due] .riga .it:has(>p.c:only-child){border:0!important;padding:0!important;margin-top:0!important}
-#daccapo{display:block;margin:.4rem auto 0;font:inherit;font-size:.85rem;background:none;border:0;color:var(--tenue);text-decoration:underline;padding:.3rem 1rem}
+#daccapo{font:inherit;font-size:.85rem;background:none;border:0;color:var(--tenue);text-decoration:underline;padding:.3rem 1rem}
 
 .scelta-lingua{text-align:center;margin:1.2rem 0 .4rem}.scelta-lingua select{font:inherit;padding:.3rem .5rem;border:1px solid var(--linea);border-radius:.4rem;background:transparent;color:inherit}
 
@@ -69,3 +69,7 @@ footer{position:fixed;bottom:0;left:0;right:0;background:var(--fondo);border-top
 .home nav{padding:0;font-size:1.1em}
 .home .scelta-lingua,.home .admdg{margin:0}
 .home .admdg{font-size:1.1em}
+
+.salti{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:.2rem .9rem;margin-top:.4rem;font-size:.85rem}
+.salti select,.salti button{font:inherit;font-size:.85rem;background:none;border:0;color:var(--tenue);text-decoration:underline;padding:.3rem .2rem;max-width:11rem}
+.salti select{text-decoration:none;border-bottom:1px dotted var(--tenue)}

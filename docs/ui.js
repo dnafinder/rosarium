@@ -1,5 +1,9 @@
 // Scritte dell'app per lingua: chiave = testo italiano.
 window.UI = { en: {
+"Magnificat e litanie": "Magnificat and litanies",
+"Vai a…": "Go to…",
+"Salta sezione ››": "Skip section ››",
+"Alla fine": "To the end",
 "Misteri Gaudiosi": "Joyful Mysteries",
 "Misteri Dolorosi": "Sorrowful Mysteries",
 "Misteri Gloriosi": "Glorious Mysteries",
@@ -95,6 +99,10 @@ window.UI = { en: {
 "rosaceo": "rose"
 },
 fr: {
+"Magnificat e litanie": "Magnificat et litanies",
+"Vai a…": "Aller à…",
+"Salta sezione ››": "Passer la section ››",
+"Alla fine": "À la fin",
 "Misteri Gaudiosi": "Mystères joyeux",
 "Misteri Dolorosi": "Mystères douloureux",
 "Misteri Gloriosi": "Mystères glorieux",
@@ -190,6 +198,10 @@ fr: {
 "rosaceo": "rose"
 },
 es: {
+"Magnificat e litanie": "Magnificat y letanías",
+"Vai a…": "Ir a…",
+"Salta sezione ››": "Saltar sección ››",
+"Alla fine": "Al final",
 "Misteri Gaudiosi": "Misterios gozosos",
 "Misteri Dolorosi": "Misterios dolorosos",
 "Misteri Gloriosi": "Misterios gloriosos",
@@ -285,6 +297,10 @@ es: {
 "rosaceo": "rosa"
 },
 de: {
+"Magnificat e litanie": "Magnificat und Litaneien",
+"Vai a…": "Gehe zu…",
+"Salta sezione ››": "Abschnitt überspringen ››",
+"Alla fine": "Zum Schluss",
 "Misteri Gaudiosi": "Freudenreiche Geheimnisse",
 "Misteri Dolorosi": "Schmerzhafte Geheimnisse",
 "Misteri Gloriosi": "Glorreiche Geheimnisse",
