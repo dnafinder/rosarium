@@ -52,16 +52,27 @@ const blocco = v => {
 const blocchi = l => l.map(blocco).join('');
 
 // ---------- indulgenze: lette dalle righe «Indulgenza: …» del libretto (Enchiridion 1952), solo la misura base ----------
-const indulgenza = v => {
+const MESI_IND = { maggio: 5, ottobre: 10, novembre: 11 };
+const indulgenza = (v, data) => {
   const [i, da, a] = [].concat(v), b = BLOCKS[i];
   if (!b) return null;
-  const x = (b.p ? [...b.p.matchAll(/<span class="[^"]*teal[^"]*">(.*?)<\/span>/g)].map(m => m[1]).join(' ') : b.t.slice(da, a).map(r => r[1] || '').join(' '))
+  const teal = h => [...h.matchAll(/<span class="[^"]*teal[^"]*">(.*?)<\/span>/g)].map(m => m[1]).join(' ');
+  const x = (b.p ? teal(b.p) : b.t.slice(da, a).map(r => teal(r[0] || '') + ' ' + (r[1] || '')).join(' '))
     .replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
   if (!/indulgenza/i.test(x)) return null;
-  const m = x.match(/(\d+)\s*(giorni|anni)/i);
-  return { gg: m ? +m[1] * (/anni/i.test(m[2]) ? 365 : 1) : 0, pl: /plenaria/i.test(x) };
+  const [, mese, giorno] = data.split('-').map(Number);
+  let gg = 0;
+  // misure parziali: la base vale sempre; i bonus solo se la data li prevede (mese, o «ogni giorno di» un mese).
+  // «dopo la Comunione», «in pubblico», «davanti al Santissimo» dipendono da come preghi: non si contano.
+  for (const seg of x.replace(/^.*?indulgenza:?/i, '').split(';')) {
+    const m = seg.match(/(\d+)\s*(giorni|anni)/i);
+    if (!m || /plenaria/i.test(seg)) continue;
+    const mm = seg.match(/mese di (\w+)|giorno di (\w+)/i), nome = mm && (mm[1] || mm[2]).toLowerCase();
+    if (mm ? MESI_IND[nome] === mese : !/dopo|pubblico|davanti/i.test(seg)) gg = Math.max(gg, +m[1] * (/anni/i.test(m[2]) ? 365 : 1));
+  }
+  return { gg, pl: /plenaria/i.test(x), ang: /Angeli Custodi/i.test(x) && mese === 10 && giorno === 2 };
 };
-const indulgenzeDi = l => l.reduce((r, v) => { const x = indulgenza(v); if (x) { r.gg += x.gg; r.pl ||= x.pl; } return r; }, { gg: 0, pl: false });
+const indulgenzeDi = (l, data) => l.reduce((r, v) => { const x = indulgenza(v, data); if (x) { r.gg += x.gg; r.pl ||= x.pl; r.ang ||= x.ang; } return r; }, { gg: 0, pl: false, ang: false });
 const durata = gg => {
   const A = Math.floor(gg / 365), G = gg % 365, v = [];
   if (A) v.push(`${A} ${t(A === 1 ? 'anno' : 'anni')}`);
@@ -69,14 +80,15 @@ const durata = gg => {
   return v.join(` ${t('e')} `);
 };
 const conta = (l, data) => {
-  const x = indulgenzeDi(l);
+  const x = indulgenzeDi(l, data);
   if (!x.gg && !x.pl) return '';
-  const c = leggi('indulgenze', { gg: 0, mesi: [] }), mese = data.slice(0, 7);
+  const c = leggi('indulgenze', { gg: 0, mesi: [] }), mese = data.slice(0, 7), nuove = [];
   c.gg += x.gg;
-  const nuova = x.pl && !c.mesi.includes(mese);
-  if (nuova) c.mesi.push(mese);
+  if (x.pl && !c.mesi.includes(mese)) { c.mesi.push(mese); nuove.push(mese); }
+  const ang = `${data.slice(0, 4)}-angeli`;
+  if (x.ang && !c.mesi.includes(ang)) { c.mesi.push(ang); nuove.push(ang); }
   salva('indulgenze', c);
-  return [x.gg ? `+${durata(x.gg)}` : '', nuova ? `+1 ${t('plenaria')}` : ''].filter(Boolean).join(' · ');
+  return [x.gg ? `+${durata(x.gg)}` : '', nuove.length ? `+${nuove.length} ${t(nuove.length === 1 ? 'plenaria' : 'plenarie')}` : ''].filter(Boolean).join(' · ');
 };
 function avviso(m) {
   if (!m) return;
@@ -171,7 +183,7 @@ function indulgenzeHome() {
   return `<p class="indul"><a href="#indulgenze" title="${t('Indulgenze lucrate')}">✠ ${durata(c.gg)}${pl}</a></p>`;
 }
 
-const NOTA_INDUL = 'Il computo segue l’Enchiridion Indulgentiarum del 1952, come nel libretto, e prende solo la concessione base di ogni preghiera. L’indulgenza plenaria è contata una volta al mese, alle condizioni consuete: confessione sacramentale, santa Comunione e preghiera secondo le intenzioni del Sommo Pontefice. Il contatore si fida di te: conta le sezioni che hai percorso fino in fondo.';
+const NOTA_INDUL = 'Il computo segue l’Enchiridion Indulgentiarum del 1952, come nel libretto, e prende la concessione base di ogni preghiera, più i bonus che dipendono dalla data (maggio, ottobre, novembre, festa degli Angeli Custodi). Non conta quelli che dipendono da come preghi: in pubblico, dopo la Comunione, davanti al Santissimo. L’indulgenza plenaria è contata una volta al mese, alle condizioni consuete: confessione sacramentale, santa Comunione e preghiera secondo le intenzioni del Sommo Pontefice. Il contatore si fida di te: conta le sezioni che hai percorso fino in fondo.';
 function indulgenze() {
   testata('Indulgenze lucrate');
   const c = leggi('indulgenze', { gg: 0, mesi: [] });
