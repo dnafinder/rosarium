@@ -107,7 +107,7 @@ window.UI = { en: {
 "Indulgenze lucrate": "Indulgences gained",
 "Azzera il contatore": "Reset the counter",
 "Tocca ancora per azzerare": "Tap again to reset",
-"Nota indulgenze": "The count follows the 1952 Enchiridion Indulgentiarum, as in the booklet, and uses only the basic grant of each prayer. A plenary indulgence is counted once a month, on the usual conditions: sacramental confession, Holy Communion and prayer for the intentions of the Supreme Pontiff. The counter trusts you: it counts the sections you went through to the end."
+"Nota indulgenze": "The count follows the 1952 Enchiridion Indulgentiarum, as in the booklet, and takes the basic grant of each prayer plus the bonuses tied to the date (May, October, November, feast of the Guardian Angels). It does not count those that depend on how you pray: in public, after Communion, before the Blessed Sacrament. A plenary indulgence is counted once a month, on the usual conditions: sacramental confession, Holy Communion and prayer for the intentions of the Supreme Pontiff. The counter trusts you: it counts the sections you went through to the end."
 },
 fr: {
 "Magnificat e litanie": "Magnificat et litanies",
@@ -217,7 +217,7 @@ fr: {
 "Indulgenze lucrate": "Indulgences gagnées",
 "Azzera il contatore": "Remettre le compteur à zéro",
 "Tocca ancora per azzerare": "Touchez encore pour remettre à zéro",
-"Nota indulgenze": "Le calcul suit l’Enchiridion Indulgentiarum de 1952, comme dans le livret, et ne retient que la concession de base de chaque prière. Une indulgence plénière est comptée une fois par mois, aux conditions habituelles : confession sacramentelle, sainte Communion et prière aux intentions du Souverain Pontife. Le compteur vous fait confiance : il compte les sections parcourues jusqu’au bout."
+"Nota indulgenze": "Le calcul suit l’Enchiridion Indulgentiarum de 1952, comme dans le livret, et retient la concession de base de chaque prière, plus les bonus liés à la date (mai, octobre, novembre, fête des Saints Anges gardiens). Il ne compte pas ceux qui dépendent de la manière de prier : en public, après la Communion, devant le Saint-Sacrement. Une indulgence plénière est comptée une fois par mois, aux conditions habituelles : confession sacramentelle, sainte Communion et prière aux intentions du Souverain Pontife. Le compteur vous fait confiance : il compte les sections parcourues jusqu’au bout."
 },
 es: {
 "Magnificat e litanie": "Magnificat y letanías",
@@ -327,7 +327,7 @@ es: {
 "Indulgenze lucrate": "Indulgencias ganadas",
 "Azzera il contatore": "Poner el contador a cero",
 "Tocca ancora per azzerare": "Toca otra vez para poner a cero",
-"Nota indulgenze": "El cómputo sigue el Enchiridion Indulgentiarum de 1952, como en el librito, y solo toma la concesión base de cada oración. La indulgencia plenaria se cuenta una vez al mes, en las condiciones habituales: confesión sacramental, santa Comunión y oración por las intenciones del Sumo Pontífice. El contador se fía de ti: cuenta las secciones que has recorrido hasta el final."
+"Nota indulgenze": "El cómputo sigue el Enchiridion Indulgentiarum de 1952, como en el librito, y toma la concesión base de cada oración, más los bonos ligados a la fecha (mayo, octubre, noviembre, fiesta de los Santos Ángeles Custodios). No cuenta los que dependen de cómo rezas: en público, después de la Comunión, ante el Santísimo. La indulgencia plenaria se cuenta una vez al mes, en las condiciones habituales: confesión sacramental, santa Comunión y oración por las intenciones del Sumo Pontífice. El contador se fía de ti: cuenta las secciones que has recorrido hasta el final."
 },
 de: {
 "Magnificat e litanie": "Magnificat und Litaneien",
@@ -437,6 +437,6 @@ de: {
 "Indulgenze lucrate": "Gewonnene Ablässe",
 "Azzera il contatore": "Zähler zurücksetzen",
 "Tocca ancora per azzerare": "Nochmals tippen zum Zurücksetzen",
-"Nota indulgenze": "Die Zählung folgt dem Enchiridion Indulgentiarum von 1952, wie im Büchlein, und nimmt nur die Grundgewährung jedes Gebets. Ein vollkommener Ablass wird einmal im Monat gezählt, unter den üblichen Bedingungen: sakramentale Beichte, heilige Kommunion und Gebet in den Anliegen des Papstes. Der Zähler vertraut dir: er zählt die Abschnitte, die du bis zum Ende durchgegangen bist."
+"Nota indulgenze": "Die Zählung folgt dem Enchiridion Indulgentiarum von 1952, wie im Büchlein, und nimmt die Grundgewährung jedes Gebets plus die vom Datum abhängigen Zusätze (Mai, Oktober, November, Fest der heiligen Schutzengel). Nicht gezählt werden die, die davon abhängen, wie du betest: öffentlich, nach der Kommunion, vor dem Allerheiligsten. Ein vollkommener Ablass wird einmal im Monat gezählt, unter den üblichen Bedingungen: sakramentale Beichte, heilige Kommunion und Gebet in den Anliegen des Papstes. Der Zähler vertraut dir: er zählt die Abschnitte, die du bis zum Ende durchgegangen bist."
 }
 };
