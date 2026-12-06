@@ -1,4 +1,4 @@
-# Rosarium
+# <img src="docs/icon-192.png" alt="" height="44"> Rosarium
 
 [Latine](README.md) · [Italiano](README.it.md) · [English](README.en.md) · [Français](README.fr.md) · [Español](README.es.md) · [Deutsch](README.de.md) · **Napulitano**
 
