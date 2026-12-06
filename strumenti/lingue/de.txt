@@ -113,7 +113,7 @@ Komm, Heiliger Geist
 @44.1 | T
 Komm, Heiliger Geist, und sende vom Himmel einen Strahl deines Lichtes. Komm, Vater der Armen, komm, Spender der Gaben, komm, Licht der Herzen. Vollkommener Tröster, süßer Gast der Seele, süße Erquickung. In der Mühe Ruhe, in der Glut Kühlung, im Weinen Trost. O seliges Licht, erfülle das Innerste des Herzens deiner Gläubigen. Ohne deine Kraft ist nichts im Menschen, nichts, was ohne Schuld wäre. Wasche, was schmutzig ist, benetze, was dürr ist, heile, was verwundet ist. Beuge, was starr ist, wärme, was kalt ist, lenke, was irregeht. Gib deinen Gläubigen, die auf dich vertrauen, die sieben heiligen Gaben. Gib den Lohn der Tugend, gib seligen Tod, gib ewige Freude. Amen.
 @46 | T
-Ablass: 5 Jahre; vollkommen jeden Monat
+Ablass: 5 Jahre; vollkommener Ablass, wenn das Gebet jeden Tag einen ganzen Monat lang wiederholt wird
 @48.0 | T
 SEI GEGRÜSST, O KÖNIGIN
 @48.1 | DO
@@ -121,7 +121,7 @@ Sei gegrüßt, o Königin, Mutter voll Barmherzigkeit, du unser Leben, unsere S�
 V. Mach mich würdig, dich zu loben, o heilige Jungfrau.
 R. Gib mir Kraft gegen deine Feinde.
 @50 | T
-Ablass: 5 Jahre; 7 Jahre im Monat Mai; vollkommen jeden Monat
+Ablass: 5 Jahre; 7 Jahre im Monat Mai; vollkommener Ablass, wenn das Gebet jeden Tag einen ganzen Monat lang wiederholt wird
 @52.0 | T
 LASSET UNS BETEN
 @52.1 | T
@@ -133,7 +133,7 @@ O Maria, Königin des Rosenkranzes, Spenderin der Gnaden im Tal von Pompeji, sü
 @58 | T
 Gebet des Heiligen Rosenkranzes
 @61 | T
-Für das Beten des Rosenkranzes: 5 Jahre; vollkommen jeden Monat
+Für das Beten des Rosenkranzes: 5 Jahre; vollkommener Ablass, wenn das Gebet jeden Tag einen ganzen Monat lang wiederholt wird
 @65.0 | T
 O GOTT, ZU MEINER HILFE
 @65.1 | DO + T
@@ -148,7 +148,7 @@ ENGEL GOTTES
 @69.1 | U
 Engel Gottes, mein Beschützer, erleuchte mich, behüte mich, leite und regiere mich, der ich dir anvertraut bin von der himmlischen Güte. Amen.
 @71 | T
-Ablass: 300 Tage; vollkommen jeden Monat und am Fest der heiligen Schutzengel
+Ablass: 300 Tage; vollkommener Ablass, wenn das Gebet jeden Tag einen ganzen Monat lang wiederholt wird; vollkommener Ablass am Fest der heiligen Schutzengel
 @75 | T
 Zu Beginn des Heiligen Rosenkranzes
 @77.0 | T
@@ -190,7 +190,7 @@ Am Kreuzungspunkt
 @87.1 | U
 Gedenke, o gütigste Jungfrau Maria, es ist noch nie gehört worden, dass jemand, der zu dir seine Zuflucht nahm, deine Hilfe anrief und um deine Fürsprache flehte, von dir verlassen worden sei. Von solchem Vertrauen beseelt, eile ich zu dir, o Jungfrau der Jungfrauen, o meine Mutter; seufzend unter der Last meiner Sünden werfe ich mich dir zu Füßen. O Mutter des menschgewordenen Wortes, verschmähe nicht mein Flehen, sondern höre es gnädig an und erhöre es.
 @89 | T
-Ablass: 3 Jahre; vollkommen jeden Monat
+Ablass: 3 Jahre; vollkommener Ablass, wenn das Gebet jeden Tag einen ganzen Monat lang wiederholt wird
 @91 | T (Gedicht auf Italienisch belassen)
 Von Dante, „Paradies“ XXXIII – Gebet des heiligen Bernhard an die Jungfrau (italienisches Original)
 @114 | T
@@ -218,11 +218,11 @@ Mein Gott, ich glaube an dich, ich bete dich an, ich hoffe auf dich und ich lieb
 @124.3 | U
 Jesus, Maria, Josef!
 @126 | T
-Ablass: 7 Jahre; vollkommen jeden Monat
+Ablass: 7 Jahre; vollkommener Ablass, wenn das Gebet jeden Tag einen ganzen Monat lang wiederholt wird
 @127.1 | T
 Jesus, sanftmütig und demütig von Herzen, bilde unser Herz nach deinem Herzen.
 @129 | T
-Ablass: 500 Tage; vollkommen jeden Monat
+Ablass: 500 Tage; vollkommener Ablass, wenn das Gebet jeden Tag einen ganzen Monat lang wiederholt wird
 @130.1 | T
 Alles für dich, heiligstes Herz Jesu.
 @131 | T
@@ -230,19 +230,19 @@ Ablass: 300 Tage
 @132.1 | T
 Süßes Herz meines Jesus, lass mich dich immer mehr lieben.
 @134 | T
-Ablass: 300 Tage; vollkommen jeden Monat
+Ablass: 300 Tage; vollkommener Ablass, wenn das Gebet jeden Tag einen ganzen Monat lang wiederholt wird
 @135.1 | T
 Süßes Herz Mariens, sei mein Heil.
 @137 | T
-Ablass: 300 Tage; vollkommen jeden Monat
+Ablass: 300 Tage; vollkommener Ablass, wenn das Gebet jeden Tag einen ganzen Monat lang wiederholt wird
 @138.1 | T
 Gebenedeit sei die heilige und unbefleckte Empfängnis der seligen Jungfrau Maria, der Mutter Gottes.
 @140 | T
-Ablass: 300 Tage; vollkommen jeden Monat
+Ablass: 300 Tage; vollkommener Ablass, wenn das Gebet jeden Tag einen ganzen Monat lang wiederholt wird
 @141.1 | T
 O Maria, ohne Sünde empfangen, bitte für uns, die wir zu dir unsere Zuflucht nehmen.
 @143 | T
-Ablass: 300 Tage; vollkommen jeden Monat
+Ablass: 300 Tage; vollkommener Ablass, wenn das Gebet jeden Tag einen ganzen Monat lang wiederholt wird
 @144.1 | T
 Königin des heiligsten Rosenkranzes, bitte für uns.
 @146 | T
@@ -253,11 +253,11 @@ Mutter der Barmherzigkeit,
 beschütze uns vor dem Feind
 und nimm uns auf in der Stunde des Todes.
 @149 | T
-Ablass: 300 Tage; vollkommen jeden Monat
+Ablass: 300 Tage; vollkommener Ablass, wenn das Gebet jeden Tag einen ganzen Monat lang wiederholt wird
 @150.1 | T
 Gedenke, Jungfrau und Mutter Gottes, wenn du vor dem Herrn stehst, für uns zu sprechen und seinen Zorn von uns abzuwenden.
 @152 | T
-Ablass: 300 Tage; vollkommen jeden Monat
+Ablass: 300 Tage; vollkommener Ablass, wenn das Gebet jeden Tag einen ganzen Monat lang wiederholt wird
 @156 | T
 Freudenreiche Geheimnisse
 @158 | T
@@ -375,7 +375,7 @@ Die Hungernden hat er mit Gütern gefüllt, und die Reichen leer ausgehen lassen
 Er hat sich seines Knechtes Israel angenommen und dabei seines Erbarmens gedacht,
 das er unseren Vätern verheißen hat, Abraham und seinen Nachkommen auf ewig.
 @209 | T
-Ablass: 3 Jahre; vollkommen jeden Monat
+Ablass: 3 Jahre; vollkommener Ablass, wenn das Gebet jeden Tag einen ganzen Monat lang wiederholt wird
 @222 | T
 Lauretanische Litanei
 @224.0 | T
@@ -503,7 +503,7 @@ Lamm Gottes, du nimmst hinweg die Sünden der Welt, erhöre uns, o Herr.
 @228.23 | U
 Lamm Gottes, du nimmst hinweg die Sünden der Welt, erbarme dich unser.
 @230 | T
-Ablass: 7 Jahre; vollkommen jeden Monat
+Ablass: 7 Jahre; vollkommener Ablass, wenn das Gebet jeden Tag einen ganzen Monat lang wiederholt wird
 @250 | T
 Litanei der Seligen Jungfrau Maria — Predigerorden
 @252.0 | T
@@ -762,7 +762,7 @@ Was die traurige Eva uns genommen hat, / gibst du uns durch deine heilige Frucht
 Du bist die Pforte des höchsten Königs / und das strahlende Tor des Lichtes; / ihr erlösten Völker, jubelt / über das Leben, das die Jungfrau geschenkt hat.
 Ehre sei dir, o Herr, / der du aus der Jungfrau geboren wurdest, / mit dem Vater und dem Heiligen Geist, / in ewigen Zeiten. Amen.
 @282 | T
-Ablass: 3 Jahre; vollkommen jeden Monat
+Ablass: 3 Jahre; vollkommener Ablass, wenn das Gebet jeden Tag einen ganzen Monat lang wiederholt wird
 @284 | T
 Neun Ave Maria
 @285.0 | T
@@ -797,7 +797,7 @@ Antiphon
 @293.1 | T
 Unter deinen Schutz und Schirm fliehen wir, heilige Gottesgebärerin: verschmähe nicht unser Flehen in unseren Nöten, sondern erlöse uns jederzeit von allen Gefahren, o ruhmreiche und gebenedeite Jungfrau.
 @294 | T
-Ablass: 5 Jahre; vollkommen jeden Monat
+Ablass: 5 Jahre; vollkommener Ablass, wenn das Gebet jeden Tag einen ganzen Monat lang wiederholt wird
 @296 | T
 Vom Vorabend des 1. Adventssonntags
 @297 | T
@@ -814,7 +814,7 @@ Antiphon
 @302.1 | DO
 Heiligste Mutter des Herrn, die du hältst die Himmelstür offen, Stern bist im Meere des Lebens, von dem wir Rettung erhoffen, sei uns Gefallenen Helferin, daß wir vom Fall uns erheben, die du dem eigenen Schöpfer geschenkt das leibliche Leben. Jungfrau vorher und nachher, vom himmlischen Botschaftsverkünder Gabriel selig gepriesen, erbarme dich gnädig der Sünder.
 @304 | T
-Ablass: 5 Jahre; vollkommen jeden Monat
+Ablass: 5 Jahre; vollkommener Ablass, wenn das Gebet jeden Tag einen ganzen Monat lang wiederholt wird
 @307 | T
 Von Weihnachten bis zum Vorabend
 @308 | T
@@ -831,7 +831,7 @@ Antiphon
 @313.1 | DO
 =@302.1
 @314 | T
-Ablass: 3 Jahre
+Ablass: 3 Jahre; vollkommener Ablass, wenn das Gebet jeden Tag einen ganzen Monat lang wiederholt wird
 @316 | T
 Von Mariä Lichtmess
 @317 | T
@@ -848,7 +848,7 @@ Antiphon
 @322.1 | DO
 Laß dich, Himmelskön'gin grüßen, Engelherrin sei gepriesen, Gruß dir, sel'ge Himmelspforte, Mutter lieb dem ew'gen Worte, freu dich, Jungfrau, hoch an Würde, über alle reich an Zierde, Glück dir, aller Schönheit Krone, bitt für uns bei deinem Sohne.
 @324 | T
-Ablass: 5 Jahre; vollkommen jeden Monat
+Ablass: 5 Jahre; vollkommener Ablass, wenn das Gebet jeden Tag einen ganzen Monat lang wiederholt wird
 @327 | T
 Vom Ostersonntag bis zum
 @328 | T
@@ -882,7 +882,7 @@ Antiphon
 @342.1 | DO
 Sei gegrüßt, o Königin, Mutter voll Barmherzigkeit, du unser Leben, unsere Süßigkeit, unsere Hoffnung, sei gegrüßt. Zu dir rufen wir in der Fremde weilende Kinder Evas, zu dir seufzen wir klagend und weinend in diesem Tal voller Tränen. Wohlan denn, unsere Fürsprecherin, lenke deine barmherzigen Augen auf uns und nach diesem Aufenthalt hier in der Fremde zeig uns Jesum, dein hochzupreisendes Kind. O gütige, o milde, o süße Jungfrau Maria.
 @344 | T
-Ablass: 5 Jahre; 7 Jahre im Monat Mai; vollkommen jeden Monat
+Ablass: 5 Jahre; 7 Jahre im Monat Mai; vollkommener Ablass, wenn das Gebet jeden Tag einen ganzen Monat lang wiederholt wird
 @347 | T
 Schlussgebete
 @350.0 | T
@@ -927,7 +927,7 @@ Und er selbst wird Israel erlösen von all seinen Missetaten.
 V. Herr, erhöre mein Gebet.
 R. Und mein Schreien komme zu dir.
 @363 | T
-Ablass: 3 Jahre; 5 Jahre an jedem Tag im November; vollkommen jeden Monat
+Ablass: 3 Jahre; 5 Jahre an jedem Tag im November; vollkommener Ablass, wenn das Gebet jeden Tag einen ganzen Monat lang wiederholt wird
 @365 | T
 Lasset uns beten
 @366.0 | T
@@ -939,8 +939,6 @@ Der du lebst und herrschest in alle Ewigkeit. Amen.
 V. Herr, gib ihnen die ewige Ruhe.
 R. Und das ewige Licht leuchte ihnen.
 V. Lass sie ruhen in Frieden. R. Amen.
-@369 | T
-Ablass: 7 Jahre; vollkommen
 @370 | T
 Sonntag
 @371.1 | T
@@ -1018,7 +1016,7 @@ damit ich mit deinen Heiligen dich lobe
 @406.12 | U
 in alle Ewigkeit. Amen.
 @408 | T
-Ablass: 300 Tage; 7 Jahre nach der Kommunion; vollkommen jeden Monat
+Ablass: 300 Tage; 7 Jahre nach der Kommunion; vollkommener Ablass, wenn das Gebet jeden Tag einen ganzen Monat lang wiederholt wird
 @411 | T
 Die fünf Wunden des Herrn
 @413.0 | T
@@ -1053,13 +1051,13 @@ SIEHE, O GUTER JESUS
 @432.1 | T
 Siehe, o guter und süßester Jesus, ich werfe mich auf die Knie vor deinem Angesicht und bitte und beschwöre dich mit der glühendsten Inbrunst meiner Seele, du mögest dich würdigen, meinem Herzen lebendige Gefühle des Glaubens, der Hoffnung und der Liebe, wahre Reue über meine Sünden und den festesten Vorsatz der Besserung einzuprägen; während ich mit großer Zuneigung und mit Schmerz in mir deine fünf Wunden betrachte und bedenke und vor Augen habe, was schon der Prophet David dir, o guter Jesus, in den Mund legte: „Sie haben meine Hände und Füße durchbohrt; sie haben alle meine Knochen gezählt“.
 @434 | T
-Ablass: 10 Jahre; vollkommen mit Beichte und Kommunion
+Ablass: 10 Jahre; vollkommener Ablass mit Beichte und Kommunion
 @435.0 | T
 O GOTT, DER DU DURCH DAS LEIDEN
 @435.1 | T
 O Gott, der du durch das Leiden deines eingeborenen Sohnes und durch seine fünf Wunden, durch das Vergießen des Blutes, die durch die Sünde verlorene menschliche Natur wiederhergestellt hast: gewähre uns, wir bitten dich, dass wir, indem wir auf Erden die Wunden verehren, die er empfangen hat, im Himmel die Frucht seines kostbarsten Blutes zu erlangen verdienen. Durch denselben Christus, unseren Herrn. Amen.
 @437 | T
-Ablass: 5 Jahre; vollkommen jeden Monat
+Ablass: 5 Jahre; vollkommener Ablass, wenn das Gebet jeden Tag einen ganzen Monat lang wiederholt wird
 @439.0 | T
 LASS, O HERR JESUS CHRISTUS
 @439.1 | T
@@ -1075,7 +1073,7 @@ Ich empfehle dir, o Herr, deine Braut, die Kirche, den Papst, der ihr sichtbares
 @447 | T
 Vater unser · Ave Maria · Ehre sei dem Vater, nach der Meinung des Papstes
 @450 | T
-Ablass: 3 Jahre; vollkommen jeden Monat
+Ablass: 3 Jahre; vollkommener Ablass, wenn das Gebet jeden Tag einen ganzen Monat lang wiederholt wird
 @455 | T
 Eucharistischer Hymnus
 @457.1 | T
@@ -1086,7 +1084,7 @@ Das Wort, Fleisch geworden, verwandelt durch sein Wort das Brot in Fleisch; und 
 Beten wir also gebeugt ein so großes Sakrament an; das alte Bild weiche dem neuen Ritus; der Glaube ersetze den Mangel der Sinne.
 Dem Vater und dem Sohn sei Lob und Jubel, Heil, Ehre und Macht und Segen; und dem, der von beiden ausgeht, sei gleiches Lob. Amen.
 @459 | T
-Ablass: 7 Jahre; 10 Jahre vor dem Allerheiligsten; vollkommen jeden Monat
+Ablass: 7 Jahre; 10 Jahre vor dem Allerheiligsten; vollkommener Ablass, wenn das Gebet jeden Tag einen ganzen Monat lang wiederholt wird
 @463 | T
 Göttliche Lobpreisungen
 @466.0 | U
@@ -1120,7 +1118,7 @@ Gepriesen sei Gott in seinen Engeln und in seinen Heiligen.
 @466.14 | U
 Amen.
 @468 | T
-Ablass: 3 Jahre; 5 Jahre, wenn sie öffentlich gebetet werden; vollkommen jeden Monat
+Ablass: 3 Jahre; 5 Jahre, wenn sie öffentlich gebetet werden; vollkommener Ablass, wenn das Gebet jeden Tag einen ganzen Monat lang wiederholt wird
 @471 | DO + T
 Im Namen des Vaters ✠ und des Sohnes und des Heiligen Geistes. Amen.
 @497 | T

@@ -117,7 +117,7 @@ Come, Holy Ghost
 @44.1 | T
 Come, Holy Ghost, and send from heaven a ray of thy light. Come, Father of the poor; come, giver of gifts; come, light of hearts. Best comforter, sweet guest of the soul, sweetest relief. In labour rest, in heat coolness, in weeping solace. O most blessed light, fill the inmost heart of thy faithful. Without thy power there is nothing in man, nothing that is without fault. Wash what is soiled, water what is parched, heal what is wounded. Bend what is stiff, warm what is cold, straighten what is gone astray. Grant to thy faithful, who trust in thee, the sevenfold sacred gifts. Grant the reward of virtue, grant a happy death, grant eternal joy. Amen.
 @46 | T
-Indulgence: 5 years; plenary monthly
+Indulgence: 5 years; plenary, if repeated every day for a whole month
 @48.0 | DO
 HAIL, HOLY QUEEN
 @48.1 | DO Mariaant
@@ -125,7 +125,7 @@ Hail, holy Queen, Mother of Mercy, our life, our sweetness, and our hope, hail. 
 V. Allow me to praise thee, holy Virgin.
 R. Give me strength against thine enemies.
 @50 | T
-Indulgence: 5 years; 7 years in the month of May; plenary monthly
+Indulgence: 5 years; 7 years in the month of May; plenary, if repeated every day for a whole month
 @52.0 | T
 LET US PRAY
 @52.1 | T
@@ -137,7 +137,7 @@ O Mary, Queen of the Rosary, dispenser of graces in the Valley of Pompeii, sweet
 @58 | T
 Recitation of the Holy Rosary
 @61 | T
-For the recitation of the Rosary: 5 years; plenary monthly
+For the recitation of the Rosary: 5 years; plenary, if repeated every day for a whole month
 @65.0 | DO
 O GOD, COME TO MY ASSISTANCE
 @65.1 | DO Prayers
@@ -152,7 +152,7 @@ ANGEL OF GOD
 @69.1 | R 296
 O Angel of God, whom God hath appointed to be my guardian, enlighten and protect, direct and govern me. Amen.
 @71 | T
-Indulgence: 300 days; plenary monthly and on the feast of the Guardian Angels
+Indulgence: 300 days; plenary, if repeated every day for a whole month; plenary on the feast of the Guardian Angels
 @75 | T
 At the beginning of the Holy Rosary
 @77.0 | T
@@ -194,7 +194,7 @@ At the centre piece
 @87.1 | R 196
 Remember, O most gracious Virgin Mary, that never was it known that anyone who fled to thy protection, implored thy help, or sought thy intercession, was left unaided. Inspired with this confidence, I fly unto thee, O Virgin of virgins, my mother; to thee I come, before thee I stand, sinful and sorrowful; O Mother of the Word Incarnate, despise not my petitions; but in thy clemency hear and answer me.
 @89 | T
-Indulgence: 3 years; plenary monthly
+Indulgence: 3 years; plenary, if repeated every day for a whole month
 @91 | T (poem kept in Italian)
 From Dante, «Paradiso» XXXIII – Saint Bernard's prayer to the Virgin (Italian original)
 @114 | T
@@ -222,11 +222,11 @@ My God, I believe, I adore, I hope in Thee and I love Thee. I ask pardon for tho
 @124.3 | U
 Jesus, Mary, Joseph!
 @126 | T
-Indulgence: 7 years; plenary monthly
+Indulgence: 7 years; plenary, if repeated every day for a whole month
 @127.1 | R 56
 Jesus, meek and humble of heart, make our heart like unto thine.
 @129 | T
-Indulgence: 500 days; plenary monthly
+Indulgence: 500 days; plenary, if repeated every day for a whole month
 @130.1 | R 486
 All for Thee, most Sacred Heart of Jesus.
 @131 | T
@@ -234,19 +234,19 @@ Indulgence: 300 days
 @132.1 | R 162
 Sweet Heart of my Jesus, make me love Thee ever more and more!
 @134 | T
-Indulgence: 300 days; plenary monthly
+Indulgence: 300 days; plenary, if repeated every day for a whole month
 @135.1 | R 259
 Sweet Heart of Mary, be my salvation.
 @137 | T
-Indulgence: 300 days; plenary monthly
+Indulgence: 300 days; plenary, if repeated every day for a whole month
 @138.1 | R 248
 Blessed be the holy and Immaculate Conception of the most blessed Virgin Mary, Mother of God.
 @140 | T
-Indulgence: 300 days; plenary monthly
+Indulgence: 300 days; plenary, if repeated every day for a whole month
 @141.1 | R 249
 O Mary, conceived without sin, pray for us who have recourse to thee.
 @143 | T
-Indulgence: 300 days; plenary monthly
+Indulgence: 300 days; plenary, if repeated every day for a whole month
 @144.1 | T
 Queen of the most holy Rosary, pray for us.
 @146 | T
@@ -257,11 +257,11 @@ Mother of mercy,
 do thou protect us from the enemy
 and receive us at the hour of death.
 @149 | T
-Indulgence: 300 days; plenary monthly
+Indulgence: 300 days; plenary, if repeated every day for a whole month
 @150.1 | T
 Remember, O Virgin Mother of God, when thou shalt stand in the sight of the Lord, to speak good things for us, and to turn away his indignation from us.
 @152 | T
-Indulgence: 300 days; plenary monthly
+Indulgence: 300 days; plenary, if repeated every day for a whole month
 @156 | T
 Joyful Mysteries
 @158 | T
@@ -379,7 +379,7 @@ He hath filled the hungry with good things; and the rich he hath sent empty away
 He hath received Israel his servant, being mindful of his mercy:
 As he spoke to our fathers, to Abraham and to his seed for ever.
 @209 | T
-Indulgence: 3 years; plenary monthly
+Indulgence: 3 years; plenary, if repeated every day for a whole month
 @222 | T
 Litany of Loreto
 @224.0 | R 189
@@ -507,7 +507,7 @@ Lamb of God, who takest away the sins of the world, graciously hear us, O Lord.
 @228.23 | U
 Lamb of God, who takest away the sins of the world, have mercy on us.
 @230 | T
-Indulgence: 7 years; plenary monthly
+Indulgence: 7 years; plenary, if repeated every day for a whole month
 @250 | T
 Litany of the Blessed Virgin Mary — Order of Preachers
 @252.0 | R 189
@@ -766,7 +766,7 @@ What unhappy Eve took from us, / thou dost restore through thy holy Offspring; /
 Thou art the door of the high King / and the shining gateway of light; / O ransomed nations, acclaim / the life given through the Virgin.
 Glory to Thee, O Lord, / who wast born of the Virgin, / with the Father and the Holy Ghost, / for everlasting ages. Amen.
 @282 | T
-Indulgence: 3 years; plenary monthly
+Indulgence: 3 years; plenary, if repeated every day for a whole month
 @284 | T
 Nine Hail Marys
 @285.0 | T
@@ -801,7 +801,7 @@ Antiphon
 @293.1 | T
 We fly to thy protection, O holy Mother of God: despise not the petitions of us who are in trial, but deliver us always from all danger, O glorious and blessed Virgin.
 @294 | T
-Indulgence: 5 years; plenary monthly
+Indulgence: 5 years; plenary, if repeated every day for a whole month
 @296 | T
 From the Vigil of the First Sunday
 @297 | T
@@ -818,7 +818,7 @@ Antiphon
 @302.1 | T
 O holy Mother of the Redeemer, ever open gate of heaven and star of the sea, succour thy falling people who long to rise. Thou who, while nature marvelled, didst bring forth thy holy Creator, Virgin before and after childbirth, who didst receive from the mouth of Gabriel that «Ave», have mercy on sinners.
 @304 | T
-Indulgence: 5 years; plenary monthly
+Indulgence: 5 years; plenary, if repeated every day for a whole month
 @307 | T
 From Christmas to the Vigil of the
 @308 | T
@@ -835,7 +835,7 @@ Antiphon
 @313.1 | T
 Hail, star of the sea, nurturing Mother of God and ever Virgin, happy gate of heaven. Receiving that «Ave» from the mouth of Gabriel, establish us in peace, changing the name of Eve. Loose the bonds of the guilty, bring light to the blind, drive away our ills, ask for us all good things. Show thyself a Mother: may He receive our prayers through thee who, born for us, chose to be thy Son. Peerless Virgin, meek above all, make us, freed from our faults, meek and chaste. Grant us a pure life, prepare a safe way, that, seeing Jesus, we may rejoice with thee for ever. Praise be to God the Father, glory to Christ most high, and to the Holy Ghost, one honour to the three. Amen.
 @314 | T
-Indulgence: 3 years
+Indulgence: 3 years; plenary, if repeated every day for a whole month
 @316 | T
 From the Purification of the B.V. Mary
 @317 | T
@@ -852,7 +852,7 @@ Antiphon
 @322.1 | T
 Hail, Queen of heaven; hail, Lady of the Angels; hail, root; hail, gate, from which the Light arose upon the world. Rejoice, O glorious Virgin, fairest above all; farewell, O most resplendent, and pray to Christ for us.
 @324 | T
-Indulgence: 5 years; plenary monthly
+Indulgence: 5 years; plenary, if repeated every day for a whole month
 @327 | T
 From Easter Sunday to the
 @328 | T
@@ -886,7 +886,7 @@ Antiphon
 @342.1 | DO Mariaant
 Hail, holy Queen, Mother of Mercy, our life, our sweetness, and our hope, hail. To thee do we cry, poor banished children of Eve. To thee do we send up our sighs, mourning and weeping in this valley of tears. Turn then, most gracious Advocate, thine eyes of mercy toward us. And after this our exile show unto us the blessed fruit of thy womb, Jesus. O clement, O loving, O sweet Virgin Mary.
 @344 | T
-Indulgence: 5 years; 7 years in the month of May; plenary monthly
+Indulgence: 5 years; 7 years in the month of May; plenary, if repeated every day for a whole month
 @347 | T
 Concluding prayers
 @350.0 | R 308
@@ -931,7 +931,7 @@ And he shall redeem Israel from all his iniquities.
 V. O Lord, hear my prayer.
 R. And let my cry come unto thee.
 @363 | T
-Indulgence: 3 years; 5 years each day of November; plenary monthly
+Indulgence: 3 years; 5 years each day of November; plenary, if repeated every day for a whole month
 @365 | T
 Let us pray
 @366.0 | T
@@ -943,8 +943,6 @@ Who livest and reignest world without end. Amen.
 V. Eternal rest grant unto them, O Lord.
 R. And let perpetual light shine upon them.
 V. May they rest in peace. R. Amen.
-@369 | T
-Indulgence: 7 years; plenary
 @370 | T
 Sunday
 @371.1 | T
@@ -1022,7 +1020,7 @@ that with thy Saints I may praise Thee
 @406.12 | U
 for ever and ever. Amen.
 @408 | T
-Indulgence: 300 days; 7 years after Communion; plenary monthly
+Indulgence: 300 days; 7 years after Communion; plenary, if repeated every day for a whole month
 @411 | T
 The five Wounds of our Lord
 @413.0 | T
@@ -1063,7 +1061,7 @@ O GOD, WHO BY THE PASSION
 @435.1 | T
 O God, who by the Passion of thy only-begotten Son and by the shedding of Blood through his five Wounds didst repair human nature lost through sin: grant to us, we beseech Thee, that, venerating on earth the Wounds which He received, we may deserve to obtain in heaven the fruit of his most Precious Blood. Through the same Christ our Lord. Amen.
 @437 | T
-Indulgence: 5 years; plenary monthly
+Indulgence: 5 years; plenary, if repeated every day for a whole month
 @439.0 | T
 GRANT, O LORD JESUS CHRIST
 @439.1 | T
@@ -1079,7 +1077,7 @@ I commend to Thee, O Lord, thy spouse the Church, the Sovereign Pontiff, who is 
 @447 | T
 Our Father · Hail Mary · Glory be, for the intentions of the Sovereign Pontiff
 @450 | T
-Indulgence: 3 years; plenary monthly
+Indulgence: 3 years; plenary, if repeated every day for a whole month
 @455 | T
 Eucharistic hymn
 @457.1 | T
@@ -1090,7 +1088,7 @@ The Word made flesh by his word changes bread into flesh; and wine becomes the B
 Let us therefore, falling down, adore so great a Sacrament; and let the ancient figure give way to the new rite; let faith supply the failing of the senses.
 To the Father and to the Son be praise and jubilation, salvation, honour and might, and blessing; and to Him who proceedeth from both be equal praise.  Amen.
 @459 | T
-Indulgence: 7 years; 10 years before the Blessed Sacrament; plenary monthly
+Indulgence: 7 years; 10 years before the Blessed Sacrament; plenary, if repeated every day for a whole month
 @463 | T
 Divine Praises
 @466.0 | U
@@ -1124,7 +1122,7 @@ Blessed be God in his Angels and in his Saints.
 @466.14 | U
 Amen.
 @468 | T
-Indulgence: 3 years; 5 years if recited publicly; plenary monthly
+Indulgence: 3 years; 5 years if recited publicly; plenary, if repeated every day for a whole month
 @471 | DO
 In the name of the Father ✠ and of the Son, and of the Holy Ghost. Amen.
 @497 | T

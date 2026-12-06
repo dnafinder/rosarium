@@ -113,7 +113,7 @@ Venez, Esprit Saint
 @44.1 | T
 Venez, Esprit Saint, et envoyez du ciel un rayon de votre lumière. Venez, père des pauvres, venez, dispensateur des dons, venez, lumière des cœurs. Consolateur parfait, doux hôte de l’âme, très doux réconfort. Dans la fatigue, repos ; dans l’ardeur, fraîcheur ; dans les pleurs, consolation. Ô lumière bienheureuse, remplissez l’intime du cœur de vos fidèles. Sans votre force, il n’y a rien dans l’homme, rien qui soit sans faute. Lavez ce qui est souillé, arrosez ce qui est aride, guérissez ce qui est blessé. Assouplissez ce qui est raide, réchauffez ce qui est froid, redressez ce qui est dévoyé. Donnez à vos fidèles, qui se confient en vous, les sept dons sacrés. Donnez le mérite de la vertu, donnez la mort heureuse, donnez la joie éternelle. Ainsi soit-il.
 @46 | T
-Indulgence : 5 ans ; plénière chaque mois
+Indulgence : 5 ans ; plénière, si répétée chaque jour pendant un mois entier
 @48.0 | T
 SALUT, Ô REINE
 @48.1 | DO
@@ -121,7 +121,7 @@ Salut, ô Reine, Mère de Miséricorde ! Notre vie, notre douceur, notre espoir,
 V. Rendez-moi digne de vous louer, ô Vierge sainte.
 R. Donnez-moi de la force contre vos ennemis.
 @50 | T
-Indulgence : 5 ans ; 7 ans au mois de mai ; plénière chaque mois
+Indulgence : 5 ans ; 7 ans au mois de mai ; plénière, si répétée chaque jour pendant un mois entier
 @52.0 | T
 PRIONS
 @52.1 | T
@@ -133,7 +133,7 @@ OFFRANDE À LA VIERGE DE POMPÉI
 @58 | T
 Récitation du Saint Rosaire
 @61 | T
-Pour la récitation du Rosaire : 5 ans ; plénière chaque mois
+Pour la récitation du Rosaire : 5 ans ; plénière, si répétée chaque jour pendant un mois entier
 @65.0 | T
 Ô DIEU, VENEZ À MON AIDE
 @65.1 | DO
@@ -148,7 +148,7 @@ ANGE DE DIEU
 @69.1 | U
 Ange de Dieu, qui êtes mon gardien, éclairez-moi, gardez-moi, dirigez-moi et gouvernez-moi, moi que la bonté céleste vous a confié. Ainsi soit-il.
 @71 | T
-Indulgence : 300 jours ; plénière chaque mois et à la fête des Anges gardiens
+Indulgence : 300 jours ; plénière, si répétée chaque jour pendant un mois entier ; plénière à la fête des Anges gardiens
 @75 | T
 Au commencement du Saint Rosaire
 @77.0 | T
@@ -190,7 +190,7 @@ SOUVENEZ-VOUS
 @87.1 | U
 Souvenez-vous, ô très pieuse Vierge Marie, qu’on n’a jamais entendu dire qu’aucun de ceux qui ont eu recours à votre protection, imploré votre assistance, réclamé votre secours, ait été abandonné. Animé d’une pareille confiance, ô Vierge des vierges, ô ma Mère, je cours vers vous ; gémissant sous le poids de mes péchés, je me prosterne à vos pieds. Ô Mère du Verbe incarné, ne méprisez pas mes prières, mais écoutez-les favorablement et daignez les exaucer.
 @89 | T
-Indulgence : 3 ans ; plénière chaque mois
+Indulgence : 3 ans ; plénière, si répétée chaque jour pendant un mois entier
 @91 | T (poème conservé en italien)
 De Dante, « Paradis » XXXIII – prière de saint Bernard à la Vierge (original italien)
 @114 | T
@@ -218,11 +218,11 @@ Mon Dieu, je crois en Vous, je Vous adore, j’espère en Vous et je Vous aime. 
 @124.3 | U
 Jésus, Marie, Joseph !
 @126 | T
-Indulgence : 7 ans ; plénière chaque mois
+Indulgence : 7 ans ; plénière, si répétée chaque jour pendant un mois entier
 @127.1 | T
 Jésus doux et humble de cœur, rendez notre cœur semblable au vôtre.
 @129 | T
-Indulgence : 500 jours ; plénière chaque mois
+Indulgence : 500 jours ; plénière, si répétée chaque jour pendant un mois entier
 @130.1 | T
 Tout pour vous, Cœur très sacré de Jésus.
 @131 | T
@@ -230,19 +230,19 @@ Indulgence : 300 jours
 @132.1 | T
 Doux Cœur de mon Jésus, faites que je vous aime toujours davantage.
 @134 | T
-Indulgence : 300 jours ; plénière chaque mois
+Indulgence : 300 jours ; plénière, si répétée chaque jour pendant un mois entier
 @135.1 | T
 Doux Cœur de Marie, soyez mon salut.
 @137 | T
-Indulgence : 300 jours ; plénière chaque mois
+Indulgence : 300 jours ; plénière, si répétée chaque jour pendant un mois entier
 @138.1 | T
 Bénie soit la sainte et immaculée Conception de la bienheureuse Vierge Marie, Mère de Dieu.
 @140 | T
-Indulgence : 300 jours ; plénière chaque mois
+Indulgence : 300 jours ; plénière, si répétée chaque jour pendant un mois entier
 @141.1 | T
 Ô Marie, conçue sans péché, priez pour nous qui avons recours à vous.
 @143 | T
-Indulgence : 300 jours ; plénière chaque mois
+Indulgence : 300 jours ; plénière, si répétée chaque jour pendant un mois entier
 @144.1 | T
 Reine du Très Saint Rosaire, priez pour nous.
 @146 | T
@@ -253,11 +253,11 @@ Mère de miséricorde,
 défendez-nous de l’ennemi
 et accueillez-nous à l’heure de la mort.
 @149 | T
-Indulgence : 300 jours ; plénière chaque mois
+Indulgence : 300 jours ; plénière, si répétée chaque jour pendant un mois entier
 @150.1 | T
 Souvenez-vous, Vierge Mère de Dieu, quand vous serez en présence du Seigneur, de parler en notre faveur et de détourner de nous son indignation.
 @152 | T
-Indulgence : 300 jours ; plénière chaque mois
+Indulgence : 300 jours ; plénière, si répétée chaque jour pendant un mois entier
 @156 | T
 Mystères joyeux
 @158 | T
@@ -375,7 +375,7 @@ Il a rempli de biens les affamés, et il a renvoyé les riches les mains vides.
 Il a relevé Israël, Son serviteur, se souvenant de Sa miséricorde :
 selon ce qu’Il avait dit à nos pères, à Abraham et sa race pour toujours.
 @209 | T
-Indulgence : 3 ans ; plénière chaque mois
+Indulgence : 3 ans ; plénière, si répétée chaque jour pendant un mois entier
 @222 | T
 Litanies de Lorette
 @224.0 | T
@@ -503,7 +503,7 @@ Agneau de Dieu, qui ôtez les péchés du monde, exaucez-nous, Seigneur.
 @228.23 | U
 Agneau de Dieu, qui ôtez les péchés du monde, ayez pitié de nous.
 @230 | T
-Indulgence : 7 ans ; plénière chaque mois
+Indulgence : 7 ans ; plénière, si répétée chaque jour pendant un mois entier
 @250 | T
 Litanie de la B. Vierge Marie — Ordre des Prêcheurs
 @252.0 | T
@@ -762,7 +762,7 @@ Ce que la triste Ève nous a ôté, / vous nous le rendez par votre saint Rejeto
 Vous êtes la porte du Roi très haut / et le passage éclatant de la lumière ; / ô peuples rachetés, acclamez / la vie donnée par la Vierge.
 Gloire à Vous, ô Seigneur, / qui êtes né de la Vierge, / avec le Père et le Saint-Esprit, / dans les siècles éternels. Ainsi soit-il.
 @282 | T
-Indulgence : 3 ans ; plénière chaque mois
+Indulgence : 3 ans ; plénière, si répétée chaque jour pendant un mois entier
 @284 | T
 Neuf Ave Maria
 @285.0 | T
@@ -797,7 +797,7 @@ Antienne
 @293.1 | T
 Sous votre protection nous cherchons refuge, sainte Mère de Dieu : ne méprisez pas les supplications de nous qui sommes dans l’épreuve, et délivrez-nous toujours de tout danger, ô Vierge glorieuse et bénie.
 @294 | T
-Indulgence : 5 ans ; plénière chaque mois
+Indulgence : 5 ans ; plénière, si répétée chaque jour pendant un mois entier
 @296 | T
 De la veille du 1er dimanche
 @297 | T
@@ -814,7 +814,7 @@ Antienne
 @302.1 | DO
 Féconde Mère du Rédempteur, vous qui êtes la porte du ciel sans cesse ouverte, et l’Étoile de la mer, secourez ce peuple qui tombe, mais qui désire se relever. Ô vous qui avez, au grand étonnement de la nature, donné naissance à votre très saint Créateur, Vierge avant et après l’enfantement, accueillez cet Ave qui sortit de la bouche de Gabriel, et daignez prendre pitié des pécheurs.
 @304 | T
-Indulgence : 5 ans ; plénière chaque mois
+Indulgence : 5 ans ; plénière, si répétée chaque jour pendant un mois entier
 @307 | T
 De Noël à la veille de la
 @308 | T
@@ -831,7 +831,7 @@ Antienne
 @313.1 | T
 Salut, étoile de la mer, Mère nourricière de Dieu et toujours Vierge, heureuse porte du ciel. Accueillant cet Ave de la bouche de Gabriel, établissez-nous dans la paix, changeant le nom d’Ève. Brisez les chaînes des coupables, apportez la lumière aux aveugles, chassez nos maux, demandez pour nous tous les biens. Montrez-vous Mère : qu’il accueille par vous nos prières, Celui qui, né pour nous, a voulu être votre Fils. Vierge incomparable, douce entre toutes, rendus libres de nos fautes, rendez-nous doux et chastes. Donnez-nous une vie pure, préparez-nous un chemin sûr, afin que, voyant Jésus, nous nous réjouissions toujours avec vous. Louange à Dieu le Père, gloire au Christ très haut, et à l’Esprit Saint, aux trois un seul honneur. Ainsi soit-il.
 @314 | T
-Indulgence : 3 ans
+Indulgence : 3 ans ; plénière, si répétée chaque jour pendant un mois entier
 @316 | T
 De la Purification de la B.V. Marie
 @317 | T
@@ -848,7 +848,7 @@ Antienne
 @322.1 | DO
 Salut, Reine des Cieux ! Salut, Souveraine des Anges ! Salut, tige féconde ! Salut, porte par laquelle la lumière s’est levée sur le monde. Réjouissez-vous, Vierge glorieuse, qui l’emportez sur toutes en beauté ! Triomphez, ô toute belle, et implorez le Christ en notre faveur.
 @324 | T
-Indulgence : 5 ans ; plénière chaque mois
+Indulgence : 5 ans ; plénière, si répétée chaque jour pendant un mois entier
 @327 | T
 Du dimanche de Pâques au
 @328 | T
@@ -882,7 +882,7 @@ Antienne
 @342.1 | DO
 Salut, ô Reine, Mère de Miséricorde ! Notre vie, notre douceur, notre espoir, salut ! Vers vous, nous crions dans notre exil, fils d’Ève. Vers vous nous soupirons, gémissant et pleurant, dans cette vallée de larmes. Ô vous donc, notre avocate, tournez vers nous vos yeux compatissants. Et Jésus, le fruit béni de vos entrailles, après notre exil, montrez-le-nous. Ô clémente, ô bonne, ô douce Vierge Marie.
 @344 | T
-Indulgence : 5 ans ; 7 ans au mois de mai ; plénière chaque mois
+Indulgence : 5 ans ; 7 ans au mois de mai ; plénière, si répétée chaque jour pendant un mois entier
 @347 | T
 Prières de conclusion
 @350.0 | T
@@ -927,7 +927,7 @@ Il rachètera lui-même Israël de toutes ses iniquités.
 V. Seigneur, exaucez ma prière.
 R. Et que ma voix monte jusqu’à vous.
 @363 | T
-Indulgence : 3 ans ; 5 ans chaque jour de novembre ; plénière chaque mois
+Indulgence : 3 ans ; 5 ans chaque jour de novembre ; plénière, si répétée chaque jour pendant un mois entier
 @365 | T
 Prions
 @366.0 | T
@@ -939,8 +939,6 @@ Vous qui vivez et régnez dans les siècles des siècles. Ainsi soit-il.
 V. Donnez-leur, Seigneur, le repos éternel.
 R. Et que la lumière perpétuelle brille sur eux.
 V. Qu’ils reposent en paix. R. Ainsi soit-il.
-@369 | T
-Indulgence : 7 ans ; plénière
 @370 | T
 Dimanche
 @371.1 | T
@@ -1018,7 +1016,7 @@ afin qu’avec vos Saints je Vous loue
 @406.12 | U
 dans les siècles des siècles. Ainsi soit-il.
 @408 | T
-Indulgence : 300 jours ; 7 ans après la Communion ; plénière chaque mois
+Indulgence : 300 jours ; 7 ans après la Communion ; plénière, si répétée chaque jour pendant un mois entier
 @411 | T
 Les cinq Plaies du Seigneur
 @413.0 | T
@@ -1059,7 +1057,7 @@ Indulgence : 10 ans ; plénière avec confession et Communion
 @435.1 | T
 Ô Dieu, qui par la Passion de votre Fils unique et par ses cinq Plaies, par l’effusion du Sang, avez réparé la nature humaine perdue par le péché : accordez-nous, nous vous en prions, qu’en vénérant sur la terre les Plaies qu’Il a reçues, nous méritions d’obtenir au ciel le fruit de son Sang Très Précieux. Par le même Christ notre Seigneur. Ainsi soit-il.
 @437 | T
-Indulgence : 5 ans ; plénière chaque mois
+Indulgence : 5 ans ; plénière, si répétée chaque jour pendant un mois entier
 @439.0 | T
 FAITES, Ô SEIGNEUR JÉSUS-CHRIST
 @439.1 | T
@@ -1075,7 +1073,7 @@ Je Vous recommande, ô Seigneur, votre Église épouse, le Souverain Pontife, qu
 @447 | T
 Notre Père · Je vous salue, Marie · Gloire au Père, aux intentions du Souverain Pontife
 @450 | T
-Indulgence : 3 ans ; plénière chaque mois
+Indulgence : 3 ans ; plénière, si répétée chaque jour pendant un mois entier
 @455 | T
 Hymne eucharistique
 @457.1 | T
@@ -1086,7 +1084,7 @@ Le Verbe fait chair change par sa parole le pain en chair ; et le vin devient le
 Adorons donc, prosternés, un si grand Sacrement ; que l’ancienne figure cède au nouveau rite ; que la foi supplée au défaut des sens.
 Au Père et au Fils soient louange et jubilation, salut, honneur et puissance, et bénédiction ; et à Celui qui procède de l’un et de l’autre soit égale louange. Ainsi soit-il.
 @459 | T
-Indulgence : 7 ans ; 10 ans devant le Très Saint Sacrement ; plénière chaque mois
+Indulgence : 7 ans ; 10 ans devant le Très Saint Sacrement ; plénière, si répétée chaque jour pendant un mois entier
 @463 | T
 Louanges divines
 @466.0 | U
@@ -1120,7 +1118,7 @@ Béni soit Dieu dans ses Anges et dans ses Saints.
 @466.14 | U
 Ainsi soit-il.
 @468 | T
-Indulgence : 3 ans ; 5 ans si elles sont récitées en public ; plénière chaque mois
+Indulgence : 3 ans ; 5 ans si elles sont récitées en public ; plénière, si répétée chaque jour pendant un mois entier
 @471 | DO
 Au nom du Père ✠ et du Fils et du Saint-Esprit. Ainsi soit-il.
 @497 | T

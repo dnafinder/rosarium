@@ -113,7 +113,7 @@ Ven, Espíritu Santo
 @44.1 | T
 Ven, Espíritu Santo, y envía desde el cielo un rayo de tu luz. Ven, padre de los pobres, ven, dador de dones, ven, luz de los corazones. Consolador perfecto, dulce huésped del alma, dulce alivio. En la fatiga, descanso; en el ardor, frescura; en el llanto, consuelo. Oh luz bienaventurada, llena lo más íntimo del corazón de tus fieles. Sin tu fuerza nada hay en el hombre, nada que esté sin culpa. Lava lo que está manchado, riega lo que está árido, sana lo que está herido. Doblega lo que está rígido, calienta lo que está frío, endereza lo que está extraviado. Concede a tus fieles, que en ti confían, los siete dones sagrados. Concede el mérito de la virtud, concede la muerte santa, concede el gozo eterno. Amén.
 @46 | T
-Indulgencia: 5 años; plenaria cada mes
+Indulgencia: 5 años; plenaria, si se repite cada día durante un mes entero
 @48.0 | T
 SALVE, REINA
 @48.1 | DO
@@ -121,7 +121,7 @@ Salve, Reina y Madre de misericordia, vida, dulzura y esperanza nuestra; Salve. 
 V. Permíteme alabarte, Virgen santa.
 R. Dame fuerzas contra tus enemigos.
 @50 | T
-Indulgencia: 5 años; 7 años en el mes de mayo; plenaria cada mes
+Indulgencia: 5 años; 7 años en el mes de mayo; plenaria, si se repite cada día durante un mes entero
 @52.0 | T
 OREMOS
 @52.1 | T
@@ -133,7 +133,7 @@ Oh María, Reina del Rosario, dispensadora de gracias en el Valle de Pompeya, du
 @58 | T
 Recitación del Santo Rosario
 @61 | T
-Por el rezo del Rosario: 5 años; plenaria cada mes
+Por el rezo del Rosario: 5 años; plenaria, si se repite cada día durante un mes entero
 @65.0 | T
 OH DIOS, VEN EN MI AYUDA
 @65.1 | DO
@@ -148,7 +148,7 @@ Gloria al Padre, al Hijo y al Espíritu Santo. Como era en el principio, ahora y
 @69.1 | U
 Ángel de Dios, que eres mi custodio, ilumíname, guárdame, rígeme y gobiérname, a mí que te fui confiado por la piedad celestial. Amén.
 @71 | T
-Indulgencia: 300 días; plenaria cada mes y en la fiesta de los Santos Ángeles Custodios
+Indulgencia: 300 días; plenaria, si se repite cada día durante un mes entero; plenaria en la fiesta de los Santos Ángeles Custodios
 @75 | T
 Al comienzo del Santo Rosario
 @77.0 | T
@@ -190,7 +190,7 @@ En la encrucijada
 @87.1 | U
 Acordaos, oh piadosísima Virgen María, que jamás se ha oído decir que ninguno de los que han acudido a vuestra protección, implorado vuestra asistencia y reclamado vuestro socorro, haya sido abandonado de Vos. Animado por esta confianza, a Vos acudo, oh Virgen entre las vírgenes, oh Madre mía; gimiendo bajo el peso de mis pecados me postro a vuestros pies. Oh Madre del Verbo encarnado, no desechéis mis súplicas, antes bien, escuchadlas benignamente y dignaos atenderlas.
 @89 | T
-Indulgencia: 3 años; plenaria cada mes
+Indulgencia: 3 años; plenaria, si se repite cada día durante un mes entero
 @91 | T (poema conservado en italiano)
 De Dante, «Paraíso» XXXIII – oración de san Bernardo a la Virgen (original italiano)
 @114 | T
@@ -218,11 +218,11 @@ Dios mío, creo en Ti, te adoro, espero en Ti y te amo. Te pido perdón por los 
 @124.3 | U
 ¡Jesús, María y José!
 @126 | T
-Indulgencia: 7 años; plenaria cada mes
+Indulgencia: 7 años; plenaria, si se repite cada día durante un mes entero
 @127.1 | T
 Jesús manso y humilde de corazón, haz nuestro corazón semejante al tuyo.
 @129 | T
-Indulgencia: 500 días; plenaria cada mes
+Indulgencia: 500 días; plenaria, si se repite cada día durante un mes entero
 @130.1 | T
 Todo por Ti, Sacratísimo Corazón de Jesús.
 @131 | T
@@ -230,19 +230,19 @@ Indulgencia: 300 días
 @132.1 | T
 Dulce Corazón de mi Jesús, haz que te ame cada vez más.
 @134 | T
-Indulgencia: 300 días; plenaria cada mes
+Indulgencia: 300 días; plenaria, si se repite cada día durante un mes entero
 @135.1 | T
 Dulce Corazón de María, sé la salvación mía.
 @137 | T
-Indulgencia: 300 días; plenaria cada mes
+Indulgencia: 300 días; plenaria, si se repite cada día durante un mes entero
 @138.1 | T
 Bendita sea la santa e inmaculada Concepción de la bienaventurada Virgen María, Madre de Dios.
 @140 | T
-Indulgencia: 300 días; plenaria cada mes
+Indulgencia: 300 días; plenaria, si se repite cada día durante un mes entero
 @141.1 | T
 Oh María, sin pecado concebida, ruega por nosotros que recurrimos a ti.
 @143 | T
-Indulgencia: 300 días; plenaria cada mes
+Indulgencia: 300 días; plenaria, si se repite cada día durante un mes entero
 @144.1 | T
 Reina del Santísimo Rosario, ruega por nosotros.
 @146 | T
@@ -253,11 +253,11 @@ Madre de misericordia,
 defiéndenos del enemigo
 y acógenos en la hora de la muerte.
 @149 | T
-Indulgencia: 300 días; plenaria cada mes
+Indulgencia: 300 días; plenaria, si se repite cada día durante un mes entero
 @150.1 | T
 Acuérdate, Virgen Madre de Dios, cuando estés en presencia del Señor, de hablar en favor nuestro y de apartar de nosotros su indignación.
 @152 | T
-Indulgencia: 300 días; plenaria cada mes
+Indulgencia: 300 días; plenaria, si se repite cada día durante un mes entero
 @156 | T
 Misterios gozosos
 @158 | T
@@ -375,7 +375,7 @@ a los hambrientos los colma de bienes y a los ricos los despide vacíos.
 Auxilia a Israel, su siervo, acordándose de la misericordia,
 como lo había prometido a nuestros padres, en favor de Abrahán y su descendencia por siempre.
 @209 | T
-Indulgencia: 3 años; plenaria cada mes
+Indulgencia: 3 años; plenaria, si se repite cada día durante un mes entero
 @222 | T
 Letanías Lauretanas
 @224.0 | T
@@ -503,7 +503,7 @@ Cordero de Dios, que quitas los pecados del mundo, escúchanos, Señor.
 @228.23 | U
 Cordero de Dios, que quitas los pecados del mundo, ten piedad de nosotros.
 @230 | T
-Indulgencia: 7 años; plenaria cada mes
+Indulgencia: 7 años; plenaria, si se repite cada día durante un mes entero
 @250 | T
 Letanía de la B. V. María — Orden de Predicadores
 @252.0 | T
@@ -762,7 +762,7 @@ Lo que la triste Eva nos quitó, / tú nos lo devuelves por tu santo Fruto; / pa
 Tú eres la puerta del Rey altísimo / y el paso resplandeciente de la luz; / oh pueblos redimidos, aclamad / la vida dada por la Virgen.
 Gloria a Ti, oh Señor, / que naciste de la Virgen, / con el Padre y el Espíritu Santo, / por los siglos eternos. Amén.
 @282 | T
-Indulgencia: 3 años; plenaria cada mes
+Indulgencia: 3 años; plenaria, si se repite cada día durante un mes entero
 @284 | T
 Nueve Avemarías
 @285.0 | T
@@ -797,7 +797,7 @@ Antífona
 @293.1 | T
 Bajo tu amparo nos acogemos, santa Madre de Dios: no deseches las súplicas que te dirigimos en nuestras necesidades, antes bien líbranos siempre de todo peligro, oh Virgen gloriosa y bendita.
 @294 | T
-Indulgencia: 5 años; plenaria cada mes
+Indulgencia: 5 años; plenaria, si se repite cada día durante un mes entero
 @296 | T
 Desde la víspera del 1.er domingo
 @297 | T
@@ -814,7 +814,7 @@ Antífona
 @302.1 | DO
 Madre del Redentor, virgen fecunda, puerta del cielo siempre abierta, estrella del mar, ven a librar al pueblo que tropieza y quiere levantarse. Ante la admiración de cielo y tierra engendraste a tu santo Creador, y permaneces siempre virgen. Recibe el saludo del ángel Gabriel, y ten piedad de nosotros, pecadores.
 @304 | T
-Indulgencia: 5 años; plenaria cada mes
+Indulgencia: 5 años; plenaria, si se repite cada día durante un mes entero
 @307 | T
 Desde Navidad hasta la víspera de la
 @308 | T
@@ -831,7 +831,7 @@ Antífona
 @313.1 | DO
 =@302.1
 @314 | T
-Indulgencia: 3 años
+Indulgencia: 3 años; plenaria, si se repite cada día durante un mes entero
 @316 | T
 Desde la Purificación de la B. V. María
 @317 | T
@@ -848,7 +848,7 @@ Antífona
 @322.1 | DO
 Salve, Reina de los cielos y Señora de los ángeles; salve raíz, salve puerta que dio paso a nuestra luz. Alégrate, Virgen gloriosa, entre todas la más bella; salve, oh hermosa doncella, ruega a Cristo por nosotros.
 @324 | T
-Indulgencia: 5 años; plenaria cada mes
+Indulgencia: 5 años; plenaria, si se repite cada día durante un mes entero
 @327 | T
 Desde el domingo de Pascua hasta el
 @328 | T
@@ -882,7 +882,7 @@ Antífona
 @342.1 | DO
 Salve, Reina y Madre de misericordia, vida, dulzura y esperanza nuestra; Salve. A ti llamamos los desterrados hijos de Eva; a ti suspiramos, gimiendo y llorando, en este valle de lágrimas. Ea, pues, Señora, abogada nuestra, vuelve a nosotros esos tus ojos misericordiosos, y después de este destierro muéstranos a Jesús, fruto bendito de tu vientre. ¡Oh clementísima, oh piadosa, oh dulce Virgen María!
 @344 | T
-Indulgencia: 5 años; 7 años en el mes de mayo; plenaria cada mes
+Indulgencia: 5 años; 7 años en el mes de mayo; plenaria, si se repite cada día durante un mes entero
 @347 | T
 Oraciones de conclusión
 @350.0 | T
@@ -927,7 +927,7 @@ y Él redimirá a Israel de todos sus delitos.
 V. Señor, escucha mi oración.
 R. Y llegue a ti mi clamor.
 @363 | T
-Indulgencia: 3 años; 5 años cada día de noviembre; plenaria cada mes
+Indulgencia: 3 años; 5 años cada día de noviembre; plenaria, si se repite cada día durante un mes entero
 @365 | T
 Oremos
 @366.0 | T
@@ -939,8 +939,6 @@ Tú que vives y reinas por los siglos de los siglos. Amén.
 V. Dales, Señor, el descanso eterno.
 R. Y brille para ellos la luz perpetua.
 V. Descansen en paz. R. Amén.
-@369 | T
-Indulgencia: 7 años; plenaria
 @370 | T
 Domingo
 @371.1 | T
@@ -1018,7 +1016,7 @@ para que con tus Santos te alabe
 @406.12 | U
 por los siglos de los siglos. Amén.
 @408 | T
-Indulgencia: 300 días; 7 años después de la Comunión; plenaria cada mes
+Indulgencia: 300 días; 7 años después de la Comunión; plenaria, si se repite cada día durante un mes entero
 @411 | T
 Las cinco Llagas del Señor
 @413.0 | T
@@ -1059,7 +1057,7 @@ OH DIOS, QUE POR LA PASIÓN
 @435.1 | T
 Oh Dios, que por la Pasión de tu Hijo unigénito y por sus cinco Llagas, con el derramamiento de la Sangre, reparaste la naturaleza humana perdida por el pecado: concédenos, te rogamos, que al venerar en la tierra las Llagas que Él recibió, merezcamos alcanzar en el cielo el fruto de su Sangre Preciosísima. Por el mismo Cristo nuestro Señor. Amén.
 @437 | T
-Indulgencia: 5 años; plenaria cada mes
+Indulgencia: 5 años; plenaria, si se repite cada día durante un mes entero
 @439.0 | T
 HAZ, OH SEÑOR JESUCRISTO
 @439.1 | T
@@ -1075,7 +1073,7 @@ Te encomiendo, oh Señor, a tu Iglesia esposa, al Sumo Pontífice, que es su cab
 @447 | T
 Padre Nuestro · Ave María · Gloria al Padre, por las intenciones del Sumo Pontífice
 @450 | T
-Indulgencia: 3 años; plenaria cada mes
+Indulgencia: 3 años; plenaria, si se repite cada día durante un mes entero
 @455 | T
 Himno eucarístico
 @457.1 | T
@@ -1086,7 +1084,7 @@ El Verbo hecho carne convierte con su palabra el pan en carne; y el vino se hace
 Adoremos, pues, postrados, tan gran Sacramento; ceda la antigua figura al nuevo rito; supla la fe el defecto de los sentidos.
 Al Padre y al Hijo sean alabanza y júbilo, salud, honor y poder, y bendición; y a Aquel que procede de ambos sea igual alabanza. Amén.
 @459 | T
-Indulgencia: 7 años; 10 años ante el Santísimo Sacramento; plenaria cada mes
+Indulgencia: 7 años; 10 años ante el Santísimo Sacramento; plenaria, si se repite cada día durante un mes entero
 @463 | T
 Alabanzas divinas
 @466.0 | U
@@ -1120,7 +1118,7 @@ Bendito sea Dios en sus Ángeles y en sus Santos.
 @466.14 | U
 Amén.
 @468 | T
-Indulgencia: 3 años; 5 años si se recitan en público; plenaria cada mes
+Indulgencia: 3 años; 5 años si se recitan en público; plenaria, si se repite cada día durante un mes entero
 @471 | DO
 En el nombre del Padre ✠ y del Hijo y del Espíritu Santo. Amén.
 @497 | T
