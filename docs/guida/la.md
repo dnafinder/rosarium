@@ -59,9 +59,9 @@ Verba quibus applicatio regitur Italica, Anglica, Gallica, Hispanica vel Germani
 - Partes ad libitum, retinendæ vel omittendæ: præparatio spiritualis, orationes introductoriæ, Litaniæ Lauretanæ, litania Dominicana, «O gloriosa Domina» cum novem Ave, preces finales, preces pro animabus in Purgatorio, Anima Christi et quinque Vulnera, oratio pro Summo Pontifice, Pange lingua et Laudes Divinæ. Rosarium, Magnificat, antiphona diei et signum Crucis semper manent.
 - Additamenta indulgentiarum: publice, post sacram Communionem, coram Sanctissimo Sacramento. Notentur tantum si recitationi, quam incipis, conveniunt; in fine ipsa delentur.
 
-**Numerator indulgentiarum.** Sequitur *Enchiridion Indulgentiarum* anni 1952, sicut libellus. In prima pagina apparet post primam recitationem perfectam; tactus paginam aperit cum summa et clavi ad numerum ad nihilum redigendum.
+**Numerator indulgentiarum.** Sequitur *Enchiridion Indulgentiarum* anni 1952, sicut libellus. In prima pagina apparet post primam orationem numeratam; tactus paginam aperit cum summa et clavi ad numerum ad nihilum redigendum.
 
-- Semel numerat quoties ad finem Rosarii pervenis, ab initio usque ad signum Crucis ultimum. Partes ad libitum in numerum non veniunt; si in medio desinis, nihil numeratur.
+- Quælibet oratio recitata, id est a qua ad sequentem transisti, suas indulgentias affert, etiam si Rosarium non perficis; idem valet de partibus ad libitum quas activas reliquisti. Solæ indulgentiæ Rosarii ut talis (pro Rosárii recitatióne, n. 395) tantum numerantur si ad finem pervenis, ab initio usque ad signum Crucis ultimum, nihil omittens quod ad libitum non sit.
 - Pro singulis precibus concessionem basicam sumit, additis iis quæ a die (maio, octobri, novembri, festo Angelorum Custodum) vel a notis pendent.
 - Una tantum plenaria in die numeratur (can. 928 Codicis anni 1917). Plenaria precibus concessa «quotidie per integrum mensem repetitis» (pro Rosario n. 395) ultimo mensis die tribuitur, si Rosarium integrum quotidie recitatum est.
 - Conditiones consuetæ (confessio sacramentalis, sacra Communio, oratio ad mentem Summi Pontificis) fideli manent: numerator tibi fidit. Data in instrumento remanent.
@@ -71,7 +71,7 @@ Verba quibus applicatio regitur Italica, Anglica, Gallica, Hispanica vel Germani
 1. Aperi <https://dnafinder.github.io/rosarium/> in telephono.
 2. In indice navigatri elige *Aggiungi a schermata Home* vel *Installa app*.
 
-Post renovationem applicationem claude et iterum aperi. Bis, si forma vetus adhuc apparet.
+Cum nexu applicatio documenta recentissima semper sumit; sine nexu ultimo exemplari servato utitur. Si forma vetus adhuc apparet, applicationem claude et iterum aperi.
 
 ## ⚙️ Requisita
 

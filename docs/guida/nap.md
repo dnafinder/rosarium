@@ -59,9 +59,9 @@ Rosarium è n’app d’ ’a rete ca se pò mettere ’ncopp’ ô telefono e t
 - Parte ca nun so’ d’obbligo, ’e lassà o ’e levà: preparazione spirituale, preghiere ’e ’ntroduzzione, Litanie Lauretane, litania dummenicana, «O gloriosa Domina» cu ’e nove Ave, preci ’e chiusura, preghiere pe’ ll’anime d’ ’o Priatorio, Anima Christi e cinche Chiaghe, orazione p’ ’o Papa, Pange lingua e Lode divine. ’O Rusario, ’o Magnificat, l’antifona d’ ’o juorno e ’o Segno d’ ’a Croce ce stanno sempe.
 - Bonus pe’ ll’ndulgenze: ’mpubblico, doppo ’a Cumunione, annanze ô Santissimo. Spunta sulo chello ca vale pe’ ’a recita ca staje p’ accumincià; se leveno da sule a fine recita.
 
-**Cuntatore d’ ’e ndulgenze.** Seguta l’*Enchiridion Indulgentiarum* d’ ’o 1952, comm’ ô libbretto. Pare ’ncopp’ â primma schermata doppo ’a primma recita fernuta; si ’o tuocche s’arape ’a paggena cu ’o totale e ’o buttone pe’ azzerà.
+**Cuntatore d’ ’e ndulgenze.** Seguta l’*Enchiridion Indulgentiarum* d’ ’o 1952, comm’ ô libbretto. Pare ’ncopp’ â primma schermata doppo ’a primma preghiera cuntata; si ’o tuocche s’arape ’a paggena cu ’o totale e ’o buttone pe’ azzerà.
 
-- Cunta ’na vota ogne vota ca arrive ô fonno d’ ’o Rusario, d’ ’o ’ncomincio ô Segno d’ ’a Croce ’e chiusura. ’E parte ca nun so’ d’obbligo nun trasene ’into ô cunto; si t’affierme a mità, nun se cunta niente.
+- Ogne preghiera ca he ritato, ciò è ca sî ghiuto annanze, porta ’e ndulgenze suoje, pure si po’ nun fernisce ô Rusario; vale pure pe’ ’e parte ca nun so’ d’obbligo ca he lassato attive. Sulo ’e ndulgenze d’ ’o Rusario comm’ a Rusario (pe’ ’a recita d’ ’o Rusario, n. 395) se cuntano sulo si arrive ô fonno, d’ ’o ’ncomincio ô Segno d’ ’a Croce ’e chiusura, senza sartà niente ’e chello ca nun è facultativo.
 - Pe’ ogne preghiera piglia ’a cuncessione ’e base, cchiù ’e bonus ca dipenneno d’ ’a data (maggio, uttobre, nuvembre, festa d’ ’e Angele Custode) o d’ ’e spunte.
 - Se cunta una sola plenaria ô juorno (can. 928 d’ ’o Còdice d’ ’o 1917). ’A plenaria cuncessa ê preghiere «ripetute ogne juorno pe’ nu mese sano» (pô Rusario ’o n. 395) se dà ll’urdemo juorno d’ ’o mese, si ’o Rusario è stato ritato sano ogne juorno.
 - ’E cunnizione sulite (cunfessione, Cumunione, preghiera secondo ’e ntenzione d’ ’o Papa) restano a carico d’ ’o fedele: ’o cuntatore se fida ’e te. ’E dati restano ’ncopp’ ô dispusitivo.
@@ -71,7 +71,7 @@ Rosarium è n’app d’ ’a rete ca se pò mettere ’ncopp’ ô telefono e t
 1. Arape <https://dnafinder.github.io/rosarium/> ’ncopp’ ô telefono.
 2. Dint’ ô menù d’ ’o navigatore sciglie *Aggiungi a schermata Home* o *Installa app*.
 
-Doppo n’aggiurnamento chiude e arape n’ata vota. Doje vote, si vide ancora ’a versione vecchia.
+Cu ’a connessione l’app piglia sempe ’e file cchiù nuove; senza rete usa l’urdema copia salvata. Si vide ancora na versione vecchia, chiude e arape n’ata vota l’app.
 
 ## ⚙️ Che ce vò
 

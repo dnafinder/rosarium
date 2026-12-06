@@ -72,7 +72,7 @@ const indulgenza = (v, data) => {
     const cond = /pubblico/i.test(seg) ? 'pubblico' : /dopo la Comunione/i.test(seg) ? 'comunione' : /davanti/i.test(seg) ? 'santissimo' : '';
     if (mm ? MESI_IND[nome] === mese : !cond || OPZ.bonus.includes(cond)) gg = Math.max(gg, +m[1] * (/anni/i.test(m[2]) ? 365 : 1));
   }
-  return { gg, pl: /plenaria/i.test(x), mens: !/confessione e Comunione/i.test(x), ang: /Angeli Custodi/i.test(x) && mese === 10 && giorno === 2 };
+  return { gg, ros: /recita del Rosario/i.test(x), pl: /plenaria/i.test(x), mens: !/confessione e Comunione/i.test(x), ang: /Angeli Custodi/i.test(x) && mese === 10 && giorno === 2 };
 };
 const indulgenzeDi = (l, data) => l.reduce((r, v) => {
   const x = indulgenza(v, data);
@@ -85,7 +85,7 @@ const durata = gg => {
   if (G || !A) v.push(`${G} ${t(G === 1 ? 'giorno' : 'giorni')}`);
   return v.join(` ${t('e')} `);
 };
-// si chiama una volta sola, a Rosario finito, con le preghiere di tutte le parti non facoltative.
+// si chiama a ogni preghiera recitata (con quelle che non sono «per la recita del Rosario») e, a Rosario finito, con le sole indulgenze del Rosario in quanto tale.
 // una sola plenaria al giorno (can. 928 del Codice del 1917).
 // «plenaria mensile» = plenaria per chi ripete la stessa preghiera ogni giorno per un mese intero (Enchiridion 1952, es. n. 395 per il Rosario):
 // si assegna l'ultimo giorno del mese, solo se non è mancato nessun giorno. Le plenarie senza quella clausola (es. «con confessione e Comunione») si contano una volta al giorno.
@@ -93,7 +93,7 @@ const durata = gg => {
 const giorniMese = data => new Date(+data.slice(0, 4), +data.slice(5, 7), 0).getDate();
 const conta = (l, data) => {
   const x = indulgenzeDi(l, data);
-  if (!x.gg && !x.pl.length && !x.sing.length && !x.ang.length) return '';
+  if (!x.gg && !x.pl.length && !x.sing.length && !x.ang.length) return { gg: 0, nuova: false };
   const c = leggi('indulgenze', { gg: 0, mesi: [] });
   c.usate ||= []; c.giorni ||= {};
   c.gg += x.gg;
@@ -109,8 +109,11 @@ const conta = (l, data) => {
   if (cand.length && !c.mesi.includes(data)) { c.usate.push(cand[0]); c.mesi.push(data); nuova = true; }
   for (const k of Object.keys(c.giorni)) if (k.slice(0, 7) < ym) delete c.giorni[k];
   salva('indulgenze', c);
-  return [x.gg ? `+${durata(x.gg)}` : '', nuova ? `+1 ${t('plenaria')}` : ''].filter(Boolean).join(' · ');
+  return { gg: x.gg, nuova };
 };
+const somma = (a, b) => ({ gg: (a.gg || 0) + b.gg, nuova: !!a.nuova || b.nuova });
+const scritta = r => [r.gg ? `+${durata(r.gg)}` : '', r.nuova ? `+1 ${t('plenaria')}` : ''].filter(Boolean).join(' · ');
+const èRosario = (v, data) => !!indulgenza(v, data)?.ros;
 function avviso(m) {
   if (!m) return;
   let e = document.getElementById('avviso');
@@ -206,7 +209,7 @@ function indulgenzeHome() {
   return `<p class="indul"><a href="#indulgenze" title="${t('Indulgenze lucrate')}">✠ ${durata(c.gg)}${pl}</a></p>`;
 }
 
-const NOTA_INDUL = 'Il computo segue l’Enchiridion Indulgentiarum del 1952, come nel libretto. Conta una volta ogni volta che arrivi in fondo al Rosario, dall’inizio al Segno della Croce finale: le parti facoltative (preparazione, litanie, Purgatorio e le altre che puoi togliere dalle Opzioni) restano fuori, e se ti fermi a metà non si conta niente. Per ogni preghiera prende la concessione base, più i bonus che dipendono dalla data (maggio, ottobre, novembre, festa degli Angeli Custodi). Quelli che dipendono da come preghi (in pubblico, dopo la Comunione, davanti al Santissimo) si contano solo se li spunti nelle Opzioni; le spunte si tolgono da sole a fine recita. Si conta una sola indulgenza plenaria al giorno (can. 928 del Codice del 1917). La plenaria che l’Enchiridion concede alle preghiere «ripetute ogni giorno per un mese intero» (per il Rosario il n. 395) viene assegnata l’ultimo giorno del mese, se il Rosario è stato recitato per intero ogni giorno. Si applica a te o ai defunti, alle condizioni consuete: confessione sacramentale, santa Comunione e preghiera secondo le intenzioni del Sommo Pontefice. Il contatore si fida di te.';
+const NOTA_INDUL = 'Il computo segue l’Enchiridion Indulgentiarum del 1952, come nel libretto. Ogni preghiera che hai recitato, cioè su cui sei andato avanti, porta le sue indulgenze, anche se poi non finisci il Rosario; vale anche per le parti facoltative che hai lasciato attive. Le sole indulgenze del Rosario in quanto tale (per la recita del Rosario, n. 395) si contano soltanto se arrivi in fondo, dall’inizio al Segno della Croce finale, senza saltare niente di ciò che non è facoltativo. Per ogni preghiera prende la concessione base, più i bonus che dipendono dalla data (maggio, ottobre, novembre, festa degli Angeli Custodi). Quelli che dipendono da come preghi (in pubblico, dopo la Comunione, davanti al Santissimo) si contano solo se li spunti nelle Opzioni; le spunte si tolgono da sole a fine recita. Si conta una sola indulgenza plenaria al giorno (can. 928 del Codice del 1917). La plenaria che l’Enchiridion concede alle preghiere «ripetute ogni giorno per un mese intero» (per il Rosario il n. 395) viene assegnata l’ultimo giorno del mese, se quella preghiera, o il Rosario intero, è stata recitata ogni giorno. Si applica a te o ai defunti, alle condizioni consuete: confessione sacramentale, santa Comunione e preghiera secondo le intenzioni del Sommo Pontefice. Il contatore si fida di te.';
 function indulgenze() {
   testata('Indulgenze lucrate');
   const c = leggi('indulgenze', { gg: 0, mesi: [] });
@@ -267,14 +270,14 @@ function verificaVersione() {
     .then(r => r.ok ? r.json() : null).then(j => j?.[0] ? j[0].parents.some(p => p.sha === APP.base) : null).catch(() => null);
 }
 
-let grano = 0, ultimo = '', contate = [];
+let grano = 0, ultimo = '', contate = [], guadagno = { gg: 0, nuova: false };
 async function recita(data, tipo, i) {
   const d = daIso(data), voce = await voceDi(d), seq = sequenza(d, tipo, voce);
   tinta(voce);
   i = Math.max(0, Math.min(+i, seq.length - 1));
   const p = seq[i], id = `${data}/${tipo}/${i}`;
-  if (id !== ultimo) { const r = leggi('ripresa', {}); grano = (r.data === data && r.tipo === tipo && r.i === i) ? r.grano || 0 : 0; ultimo = id; contate = (r.data === data && r.tipo === tipo && r.ind) || []; }
-  const ricorda = () => salva('ripresa', { data, tipo, i, grano, ind: contate });
+  if (id !== ultimo) { const r = leggi('ripresa', {}); grano = (r.data === data && r.tipo === tipo && r.i === i) ? r.grano || 0 : 0; ultimo = id; const mia = r.data === data && r.tipo === tipo; contate = (mia && r.ind) || []; guadagno = (mia && r.guad) || { gg: 0, nuova: false }; }
+  const ricorda = () => salva('ripresa', { data, tipo, i, grano, ind: contate, guad: guadagno });
   testata(p.titolo, `${i + 1}/${seq.length}`);
   main.innerHTML = blocchi(p.l);
   window.scrollTo(0, 0); ricorda(); acceso(true);
@@ -306,11 +309,12 @@ async function recita(data, tipo, i) {
   };
   $('#avanti').onclick = () => {
     if (p.grani && grano < p.grani) { grano++; ricorda(); disegna(); return; }
-    if (!contate.includes(i)) { contate = [...contate, i]; ricorda(); }
+    // ogni preghiera recitata (passata con Avanti) porta le sue indulgenze, anche se poi non finisci il Rosario; quelle del Rosario in quanto tale solo a Rosario finito
+    if (!contate.includes(i)) { contate = [...contate, i]; guadagno = somma(guadagno, conta(p.l.filter(v => !èRosario(v, data)), data)); ricorda(); }
     if (i === seq.length - 1) {
-      // il contatore conta i Rosari percorsi da capo a fondo, senza le parti facoltative; se ne hai saltata una obbligatoria non conta nulla
       const nucleo = seq.flatMap((x, n) => x.fac ? [] : [n]);
-      if (nucleo.every(n => contate.includes(n))) avviso(conta(nucleo.flatMap(n => seq[n].l), data));
+      if (nucleo.every(n => contate.includes(n))) guadagno = somma(guadagno, conta(nucleo.flatMap(n => seq[n].l).filter(v => èRosario(v, data)), data));
+      avviso(scritta(guadagno)); guadagno = { gg: 0, nuova: false };
       try { localStorage.removeItem('ripresa'); } catch {} OPZ.bonus = []; salva('opzioni', OPZ); location.hash = '';
     } else vai(i + 1);
   };

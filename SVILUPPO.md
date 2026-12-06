@@ -19,7 +19,7 @@ L'app è la cartella `docs/`, servita da GitHub Pages. Prima di ogni commit che 
 ./strumenti/stampa.sh  # alza la versione in docs/versione.js e vi scrive il commit di partenza
 ```
 
-Poi commit e push su `main`. Se si salta `stampa.sh`, la cache del service worker (`rosarium-<numero>`) non cambia e i telefoni tengono i file vecchi. Se si salta `guida.sh`, la pagina *Leggimi* mostra un README vecchio.
+Poi commit e push su `main`. Il service worker prende i file dalla rete per primi (con `cache: 'no-cache'`) e usa la cache solo se la rete manca o non risponde in 5 secondi; la cache serve quindi solo offline. Se si salta `stampa.sh`, la cache del service worker (`rosarium-<numero>`) non cambia e i telefoni tengono i file vecchi. Se si salta `guida.sh`, la pagina *Leggimi* mostra un README vecchio.
 
 In fondo alla schermata iniziale l'app mostra versione, data e commit di partenza. Chiede a GitHub l'ultimo commit che ha toccato `docs/` e, se il suo genitore è quel commit di partenza, aggiunge ✓; altrimenti scrive che c'è una versione più nuova. I commit che toccano solo i README non cambiano il risultato.
 

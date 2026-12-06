@@ -59,9 +59,9 @@ L'interfaccia è in italiano, inglese, francese, spagnolo o tedesco. L'app funzi
 - Parti facoltative, da togliere o lasciare: preparazione spirituale, preghiere introduttive, Litanie Lauretane, litania domenicana, «O gloriosa Domina» con le nove Ave, preci conclusive, preghiere per le anime del Purgatorio, Anima Christi e cinque Piaghe, orazione per il Sommo Pontefice, Pange lingua e Lodi divine. Restano sempre il Rosario, il Magnificat, l’antifona del giorno e il Segno della Croce.
 - Bonus per le indulgenze: in pubblico, dopo la santa Comunione, davanti al Santissimo Sacramento. Vanno spuntati solo se valgono per la recita che stai per fare e si tolgono da soli a fine recita.
 
-**Contatore delle indulgenze.** Segue l’*Enchiridion Indulgentiarum* del 1952, come il libretto. Compare nella schermata iniziale dopo la prima recita finita; toccandolo si apre la pagina con il totale e il pulsante per azzerare.
+**Contatore delle indulgenze.** Segue l’*Enchiridion Indulgentiarum* del 1952, come il libretto. Compare nella schermata iniziale dopo la prima preghiera contata; toccandolo si apre la pagina con il totale e il pulsante per azzerare.
 
-- Conta una volta ogni volta che arrivi in fondo al Rosario, dall’inizio al Segno della Croce finale. Le parti facoltative non entrano nel conto; se ti fermi a metà non si conta niente.
+- Ogni preghiera che hai recitato, cioè su cui sei andato avanti, porta le sue indulgenze, anche se poi non finisci il Rosario; vale anche per le parti facoltative che hai lasciato attive. Solo le indulgenze del Rosario in quanto tale (per la recita del Rosario, n. 395) si contano soltanto se arrivi in fondo, dall’inizio al Segno della Croce finale, senza saltare niente di ciò che non è facoltativo.
 - Per ogni preghiera prende la concessione base, più i bonus che dipendono dalla data (maggio, ottobre, novembre, festa degli Angeli Custodi) o dalle spunte.
 - Si conta una sola plenaria al giorno (can. 928 del Codice del 1917). La plenaria concessa alle preghiere «ripetute ogni giorno per un mese intero» (per il Rosario il n. 395) viene assegnata l’ultimo giorno del mese, se il Rosario è stato recitato per intero ogni giorno.
 - Le condizioni consuete (confessione sacramentale, santa Comunione, preghiera secondo le intenzioni del Sommo Pontefice) restano a carico del fedele: il contatore si fida di te. I dati restano sul dispositivo.
@@ -71,7 +71,7 @@ L'interfaccia è in italiano, inglese, francese, spagnolo o tedesco. L'app funzi
 1. Apri <https://dnafinder.github.io/rosarium/> sul telefono.
 2. Nel menu del browser scegli *Aggiungi a schermata Home* o *Installa app*.
 
-Dopo un aggiornamento chiudi e riapri l'app. Due volte, se compare ancora la versione vecchia.
+Con la connessione l'app prende sempre i file più recenti; senza rete usa l'ultima copia salvata. Se compare ancora una versione vecchia, chiudi e riapri l'app.
 
 ## ⚙️ Requisiti
 

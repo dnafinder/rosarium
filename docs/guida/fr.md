@@ -59,9 +59,9 @@ L’interface est en italien, anglais, français, espagnol ou allemand. L’appl
 - Parties facultatives, à garder ou à retirer : préparation spirituelle, prières d’introduction, litanies de Lorette, litanie dominicaine, « O gloriosa Domina » avec les neuf Ave, prières de conclusion, prières pour les âmes du Purgatoire, Anima Christi et cinq Plaies, oraison pour le Souverain Pontife, Pange lingua et Louanges divines. Le Rosaire, le Magnificat, l’antienne du jour et le signe de croix restent toujours.
 - Bonus pour les indulgences : en public, après la sainte Communion, devant le Saint-Sacrement. À cocher seulement s’ils valent pour la récitation que vous allez faire ; ils se décochent tout seuls à la fin.
 
-**Compteur des indulgences.** Il suit l’*Enchiridion Indulgentiarum* de 1952, comme le livret. Il apparaît sur l’écran d’accueil après la première récitation terminée ; en le touchant, on ouvre la page avec le total et le bouton de remise à zéro.
+**Compteur des indulgences.** Il suit l’*Enchiridion Indulgentiarum* de 1952, comme le livret. Il apparaît sur l’écran d’accueil après la première prière comptée ; en le touchant, on ouvre la page avec le total et le bouton de remise à zéro.
 
-- Il compte une fois chaque fois que vous arrivez au bout du Rosaire, du début jusqu’au signe de croix final. Les parties facultatives n’entrent pas dans le compte ; si vous vous arrêtez à mi-chemin, rien n’est compté.
+- Chaque prière que vous avez récitée, c’est-à-dire dont vous êtes passé à la suivante, apporte ses indulgences, même si vous ne finissez pas le Rosaire ; cela vaut aussi pour les parties facultatives que vous avez laissées actives. Seules les indulgences du Rosaire en tant que tel (pour la récitation du Rosaire, n° 395) ne sont comptées que si vous allez jusqu’au bout, du début jusqu’au signe de croix final, sans rien sauter de ce qui n’est pas facultatif.
 - Pour chaque prière, il retient la concession de base, plus les bonus liés à la date (mai, octobre, novembre, fête des Saints Anges gardiens) ou aux cases cochées.
 - On ne compte qu’une indulgence plénière par jour (can. 928 du Code de 1917). La plénière accordée aux prières « répétées chaque jour pendant un mois entier » (pour le Rosaire, le n° 395) est accordée le dernier jour du mois, si le Rosaire a été récité en entier chaque jour.
 - Les conditions habituelles (confession sacramentelle, sainte Communion, prière aux intentions du Souverain Pontife) restent à la charge du fidèle : le compteur vous fait confiance. Les données restent sur l’appareil.
@@ -71,7 +71,7 @@ L’interface est en italien, anglais, français, espagnol ou allemand. L’appl
 1. Ouvrez <https://dnafinder.github.io/rosarium/> sur votre téléphone.
 2. Dans le menu du navigateur, choisissez *Ajouter à l’écran d’accueil* ou *Installer l’application*.
 
-Après une mise à jour, fermez et rouvrez l’application. Deux fois, si l’ancienne version s’affiche encore.
+Avec une connexion, l’application prend toujours les fichiers les plus récents ; hors ligne, elle utilise la dernière copie enregistrée. Si une ancienne version s’affiche encore, fermez et rouvrez l’application.
 
 ## ⚙️ Prérequis
 

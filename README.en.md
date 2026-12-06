@@ -59,9 +59,9 @@ The interface is in Italian, English, French, Spanish or German. The app works i
 - Optional parts, to keep or to drop: spiritual preparation, introductory prayers, Litany of Loreto, Dominican litany, “O gloriosa Domina” with the nine Aves, concluding prayers, prayers for the souls in Purgatory, Anima Christi and the five Wounds, prayer for the Supreme Pontiff, Pange lingua and Divine Praises. The Rosary, the Magnificat, the antiphon of the day and the Sign of the Cross are always there.
 - Bonuses for indulgences: in public, after Holy Communion, before the Blessed Sacrament. Tick them only if they apply to the recitation you are about to make; they clear themselves at the end.
 
-**Indulgence counter.** It follows the 1952 *Enchiridion Indulgentiarum*, as the booklet does. It appears on the home screen after the first finished recitation; tapping it opens the page with the total and a button to reset it.
+**Indulgence counter.** It follows the 1952 *Enchiridion Indulgentiarum*, as the booklet does. It appears on the home screen after the first prayer is counted; tapping it opens the page with the total and a button to reset it.
 
-- It counts once each time you reach the end of the Rosary, from the beginning to the final Sign of the Cross. Optional parts are left out of the count; if you stop halfway, nothing is counted.
+- Each prayer you have said, meaning one you moved on from, brings its own indulgences even if you do not finish the Rosary; this also holds for the optional parts you left on. Only the indulgences of the Rosary as such (for reciting the Rosary, no. 395) are counted if you reach the end, from the beginning to the final Sign of the Cross, without skipping anything that is not optional.
 - For each prayer it takes the basic grant, plus the bonuses tied to the date (May, October, November, feast of the Guardian Angels) or to the ticks.
 - Only one plenary indulgence a day is counted (canon 928 of the 1917 Code). The plenary granted to prayers “repeated every day for a whole month” (for the Rosary, no. 395) is awarded on the last day of the month, if the whole Rosary was prayed every day.
 - The usual conditions (sacramental confession, Holy Communion, prayer for the intentions of the Supreme Pontiff) remain the faithful’s own: the counter trusts you. Data stay on the device.
@@ -71,7 +71,7 @@ The interface is in Italian, English, French, Spanish or German. The app works i
 1. Open <https://dnafinder.github.io/rosarium/> on your phone.
 2. In the browser menu choose *Add to Home screen* or *Install app*.
 
-After an update, close and reopen the app. Twice, if the old version is still showing.
+With a connection the app always fetches the latest files; offline it uses the last saved copy. If an old version still shows, close and reopen the app.
 
 ## ⚙️ Requirements
 

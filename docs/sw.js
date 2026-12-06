@@ -6,6 +6,14 @@ const FILE = ['./', 'index.html', 'app.css', 'app.js', 'liturgia.js', 'corona.js
 self.addEventListener('install', e => e.waitUntil(caches.open(VERSIONE).then(c => c.addAll(FILE.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys()
   .then(k => Promise.all(k.filter(n => n !== VERSIONE).map(n => caches.delete(n)))).then(() => self.clients.claim())));
+// Rete per prima: con la connessione si hanno sempre i file aggiornati; senza, si usa la copia in cache.
 self.addEventListener('fetch', e => {
-  if (e.request.method === 'GET') e.respondWith(caches.match(e.request, { ignoreSearch: true }).then(r => r || fetch(e.request)));
+  if (e.request.method !== 'GET') return;
+  e.respondWith((async () => {
+    try {
+      const r = await Promise.race([fetch(e.request, { cache: 'no-cache' }), new Promise((_, no) => setTimeout(no, 5000))]);
+      if (r.ok && new URL(e.request.url).origin === location.origin) caches.open(VERSIONE).then(c => c.put(e.request, r.clone()));
+      return r;
+    } catch { return (await caches.match(e.request, { ignoreSearch: true })) || Response.error(); }
+  })());
 });

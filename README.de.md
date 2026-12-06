@@ -59,9 +59,9 @@ Die Oberfläche ist italienisch, englisch, französisch, spanisch oder deutsch. 
 - Fakultative Teile, zum Behalten oder Abwählen: geistliche Vorbereitung, einleitende Gebete, Lauretanische Litanei, dominikanische Litanei, „O gloriosa Domina“ mit den neun Ave, Schlussgebete, Gebete für die Seelen im Fegfeuer, Anima Christi und fünf Wunden, Gebet für den Papst, Pange lingua und Göttliche Lobpreisungen. Der Rosenkranz, das Magnificat, die Antiphon des Tages und das Kreuzzeichen sind immer dabei.
 - Zusätze für die Ablässe: öffentlich, nach der heiligen Kommunion, vor dem Allerheiligsten Sakrament. Nur ankreuzen, wenn sie für das bevorstehende Gebet gelten; die Haken verschwinden am Ende von selbst.
 
-**Ablasszähler.** Er folgt dem *Enchiridion Indulgentiarum* von 1952, wie das Büchlein. Er erscheint auf dem Startbildschirm nach dem ersten vollständig gebeteten Rosenkranz; ein Antippen öffnet die Seite mit der Summe und der Schaltfläche zum Zurücksetzen.
+**Ablasszähler.** Er folgt dem *Enchiridion Indulgentiarum* von 1952, wie das Büchlein. Er erscheint auf dem Startbildschirm nach dem ersten gezählten Gebet; ein Antippen öffnet die Seite mit der Summe und der Schaltfläche zum Zurücksetzen.
 
-- Er zählt einmal, jedes Mal wenn man den Rosenkranz bis zum Ende betet, vom Anfang bis zum abschließenden Kreuzzeichen. Fakultative Teile zählen nicht mit; wer auf halbem Weg aufhört, bekommt nichts gezählt.
+- Jedes Gebet, das man gebetet hat, also über das man mit Weiter hinausgegangen ist, bringt seine Ablässe, auch wenn man den Rosenkranz nicht zu Ende betet; das gilt auch für die freiwilligen Teile, die eingeschaltet blieben. Nur die Ablässe des Rosenkranzes als solchem (für das Beten des Rosenkranzes, Nr. 395) werden nur gezählt, wenn man bis zum Ende kommt, vom Anfang bis zum abschließenden Kreuzzeichen, ohne etwas Nichtfreiwilliges zu überspringen.
 - Für jedes Gebet nimmt er die Grundgewährung, plus die vom Datum abhängigen Zusätze (Mai, Oktober, November, Fest der heiligen Schutzengel) oder von den Haken.
 - Gezählt wird nur ein vollkommener Ablass pro Tag (can. 928 des Codex von 1917). Der vollkommene Ablass, den Gebete bekommen, die „jeden Tag einen ganzen Monat lang wiederholt“ werden (beim Rosenkranz Nr. 395), wird am letzten Tag des Monats vergeben, wenn der Rosenkranz jeden Tag vollständig gebetet wurde.
 - Die üblichen Bedingungen (sakramentale Beichte, heilige Kommunion, Gebet in den Anliegen des Papstes) bleiben Sache des Gläubigen: Der Zähler vertraut dir. Die Daten bleiben auf dem Gerät.
@@ -71,7 +71,7 @@ Die Oberfläche ist italienisch, englisch, französisch, spanisch oder deutsch. 
 1. Öffnen Sie <https://dnafinder.github.io/rosarium/> auf dem Telefon.
 2. Wählen Sie im Browsermenü *Zum Startbildschirm hinzufügen* oder *App installieren*.
 
-Nach einer Aktualisierung die App schließen und neu öffnen. Zweimal, falls noch die alte Fassung erscheint.
+Mit Verbindung holt die App immer die neuesten Dateien; ohne Netz nutzt sie die zuletzt gespeicherte Kopie. Erscheint noch eine alte Fassung, die App schließen und neu öffnen.
 
 ## ⚙️ Voraussetzungen
 
