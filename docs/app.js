@@ -210,6 +210,19 @@ function indulgenze() {
   };
 }
 
+const PROMESSE = ["A chi mi serve fedelmente con la recita del Rosario darò grazie particolari.","Prometto la mia speciale protezione e le più grandi grazie a quanti lo reciteranno.","Il Rosario è un’arma potente contro l’inferno: distrugge i vizi, diminuisce il peccato, sconfigge le eresie.","Fa fiorire le virtù e le opere buone, ottiene alle anime le misericordie di Dio, distoglie i cuori dall’amore del mondo e dalle sue vanità e li innalza al desiderio dei beni eterni.","L’anima che si affida a me con il Rosario non perirà.","Chi lo recita devotamente, meditandone i misteri, non sarà vinto dalla sventura né morirà impreparato: il peccatore si convertirà, il giusto perseverà nella grazia.","I veri devoti del Rosario non moriranno senza i Sacramenti della Chiesa.","Quelli che recitano il Rosario troveranno in vita e in morte la luce di Dio e la pienezza della sua grazia, e in morte parteciperanno ai meriti dei beati.","Libererò presto dal purgatorio le anime devote del Rosario.","I veri figli del Rosario godranno in cielo di un alto grado di gloria.","Otterrete tutto ciò che chiederete con il Rosario.","Soccorrerò in ogni loro necessità quanti diffondono il Rosario.","Chi è iscritto alla Confraternita del Rosario avrà come intercessori tutta la corte celeste, in vita e nell’ora della morte.","Quanti recitano il Rosario sono miei figli amatissimi, fratelli e sorelle di Gesù Cristo.","La devozione al mio Rosario è un grande segno di predestinazione."];
+const PROMESSE_IT = { 'Intro promesse': "Secondo la tradizione domenicana, la Beata Vergine ha fatto queste promesse a chi recita devotamente il Rosario, in una rivelazione privata attribuita a san Domenico e al beato Alano della Rupe (XV secolo). Non sono dottrina della Chiesa: si possono accogliere o no. L’elenco segue quello dei Frati Domenicani.", 'Promesse Fatima': "A Fatima, il 13 maggio 1917, la Madonna chiese ai pastorelli: «Recitate il rosario tutti i giorni per ottenere la pace nel mondo e la fine della guerra». Lo ripeté nei mesi seguenti e il 13 ottobre si disse la «Signora del Rosario».", 'Promesse sabati': "A suor Lucia, il 10 dicembre 1925, promise di assistere nell’ora della morte, con tutte le grazie necessarie alla salvezza, chi per cinque primi sabati del mese consecutivi si confessa, riceve la Comunione, recita un Rosario e le tiene compagnia quindici minuti meditando i misteri, in spirito di riparazione. La confessione può essere fatta anche otto giorni prima o dopo (15 febbraio 1926).", 'Promesse Pompei': "Il beato Bartolo Longo raccontò di aver sentito: «Se cerchi salvezza, propaga il Rosario. È promessa di Maria». È una sua testimonianza personale." };
+function promesse() {
+  testata('Promesse del Rosario');
+  const x = k => volgare() === 'it' ? PROMESSE_IT[k] : t(k);
+  main.innerHTML = `<div class="promesse"><p class="nota">${x('Intro promesse')}</p>
+    <h3>${t('Le quindici promesse')}</h3><ol>${PROMESSE.map(p => `<li>${t(p)}</li>`).join('')}</ol>
+    <h3>${t('Fatima e i primi sabati')}</h3><p>${x('Promesse Fatima')}</p><p>${x('Promesse sabati')}</p>
+    <h3>${t('Pompei')}</h3><p>${x('Promesse Pompei')}</p>
+    <p class="nota">${t('Fonti')}: Frati Domenicani (Provincia di San Giuseppe), «The 15 Promises of the Rosary»; Santuário de Fátima, «Narrativa delle apparizioni»; La Nuova Bussola Quotidiana, «Riparare i peccati».</p>
+    <p><a href="#">‹ ${t('Indietro')}</a></p></div>`;
+}
+
 async function inizio() {
   testata('Rosarium'); document.body.style.paddingBottom = '0';
   const d = oggi(), v = await voceDi(d), tipo = Lit.misteri(d), a = Lit.antifona(d), r = leggi('ripresa', null);
@@ -224,6 +237,7 @@ async function inizio() {
   ${r && r.data === iso(d) ? `<a class="grande" href="#recita/${r.data}/${r.tipo}/${r.i}">${t('Riprendi la recita')}</a>` : ''}
   <a class="grande" id="inizia" href="#recita/${iso(d)}/${tipo}/0">${t(r && r.data === iso(d) ? 'Ricomincia da capo' : 'Inizia il Rosario')}</a>
   <p class="altri">${t('Altri misteri')}: ${Object.keys(MISTERI).filter(k => k !== tipo).map(k => `<a href="#recita/${iso(d)}/${k}/0">${t(k)}</a>`).join(' · ')}</p>
+  <p class="altri"><a href="#promesse">${t('Le promesse del Rosario')}</a></p>
   <nav><a href="#libretto">${t('Libretto')}</a><a href="#calendario">${t('Calendario')}</a><a href="#opzioni">${t('Opzioni')}</a></nav>
   ${indulgenzeHome()}
   <p class="scelta-lingua"><label>🌐 <select id="lingua-home" aria-label="Language">${LINGUE.map(l => `<option value="${l[0]}" ${l[0] === volgare() ? 'selected' : ''}>${l[1]}</option>`).join('')}</select></label></p>
@@ -339,7 +353,7 @@ function rotta() {
   const [v, ...a] = location.hash.slice(1).split('/');
   if (v !== 'recita') acceso(false);
   if (v && v !== 'recita') voceDi(oggi()).then(tinta);
-  ({ recita, libretto, calendario, opzioni, indulgenze }[v] || inizio)(...a);
+  ({ recita, libretto, calendario, opzioni, indulgenze, promesse }[v] || inizio)(...a);
 }
 $('#home').onclick = () => location.hash = '';
 addEventListener('hashchange', rotta);
