@@ -1,4 +1,4 @@
-# 📿 Rosarium
+# Rosarium
 
 [Latine](README.md) · [Italiano](README.it.md) · [English](README.en.md) · [Français](README.fr.md) · [Español](README.es.md) · **Deutsch** · [Napulitano](README.nap.md)
 
