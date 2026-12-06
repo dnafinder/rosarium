@@ -60,7 +60,7 @@ const indulgenza = (v, data) => {
   const teal = h => [...h.matchAll(/<span class="[^"]*teal[^"]*">(.*?)<\/span>/g)].map(m => m[1]).join(' ');
   const x = (b.p ? teal(b.p) : b.t.slice(da, a).map(r => teal(r[0] || '') + ' ' + (r[1] || '')).join(' '))
     .replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
-  if (!/indulgenza/i.test(x)) return null;
+  if (!/indulgenza|recita del Rosario/i.test(x)) return null;
   const [, mese, giorno] = data.split('-').map(Number);
   let gg = 0;
   // misure parziali: la base vale sempre; i bonus solo se la data li prevede (mese, o «ogni giorno di» un mese).
@@ -72,32 +72,42 @@ const indulgenza = (v, data) => {
     const cond = /pubblico/i.test(seg) ? 'pubblico' : /dopo la Comunione/i.test(seg) ? 'comunione' : /davanti/i.test(seg) ? 'santissimo' : '';
     if (mm ? MESI_IND[nome] === mese : !cond || OPZ.bonus.includes(cond)) gg = Math.max(gg, +m[1] * (/anni/i.test(m[2]) ? 365 : 1));
   }
-  return { gg, pl: /plenaria/i.test(x), ang: /Angeli Custodi/i.test(x) && mese === 10 && giorno === 2 };
+  return { gg, pl: /plenaria/i.test(x), mens: !/confessione e Comunione/i.test(x), ang: /Angeli Custodi/i.test(x) && mese === 10 && giorno === 2 };
 };
 const indulgenzeDi = (l, data) => l.reduce((r, v) => {
   const x = indulgenza(v, data);
-  if (x) { r.gg += x.gg; if (x.pl) r.pl.push([].concat(v).join('.')); if (x.ang) r.ang.push([].concat(v).join('.')); }
+  if (x) { r.gg += x.gg; if (x.pl) (x.mens ? r.pl : r.sing).push([].concat(v).join('.')); if (x.ang) r.ang.push([].concat(v).join('.')); }
   return r;
-}, { gg: 0, pl: [], ang: [] });
+}, { gg: 0, pl: [], sing: [], ang: [] });
 const durata = gg => {
   const A = Math.floor(gg / 365), G = gg % 365, v = [];
   if (A) v.push(`${A} ${t(A === 1 ? 'anno' : 'anni')}`);
   if (G || !A) v.push(`${G} ${t(G === 1 ? 'giorno' : 'giorni')}`);
   return v.join(` ${t('e')} `);
 };
-// una sola plenaria al giorno (can. 928 del Codice del 1917), e per ogni preghiera una volta al mese («semel in mense»);
-// nella festa degli Angeli Custodi la plenaria della festa è una concessione in più per quella preghiera
+// si chiama una volta sola, a Rosario finito, con le preghiere di tutte le parti non facoltative.
+// una sola plenaria al giorno (can. 928 del Codice del 1917).
+// «plenaria mensile» = plenaria per chi ripete la stessa preghiera ogni giorno per un mese intero (Enchiridion 1952, es. n. 395 per il Rosario):
+// si assegna l'ultimo giorno del mese, solo se non è mancato nessun giorno. Le plenarie senza quella clausola (es. «con confessione e Comunione») si contano una volta al giorno.
+// Nella festa degli Angeli Custodi la plenaria della festa è una concessione in più per quella preghiera.
+const giorniMese = data => new Date(+data.slice(0, 4), +data.slice(5, 7), 0).getDate();
 const conta = (l, data) => {
   const x = indulgenzeDi(l, data);
-  if (!x.gg && !x.pl.length) return '';
+  if (!x.gg && !x.pl.length && !x.sing.length && !x.ang.length) return '';
   const c = leggi('indulgenze', { gg: 0, mesi: [] });
-  c.usate ||= [];
+  c.usate ||= []; c.giorni ||= {};
   c.gg += x.gg;
-  let nuova = false;
-  if (x.pl.length && !c.mesi.includes(data)) {
-    const cand = x.pl.map(b => `${data.slice(0, 7)}:${b}`).concat(x.ang.map(b => `${data.slice(0, 4)}-angeli:${b}`)).filter(k => !c.usate.includes(k));
-    if (cand.length) { c.usate.push(cand[0]); c.mesi.push(data); nuova = true; }
+  const ym = data.slice(0, 7), g = +data.slice(8, 10), cand = [];
+  for (const b of x.pl) {
+    const k = `${ym}:${b}`, s = (c.giorni[k] ||= []);
+    if (!s.includes(g)) s.push(g);
+    if (s.length >= giorniMese(data) && !c.usate.includes(k)) cand.push(k);
   }
+  for (const b of x.sing) { const k = `${data}:${b}`; if (!c.usate.includes(k)) cand.push(k); }
+  for (const b of x.ang) { const k = `${data.slice(0, 4)}-angeli:${b}`; if (!c.usate.includes(k)) cand.push(k); }
+  let nuova = false;
+  if (cand.length && !c.mesi.includes(data)) { c.usate.push(cand[0]); c.mesi.push(data); nuova = true; }
+  for (const k of Object.keys(c.giorni)) if (k.slice(0, 7) < ym) delete c.giorni[k];
   salva('indulgenze', c);
   return [x.gg ? `+${durata(x.gg)}` : '', nuova ? `+1 ${t('plenaria')}` : ''].filter(Boolean).join(' · ');
 };
@@ -125,14 +135,16 @@ const lunga = d => { const x = d.toLocaleDateString(luogo(), { weekday: 'long', 
 // ---------- sequenza della recita ----------
 function sequenza(d, tipo, voce) {
   const s = [], salta = k => OPZ.salta.includes(k);
-  let gr = '';
+  let gr = '', fa = false;
   const G = n => { gr = n; };
-  const agg = (titolo, l, extra = {}) => s.push({ titolo, l, gr, ...extra });
-  if (!salta('preparazione')) {
+  const agg = (titolo, l, extra = {}) => s.push({ titolo, l, gr, fac: fa, ...extra });
+  // le parti che si possono togliere dalle Opzioni sono facoltative: non entrano nel conto delle indulgenze
+  const opz = (k, f) => { if (salta(k)) return; fa = true; f(); fa = false; };
+  opz('preparazione', () => {
     G('Preparazione spirituale'); agg('Preparazione', range(10, 17)); agg('Gloria e Armatura di Dio', [19]); agg('Efesini 6', [21, 22]);
     agg('Salmo 90', [23]); agg('San Michele e San Benedetto', [26, 28, 29]); agg('Croce di San Zaccaria', range(32, 38));
-  }
-  if (!salta('introduttive')) { G('Preghiere introduttive'); agg('Preghiere introduttive', range(40, 55)); }
+  });
+  opz('introduttive', () => { G('Preghiere introduttive'); agg('Preghiere introduttive', range(40, 55)); });
   G('Recita del Santo Rosario'); agg('Inizio del Rosario', range(57, 71).concat(73), { corona: -1 });
   agg('Credo', [74, 75, 77, 78], { corona: 0 }); agg('Padre Nostro', [79], { corona: 1 });
   agg('Atto di fede', [81], { corona: 2 }); agg('Atto di speranza', [[83, 0, 2]], { corona: 3 });
@@ -149,18 +161,18 @@ function sequenza(d, tipo, voce) {
     agg(`${et} · ${t('Riparazione e giaculatorie')}`, range(124, 152), { corona: gloria });
   });
   G('Magnificat e litanie'); agg('Magnificat', range(206, 210));
-  if (!salta('lauretane')) agg('Litanie Lauretane', range(221, 232));
-  if (!salta('domenicana')) agg('Litania domenicana', range(249, 253).concat(LIT_OP[d.getDay()], range(273, 275)));
+  opz('lauretane', () => { agg('Litanie Lauretane', range(221, 232)); });
+  opz('domenicana', () => { agg('Litania domenicana', range(249, 253).concat(LIT_OP[d.getDay()], range(273, 275))); });
   G('Antifone finali');
-  if (!salta('antifone')) agg('Antifone finali', range(276, 286));
+  opz('antifone', () => { agg('Antifone finali', range(276, 286)); });
   if (Lit.festaMariana(d, voce)) agg('Nelle feste della B.V. Maria', range(287, 294));
   const a = Lit.antifona(d);
   if (a) agg(ANTIFONE[a][0], ANTIFONE[a][1]);
-  if (!salta('preci')) { G('Preci conclusive'); agg('Preci conclusive', range(346, 356)); }
-  if (!salta('purgatorio')) { G('Per le anime del Purgatorio'); agg('Per le anime del Purgatorio', range(357, 369).concat(SUFFRAGI[d.getDay()], range(393, 400))); }
-  if (!salta('anima')) { G('Anima Christi e cinque Piaghe'); agg('Anima Christi', range(402, 408)); agg('Le cinque Piaghe', range(410, 441)); }
-  if (!salta('papa')) { G('Per il Sommo Pontefice'); agg('Per il Sommo Pontefice', range(443, 451)); }
-  if (!salta('eucaristia')) { G('Pange lingua e Lodi divine'); agg('Pange lingua', range(454, 460)); agg('Lodi Divine', range(462, 469)); }
+  opz('preci', () => { G('Preci conclusive'); agg('Preci conclusive', range(346, 356)); });
+  opz('purgatorio', () => { G('Per le anime del Purgatorio'); agg('Per le anime del Purgatorio', range(357, 369).concat(SUFFRAGI[d.getDay()], range(393, 400))); });
+  opz('anima', () => { G('Anima Christi e cinque Piaghe'); agg('Anima Christi', range(402, 408)); agg('Le cinque Piaghe', range(410, 441)); });
+  opz('papa', () => { G('Per il Sommo Pontefice'); agg('Per il Sommo Pontefice', range(443, 451)); });
+  opz('eucaristia', () => { G('Pange lingua e Lodi divine'); agg('Pange lingua', range(454, 460)); agg('Lodi Divine', range(462, 469)); });
   G('Segno della Croce'); agg('Segno della Croce', [470, 471]);
   return s;
 }
@@ -194,7 +206,7 @@ function indulgenzeHome() {
   return `<p class="indul"><a href="#indulgenze" title="${t('Indulgenze lucrate')}">✠ ${durata(c.gg)}${pl}</a></p>`;
 }
 
-const NOTA_INDUL = 'Il computo segue l’Enchiridion Indulgentiarum del 1952, come nel libretto, e prende la concessione base di ogni preghiera, più i bonus che dipendono dalla data (maggio, ottobre, novembre, festa degli Angeli Custodi). Quelli che dipendono da come preghi (in pubblico, dopo la Comunione, davanti al Santissimo) si contano solo se li spunti nelle Opzioni; le spunte si tolgono da sole a fine recita. Si conta una sola indulgenza plenaria al giorno (can. 928 del Codice del 1917), e per ogni preghiera una volta al mese, come dice il libretto. Si applica a te o ai defunti, alle condizioni consuete: confessione sacramentale, santa Comunione e preghiera secondo le intenzioni del Sommo Pontefice. Il contatore si fida di te: conta le sezioni che hai percorso fino in fondo.';
+const NOTA_INDUL = 'Il computo segue l’Enchiridion Indulgentiarum del 1952, come nel libretto. Conta una volta ogni volta che arrivi in fondo al Rosario, dall’inizio al Segno della Croce finale: le parti facoltative (preparazione, litanie, Purgatorio e le altre che puoi togliere dalle Opzioni) restano fuori, e se ti fermi a metà non si conta niente. Per ogni preghiera prende la concessione base, più i bonus che dipendono dalla data (maggio, ottobre, novembre, festa degli Angeli Custodi). Quelli che dipendono da come preghi (in pubblico, dopo la Comunione, davanti al Santissimo) si contano solo se li spunti nelle Opzioni; le spunte si tolgono da sole a fine recita. Si conta una sola indulgenza plenaria al giorno (can. 928 del Codice del 1917). La plenaria che l’Enchiridion concede alle preghiere «ripetute ogni giorno per un mese intero» (per il Rosario il n. 395) viene assegnata l’ultimo giorno del mese, se il Rosario è stato recitato per intero ogni giorno. Si applica a te o ai defunti, alle condizioni consuete: confessione sacramentale, santa Comunione e preghiera secondo le intenzioni del Sommo Pontefice. Il contatore si fida di te.';
 function indulgenze() {
   testata('Indulgenze lucrate');
   const c = leggi('indulgenze', { gg: 0, mesi: [] });
@@ -285,8 +297,13 @@ async function recita(data, tipo, i) {
   };
   $('#avanti').onclick = () => {
     if (p.grani && grano < p.grani) { grano++; ricorda(); disegna(); return; }
-    if (!contate.includes(i)) { contate = [...contate, i]; ricorda(); avviso(conta(p.l, data)); }
-    if (i === seq.length - 1) { try { localStorage.removeItem('ripresa'); } catch {} OPZ.bonus = []; salva('opzioni', OPZ); location.hash = ''; } else vai(i + 1);
+    if (!contate.includes(i)) { contate = [...contate, i]; ricorda(); }
+    if (i === seq.length - 1) {
+      // il contatore conta i Rosari percorsi da capo a fondo, senza le parti facoltative; se ne hai saltata una obbligatoria non conta nulla
+      const nucleo = seq.flatMap((x, n) => x.fac ? [] : [n]);
+      if (nucleo.every(n => contate.includes(n))) avviso(conta(nucleo.flatMap(n => seq[n].l), data));
+      try { localStorage.removeItem('ripresa'); } catch {} OPZ.bonus = []; salva('opzioni', OPZ); location.hash = '';
+    } else vai(i + 1);
   };
   disegna();
   document.body.style.paddingBottom = `${piede.offsetHeight + 24}px`;   // il testo non finisce sotto la corona
