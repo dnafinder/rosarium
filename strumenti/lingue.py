@@ -4,8 +4,8 @@ import json, re, subprocess, pathlib, sys
 
 root = pathlib.Path(__file__).resolve().parent.parent
 blocks = json.loads(subprocess.check_output(
-    ['node', '-e', 'process.stdout.write(JSON.stringify(eval(require("fs").readFileSync(process.argv[1],"utf8")+";BLOCKS")))',
-     str(root / 'docs/data.js')]))
+    ['node', '-e', 'const f=require("fs");process.stdout.write(JSON.stringify(eval(f.readFileSync(process.argv[1],"utf8")+f.readFileSync(process.argv[2],"utf8")+";BLOCKS")))',
+     str(root / 'docs/data.js'), str(root / 'docs/aggiunte.js')]))
 
 def build(lang):
     entries, key = {}, None
@@ -62,7 +62,7 @@ def build(lang):
     # coverage: every Italian cell or paragraph (teal class) must have an English entry
     missing = []
     for i, b in blocks.items():
-        if 473 <= int(i) <= 495:
+        if i.isdigit() and 473 <= int(i) <= 495:
             continue
         for k, h in ([(f'{i}.{r}', row[1]) for r, row in enumerate(b['t']) if len(row) > 1] if 't' in b else [(i, b['p'])]):
             if h and k not in out and re.sub(r'<[^>]+>', '', h).strip():

@@ -26,6 +26,7 @@ In fondo alla schermata iniziale l'app mostra versione, data e commit di partenz
 ## Dati e traduzioni
 
 - `docs/data.js` è generato da `strumenti/estrai.py` a partire dal DOCX originale del libretto, che non è nel repository: `python3 strumenti/estrai.py percorso/Ad_Jesum_per_Mariam.docx`. Servono Python 3 con `python-docx`, `lxml` e `Pillow`. Le correzioni fatte a mano in `data.js` vanno riportate nel DOCX, altrimenti una nuova estrazione le cancella.
+- `docs/aggiunte.js` contiene i blocchi aggiunti a mano fuori da `data.js` e sopravvive a una nuova estrazione. Oggi: l'acclamazione *Christus vincit* (`469a`, `469b`) sotto l'immagine di Cristo Re, in coda alle Lodi Divine. `DOPO` dice dopo quale blocco di `data.js` si inseriscono nel libretto. Vanno aggiunti anche al DOCX; la traduzione è in `strumenti/lingue/XX.txt` alla chiave `469b`.
 - `docs/tr-XX.js` (en, fr, es, de) sono generati da `strumenti/lingue.py` dai file `strumenti/lingue/XX.txt`: `python3 strumenti/lingue.py en fr es de`. Non si modificano a mano.
 - Le scritte dell'interfaccia sono in `docs/ui.js`, con chiave il testo italiano.
 

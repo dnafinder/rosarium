@@ -175,7 +175,7 @@ function sequenza(d, tipo, voce) {
   opz('purgatorio', () => { G('Per le anime del Purgatorio'); agg('Per le anime del Purgatorio', range(357, 369).concat(SUFFRAGI[d.getDay()], range(393, 400))); });
   opz('anima', () => { G('Anima Christi e cinque Piaghe'); agg('Anima Christi', range(402, 408)); agg('Le cinque Piaghe', range(410, 441)); });
   opz('papa', () => { G('Per il Sommo Pontefice'); agg('Per il Sommo Pontefice', range(443, 451)); });
-  opz('eucaristia', () => { G('Pange lingua e Lodi divine'); agg('Pange lingua', range(454, 460)); agg('Lodi Divine', range(462, 469)); });
+  opz('eucaristia', () => { G('Pange lingua e Lodi divine'); agg('Pange lingua', range(454, 460)); agg('Lodi Divine', range(462, 469).concat(DOPO[469])); });
   G('Segno della Croce'); agg('Segno della Croce', [470, 471]);
   return s;
 }
@@ -329,9 +329,9 @@ function libretto(n) {
     return;
   }
   n = +n;
-  const [nome, da] = CAPITOLI[n], a = n + 1 < CAPITOLI.length ? CAPITOLI[n + 1][1] - 1 : Math.max(...Object.keys(BLOCKS).map(Number));
+  const [nome, da] = CAPITOLI[n], a = n + 1 < CAPITOLI.length ? CAPITOLI[n + 1][1] - 1 : Math.max(...Object.keys(BLOCKS).map(Number).filter(Number.isFinite));
   testata(nome);
-  main.innerHTML = blocchi(range(da, a)) + `<nav>${n ? `<a href="#libretto/${n - 1}">‹ ${t('Precedente')}</a>` : ''}<a href="#libretto">${t('Indice')}</a>${n + 1 < CAPITOLI.length ? `<a href="#libretto/${n + 1}">${t('Seguente')} ›</a>` : ''}</nav>`;
+  main.innerHTML = blocchi(range(da, a).flatMap(i => [i, ...(DOPO[i] || [])])) + `<nav>${n ? `<a href="#libretto/${n - 1}">‹ ${t('Precedente')}</a>` : ''}<a href="#libretto">${t('Indice')}</a>${n + 1 < CAPITOLI.length ? `<a href="#libretto/${n + 1}">${t('Seguente')} ›</a>` : ''}</nav>`;
   window.scrollTo(0, 0);
 }
 
