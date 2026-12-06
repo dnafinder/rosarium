@@ -78,3 +78,4 @@ footer{position:fixed;bottom:0;left:0;right:0;background:var(--fondo);border-top
 .indulg button{font:inherit;background:none;border:1px solid var(--linea);border-radius:.5rem;color:var(--tenue);padding:.5rem 1rem}
 #avviso{position:fixed;left:50%;top:3.6rem;transform:translate(-50%,-.6rem);background:#ad1628;color:#fff;padding:.5rem 1rem;border-radius:2rem;opacity:0;pointer-events:none;transition:.3s;z-index:9;white-space:nowrap;font-size:.95rem}
 #avviso.su{opacity:1;transform:translate(-50%,0)}
+.opzioni .nota{color:var(--tenue);font-size:.9em;margin:.2rem 0 .6rem}
