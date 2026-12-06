@@ -6,9 +6,9 @@
 
 ## 📖 Conspectus
 
-Rosarium est applicatio interretialis, quæ in telephono institui potest et recitationem Sanctissimi Rosarii Latine ducit, textu Italico vel Anglico adjuncto. Ex libello *Ad Jesum per Mariam* a Josepho Cardillo composito orta est et traditioni ante Concilium Vaticanum II servatæ fidelis manet: textus et indulgentiæ referuntur sicut in libello.
+Rosarium est applicatio interretialis, quæ in telephono institui potest et recitationem Sanctissimi Rosarii Latine ducit, textu Italico, Anglico, Gallico, Hispanico vel Germanico adjuncto. Ex libello *Ad Jesum per Mariam* a Josepho Cardillo composito orta est et traditioni ante Concilium Vaticanum II servatæ fidelis manet: textus et indulgentiæ referuntur sicut in libello.
 
-Verba quibus applicatio regitur Italica vel Anglica sunt. In navigatro operatur, in conspectu principali telephoni poni potest et, postquam semel visitata est, etiam sine rete utitur.
+Verba quibus applicatio regitur Italica, Anglica, Gallica, Hispanica vel Germanica sunt. In navigatro operatur, in conspectu principali telephoni poni potest et, postquam semel visitata est, etiam sine rete utitur.
 
 ## ✨ Facultates
 
@@ -18,7 +18,7 @@ Verba quibus applicatio regitur Italica vel Anglica sunt. In navigatro operatur,
 - Calendarium liturgicum ab anno 2026 usque ad 2060 (*Divino Afflatu*, 1954), cum festo, gradu, colore et commemorationibus. Fascia superior colorem diei sumit.
 - Libellus integer, per capita legendus.
 - Recitatio resumi potest ubi intermissa est, vel ab initio repeti.
-- Latine cum Italico vel Anglico, Latine tantum vel sine Latino; quattuor magnitudines litterarum; aspectus clarus et nocturnus.
+- Latine cum Italico, Anglico, Gallico, Hispanico vel Germanico, Latine tantum vel sine Latino; quattuor magnitudines litterarum; aspectus clarus et nocturnus.
 - Partes ad libitum omitti possunt.
 - Dum recitatur, lumen telephoni non exstinguitur, si navigatrum sinit.
 
@@ -127,7 +127,7 @@ Codex applicationis et opera propria Josephi Cardillo (ordinatio et forma libell
 Hac licentia non comprehenduntur:
 
 - **Calendarium:** genitum ope [Divinum Officium](https://github.com/DivinumOfficium/divinum-officium), MIT ([exemplar adjunctum](calendario/LICENSE-DivinumOfficium)).
-- **Textus Anglicus:** ex *The Raccolta* (1910), ex [Divinum Officium](https://github.com/DivinumOfficium/divinum-officium) (MIT), ex versione Douay-Rheims; cetera a Claude (intelligentia artificiali) versa. Origo cujusque textus notatur in [strumenti/inglese.txt](strumenti/inglese.txt).
+- **Textus Anglicus, Gallicus, Hispanicus, Germanicus:** quantum fieri potuit, ex [Divinum Officium](https://github.com/DivinumOfficium/divinum-officium) (MIT); Anglicus etiam ex *The Raccolta* (1910) et ex versione Douay-Rheims; cetera a Claude (intelligentia artificiali) versa. Origo cujusque textus notatur in [strumenti/lingue](strumenti/lingue).
 - **Textus et imagines aliorum:** fontes, auctores et licentiæ in libello indicantur, capitibus *Fonti* et *Crediti e licenze*. Opera publici juris talia manent; imagines sub licentiis Creative Commons (CC BY-SA 4.0, CC BY-SA 3.0 AT, CC BY 2.5) suas condiciones servant.
 
 ---

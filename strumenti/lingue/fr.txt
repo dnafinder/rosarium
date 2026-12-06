@@ -1,0 +1,1221 @@
+# Colonne française. "@clé | source" puis une ligne par paragraphe de l'original italien. "=@clé" copie une autre entrée.
+# Sources : DO = Divinum Officium (MIT, voir calendario/LICENSE-DivinumOfficium) ; T = traduit par Claude (IA) pour cette app, à relire ;
+# U = forme d'usage courant écrite de mémoire. Après modification : python3 strumenti/lingue.py fr
+@7 | T
+Non pas à nous, Seigneur, non pas à nous, mais à votre nom donnez la gloire · Ps 115, 1
+@11 | T
+Préparation spirituelle au Saint Rosaire
+@13.0 | T
+SIGNE DE LA CROIX
+@13.1 | DO
+Au nom du Père ✠ et du Fils et du Saint-Esprit. Ainsi soit-il.
+V. Seigneur, vous ouvrirez mes lèvres,
+R. Et ma bouche annoncera votre louange.
+V. Notre secours est dans le nom du Seigneur,
+R. Qui a fait le ciel et la terre.
+@15.0 | T
+CONFITEOR
+@15.1 | DO + T
+Je confesse à Dieu tout-puissant, à la bienheureuse Marie toujours vierge, à saint Michel Archange, à saint Jean-Baptiste, aux saints apôtres Pierre et Paul, à tous les saints, et à vous, mes frères, que j’ai beaucoup péché, en pensée, en parole et par action : par ma faute, par ma faute, par ma très grande faute. C’est pourquoi je supplie la bienheureuse Marie toujours vierge, saint Michel Archange, saint Jean-Baptiste, les saints apôtres Pierre et Paul, tous les saints, et vous, mes frères, de prier pour moi le Seigneur notre Dieu.
+@17.0 | T
+ACTE DE CONTRITION
+@17.1 | T
+Mon Dieu, je me repens de tout cœur de tous mes péchés et je les déteste, parce qu’en péchant je n’ai pas seulement mérité les châtiments que Vous avez justement établis, mais surtout parce que je Vous ai offensé, Vous, le Souverain Bien, digne d’être aimé par-dessus toutes choses. C’est pourquoi je prends la ferme résolution, avec le secours de votre grâce, de ne plus pécher à l’avenir et de fuir les occasions prochaines du péché. Ainsi soit-il.
+@17.2 | T
+GLORIA
+@17.3 | DO + T
+Gloire à Dieu au plus haut des cieux. Et paix sur la terre aux hommes de bonne volonté. Nous vous louons, nous vous bénissons, nous vous adorons, nous vous glorifions. Nous vous rendons grâces pour votre immense gloire. Seigneur Dieu, Roi du ciel, Dieu le Père tout-puissant. Seigneur Fils unique, Jésus-Christ. Seigneur Dieu, Agneau de Dieu, Fils du Père. Vous qui ôtez les péchés du monde, ayez pitié de nous. Vous qui ôtez les péchés du monde, recevez notre prière. Vous qui siégez à la droite du Père, ayez pitié de nous. Car vous seul êtes saint, vous seul êtes le Seigneur, vous seul êtes le Très-Haut, Jésus-Christ, avec le Saint-Esprit, dans la gloire de Dieu le Père. Ainsi soit-il.
+@19.0 | T
+L’ARMURE DE DIEU
+@19.1 | T
+Ô Cuirasse du Sang du Rédempteur, défendez-moi dans toutes mes voies et dans les combats spirituels ; enveloppez mes pensées, mes forces et mes sens de votre cuirasse protectrice ; répandez votre Vertu dans mon corps. Que les flèches enflammées du malin ne me touchent ni dans mon corps ni dans mon âme ; que ni poison, ni sortilège, ni occultisme ne me nuisent ; qu’aucun esprit, incarné ou incorporel, ne me trouble. Que Satan et les légions des méchants fuient loin de moi, à la vue de la protection de la cuirasse de votre Sang. De tout mal et de tout danger délivrez-moi, ô glorieux Sang du Rédempteur, afin que je puisse accomplir la mission qui m’est confiée et donner gloire à Dieu. Je me consacre librement et volontiers, moi et ma famille, à la puissance de votre Sang rédempteur. Seigneur Jésus, délivrez-moi, ma famille et tous mes proches de tout mal et de tout danger. Ainsi soit-il.
+@21.0 | T
+LETTRE AUX ÉPHÉSIENS
+6, 10–18
+@21.1 | DO (v. 10-17) + T (v. 18)
+Frères, fortifiez-vous dans le Seigneur et dans sa vertu toute-puissante. Revêtez-vous de l’armure de Dieu, afin de pouvoir résister aux embûches du diable. Car nous n’avons pas à lutter contre la chair et le sang, mais contre les princes, contre les puissances, contre les dominateurs de ce monde de ténèbres, contre les esprits mauvais répandus dans l’air. C’est pourquoi prenez l’armure de Dieu, afin de pouvoir résister au jour mauvais, et rester parfaits en toute chose. Soyez donc fermes, les reins ceints de la vérité, revêtus de la cuirasse de justice et les sandales aux pieds, prêts à annoncer l’Évangile de paix. Et surtout, prenez le bouclier de la foi, par lequel vous pourrez éteindre tous les traits enflammés du Malin. Prenez aussi le casque du salut, et le glaive de l’Esprit, qui est la parole de Dieu. Priez en tout temps dans l’Esprit, par toutes sortes de prières et de supplications ; veillez à cela avec une entière persévérance, et priez pour tous les saints.
+@23.0 | T
+PSAUME 90
+hébr. 91
+@23.1 | DO
+Celui qui habite sous l’assistance du Très-Haut demeurera sous la protection du Dieu du Ciel. Il dira au Seigneur : Vous êtes mon défenseur et mon refuge. Il est mon Dieu ; j’espérerai en Lui. Car c’est Lui qui m’a délivré du piège du chasseur, et de la parole âpre et piquante. Il te mettra à l’ombre sous Ses épaules, et sous Ses ailes tu seras plein d’espoir. Sa vérité t’environnera comme un bouclier ; tu ne craindras pas les frayeurs de la nuit, ni la flèche qui vole pendant le jour, ni les maux qui s’avancent dans les ténèbres, ni les attaques du démon de midi. Mille tomberont à ton côté, et dix mille à ta droite ; mais la mort n’approchera pas de toi. Et même tu contempleras de tes yeux, et tu verras le châtiment des pécheurs. Car tu as dit : Vous êtes, Seigneur, mon espérance. Tu as fait du Très-Haut ton refuge. Le mal ne viendra pas jusqu’à toi, et les fléaux ne s’approcheront pas de ta tente. Car Il a commandé pour toi à Ses Anges de te garder dans toutes tes voies. Ils te porteront dans leurs mains, de peur que tu heurtes le pied contre la pierre. Tu marcheras sur l’aspic et sur le basilic, et tu fouleras aux pieds le lion et le dragon. Parce qu’il a espéré en Moi, Je le délivrerai ; Je le protégerai, parce qu’il a connu Mon Nom. Il criera vers Moi, et Je l’exaucerai ; Je suis avec lui dans la tribulation ; Je le sauverai et Je le glorifierai. Je le comblerai de jours, et Je lui ferai voir Mon salut.
+@26.0 | T
+À SAINT MICHEL ARCHANGE
+@26.1 | U
+Saint Michel Archange, défendez-nous dans le combat ; soyez notre secours contre la méchanceté et les embûches du démon. Que Dieu lui commande, nous le demandons en suppliant ; et vous, Prince de la milice céleste, par la puissance divine, précipitez en enfer Satan et les autres esprits mauvais qui parcourent le monde pour la perte des âmes. Ainsi soit-il.
+@29.0 | T
+CROIX DE SAINT BENOÎT
+@29.1 | T
+Que la sainte Croix soit ma lumière,
+que jamais le dragon ne soit mon guide.
+Retire-toi, Satan !
+Ne me persuade jamais de choses vaines :
+ce que tu m’offres est mauvais,
+bois toi-même ton poison !
+@32.0 | T
+CROIX DE SAINT ZACHARIE
+@34 | T
+Contre la peste
+@35.0 | T
+Que la Croix du Christ me sauve.
+@35.1 | T
+Que le zèle de votre maison me délivre.
+@35.2 | T
+La Croix du Christ vainc, règne, commande ; par le signe de la Croix, délivrez-moi, Seigneur, de cette peste.
+@35.3 | T
+Mon Dieu, chassez la peste de ce lieu et délivrez-moi.
+@35.4 | T
+Entre vos mains je remets mon esprit, mon cœur et mon corps.
+@35.5 | T
+Avant le ciel et la terre Dieu était, et Dieu est puissant pour me délivrer de cette peste.
+@35.6 | T
+La Croix du Christ est puissante pour chasser la peste de ce lieu et de mon corps.
+@35.7 | T
+Il est bon d’attendre en silence le secours de Dieu, afin qu’il chasse la peste loin de moi.
+@35.8 | T
+J’ai incliné mon cœur à accomplir vos ordonnances ; que je ne sois pas confondu, car je vous invoque.
+@35.9 | T
+J’ai porté envie aux injustes, voyant la prospérité des méchants, et j’ai espéré en vous.
+@35.10 | T
+Que la Croix du Christ mette en fuite les démons, chasse l’air corrompu et la peste.
+@35.11 | T
+Je suis le salut, dit le Seigneur ; appelez-moi et je vous exaucerai, et je vous délivrerai de cette peste.
+@35.12 | T
+Un abîme appelle un autre abîme, et de votre voix vous avez chassé les démons : délivrez-moi de cette peste.
+@35.13 | T
+Heureux l’homme dont l’espérance est le nom du Seigneur, et qui ne se tourne pas vers les vanités et les folies mensongères.
+@35.14 | T
+Que la Croix du Christ, autrefois opprobre et mépris et maintenant gloire et noblesse, soit mon salut et chasse loin de moi le diable, l’air corrompu et la peste.
+@35.15 | T
+Que le zèle pour l’honneur de Dieu me convertisse avant que je meure, et en votre nom sauvez-moi de cette peste.
+@37.0 | T
+Que le signe de la Croix délivre le peuple de Dieu, et de cette peste ceux qui se confient en elle.
+@37.1 | T
+Est-ce là ce que vous rendez au Seigneur, peuple insensé et sans sagesse ? Accomplissez vos vœux envers le Très-Haut.
+@37.2 | T
+Que ma langue s’attache à mon palais si je ne vous bénis pas : délivrez ceux qui espèrent en vous ; en vous je me confie, délivrez-moi, ô Dieu, de cette peste et de ce lieu où votre nom est invoqué.
+@37.3 | T
+Il y eut des ténèbres sur toute la terre à votre mort, Seigneur mon Dieu : que le pouvoir du diable devienne incertain et ténébreux, car c’est pour cela que le Fils de Dieu est venu, pour détruire les œuvres du diable ; chassez par votre puissance de ce lieu et de moi, votre serviteur, cette peste, et que l’air corrompu s’éloigne de moi dans les ténèbres extérieures.
+@37.4 | T
+Que la Croix du Christ nous défende et chasse la peste de ce lieu et de moi, votre serviteur, car vous êtes bon et miséricordieux, plein de compassion et fidèle.
+@37.5 | T
+Heureux l’homme qui ne se tourne pas vers les vanités et les folies mensongères : au jour du malheur le Seigneur le délivrera. Seigneur, en vous j’ai espéré : délivrez-moi de cette peste.
+@37.6 | T
+Le Seigneur est devenu mon refuge, car j’ai espéré en vous : délivrez-moi de cette peste.
+@37.7 | T
+Tournez-vous vers moi et ayez pitié de moi, Seigneur mon Dieu Adonaï, de votre sainte demeure de majesté, et dans votre miséricorde délivrez-moi de cette peste.
+@37.8 | T
+Vous êtes mon salut : guérissez-moi et je serai guéri, sauvez-moi et je serai sauvé.
+@41 | T
+Prières d’introduction au Rosaire
+@44.0 | T
+Venez, Esprit Saint
+@44.1 | T
+Venez, Esprit Saint, et envoyez du ciel un rayon de votre lumière. Venez, père des pauvres, venez, dispensateur des dons, venez, lumière des cœurs. Consolateur parfait, doux hôte de l’âme, très doux réconfort. Dans la fatigue, repos ; dans l’ardeur, fraîcheur ; dans les pleurs, consolation. Ô lumière bienheureuse, remplissez l’intime du cœur de vos fidèles. Sans votre force, il n’y a rien dans l’homme, rien qui soit sans faute. Lavez ce qui est souillé, arrosez ce qui est aride, guérissez ce qui est blessé. Assouplissez ce qui est raide, réchauffez ce qui est froid, redressez ce qui est dévoyé. Donnez à vos fidèles, qui se confient en vous, les sept dons sacrés. Donnez le mérite de la vertu, donnez la mort heureuse, donnez la joie éternelle. Ainsi soit-il.
+@46 | T
+Indulgence : 5 ans ; plénière chaque mois
+@48.0 | T
+SALUT, Ô REINE
+@48.1 | DO
+Salut, ô Reine, Mère de Miséricorde ! Notre vie, notre douceur, notre espoir, salut ! Vers vous, nous crions dans notre exil, fils d’Ève. Vers vous nous soupirons, gémissant et pleurant, dans cette vallée de larmes. Ô vous donc, notre avocate, tournez vers nous vos yeux compatissants. Et Jésus, le fruit béni de vos entrailles, après notre exil, montrez-le-nous. Ô clémente, ô bonne, ô douce Vierge Marie.
+V. Rendez-moi digne de vous louer, ô Vierge sainte.
+R. Donnez-moi de la force contre vos ennemis.
+@50 | T
+Indulgence : 5 ans ; 7 ans au mois de mai ; plénière chaque mois
+@52.0 | T
+PRIONS
+@52.1 | T
+Ô Dieu tout-puissant, tandis que nous méditons les vénérables mystères du très saint Rosaire, que votre Église a consacrés avec foi en l’honneur de la Mère de Dieu, toujours Vierge Marie, accompagnez-les de votre bienveillante faveur : afin que vous montriez à tous ceux qui espèrent en Vous le don de votre secours, et que l’on obtienne la vertu des mystères et l’effet de nos vœux. Par le même Christ notre Seigneur. Ainsi soit-il.
+@54.0 | T
+OFFRANDE À LA VIERGE DE POMPÉI
+@54.1 | T
+Ô Marie, Reine du Rosaire, dispensatrice de grâces dans la Vallée de Pompéi, douce Dame de mon cœur, accueillez aujourd’hui cette couronne que je Vous offre, afin que Vous daigniez dilater votre Amour dans mon cœur et dans le cœur de tous ceux qui Vous honorent par cet hommage. Je voudrais que le monde entier connaisse vos prodiges et vos grâces depuis votre très cher Sanctuaire de Pompéi, afin que le monde entier Vous aime et fasse l’expérience de la puissance de votre intercession, qui est le fruit de votre abondante miséricorde. Faites que tous les pécheurs de la terre viennent à vos pieds et, repentants, trouvent Jésus, source de paix et de vrai bonheur ; et, par votre intercession, faites que moi aussi, au terme de ma vie, je Le trouve. Mon Ange gardien, saint Dominique mon père et sainte Catherine ma mère, saint Michel Archange et vous tous, neuf Chœurs des Anges, ravivez en moi les plaies de Jésus-Christ et revêtez Marie d’une précieuse couronne.
+@58 | T
+Récitation du Saint Rosaire
+@61 | T
+Pour la récitation du Rosaire : 5 ans ; plénière chaque mois
+@65.0 | T
+Ô DIEU, VENEZ À MON AIDE
+@65.1 | DO
+V. Dieu, venez à mon aide.
+R. Seigneur, hâtez-vous de me secourir.
+@67.0 | T
+GLOIRE AU PÈRE
+@67.1 | DO
+Gloire au Père, au Fils et au Saint-Esprit. Comme il était au commencement, maintenant et toujours, et dans les siècles des siècles. Ainsi soit-il.
+@69.0 | T
+ANGE DE DIEU
+@69.1 | U
+Ange de Dieu, qui êtes mon gardien, éclairez-moi, gardez-moi, dirigez-moi et gouvernez-moi, moi que la bonté céleste vous a confié. Ainsi soit-il.
+@71 | T
+Indulgence : 300 jours ; plénière chaque mois et à la fête des Anges gardiens
+@75 | T
+Au commencement du Saint Rosaire
+@77.0 | T
+CREDO
+Sur le Crucifix
+@77.1 | DO
+Je crois en un seul Dieu, le Père tout-puissant, Créateur du ciel et de la terre, de l’univers visible et invisible. Et en un seul Seigneur Jésus-Christ, le Fils unique de Dieu, né du Père avant tous les siècles. Dieu de Dieu, Lumière de Lumière, vrai Dieu de vrai Dieu. Engendré, non pas créé, consubstantiel au Père, et par qui tout a été fait. Pour nous, les hommes, et pour notre salut, il est descendu des cieux (on s’agenouille) : il a pris chair de la Vierge Marie par l’Esprit Saint, et s’est fait homme. Crucifié aussi pour nous, il a souffert sous Ponce Pilate et a été enseveli. Il est ressuscité le troisième jour, conformément aux Écritures. Et il est monté au ciel : il siège à la droite du Père. Il reviendra dans la gloire pour juger les vivants et les morts ; et son règne n’aura pas de fin. Je crois en l’Esprit Saint, qui est Seigneur et qui donne la vie ; il procède du Père et du Fils. Avec le Père et le Fils, il reçoit même adoration et même gloire ; il a parlé par les prophètes. Je crois l’Église, qui est une, sainte, catholique et apostolique. Je reconnais un seul baptême pour la rémission des péchés. Et j’attends la résurrection des morts et la vie du monde à venir. Ainsi soit-il.
+@79.0 | T
+NOTRE PÈRE
+Au premier gros grain
+@79.1 | DO
+Notre Père, qui êtes aux cieux, que votre nom soit sanctifié, que votre règne arrive, que votre volonté soit faite sur la terre comme au ciel. Donnez-nous aujourd’hui notre pain quotidien. Pardonnez-nous nos offenses comme nous pardonnons à ceux qui nous ont offensés. Et ne nous laissez pas succomber à la tentation. Mais délivrez-nous du mal.
+@81.0 | T
+ACTE DE FOI
+Au premier petit grain
+@81.1 | T + DO
+Seigneur Dieu, je crois fermement et je professe toutes et chacune des vérités que la sainte Église catholique propose, parce que Vous, ô Dieu, les avez toutes révélées, Vous qui êtes la Vérité et la Sagesse éternelles, qui ne pouvez ni tromper ni être trompé. Dans cette foi je veux vivre et mourir.
+Je vous salue, Marie, pleine de grâce, le Seigneur est avec vous ; vous êtes bénie entre toutes les femmes, et Jésus, le fruit de vos entrailles, est béni. Sainte Marie, Mère de Dieu, priez pour nous, pauvres pécheurs, maintenant et à l’heure de notre mort. Ainsi soit-il.
+@83.0 | T
+ACTE D’ESPÉRANCE
+Au deuxième petit grain
+@83.1 | T + DO
+Seigneur Dieu, j’espère de votre grâce le pardon de tous mes péchés et, après cette vie, le bonheur éternel, parce que Vous l’avez promis, Vous qui êtes infiniment puissant, fidèle, bon et miséricordieux. Dans cette espérance je veux vivre et mourir.
+Je vous salue, Marie, pleine de grâce, le Seigneur est avec vous ; vous êtes bénie entre toutes les femmes, et Jésus, le fruit de vos entrailles, est béni. Sainte Marie, Mère de Dieu, priez pour nous, pauvres pécheurs, maintenant et à l’heure de notre mort. Ainsi soit-il.
+@83.2 | T
+ACTE DE CHARITÉ
+Au troisième petit grain
+@83.3 | T + DO
+Seigneur Dieu, je Vous aime par-dessus toutes choses, et mon prochain pour l’amour de Vous, parce que Vous êtes le Bien souverain, infini et très parfait, digne de tout amour. Dans cette charité je veux vivre et mourir.
+Je vous salue, Marie, pleine de grâce, le Seigneur est avec vous ; vous êtes bénie entre toutes les femmes, et Jésus, le fruit de vos entrailles, est béni. Sainte Marie, Mère de Dieu, priez pour nous, pauvres pécheurs, maintenant et à l’heure de notre mort. Ainsi soit-il.
+@85.0 | T
+GLOIRE AU PÈRE
+Au deuxième gros grain
+@85.1 | DO
+Gloire au Père, au Fils et au Saint-Esprit. Comme il était au commencement, maintenant et toujours, et dans les siècles des siècles. Ainsi soit-il.
+@87.0 | T
+SOUVENEZ-VOUS
+À la croisée
+@87.1 | U
+Souvenez-vous, ô très pieuse Vierge Marie, qu’on n’a jamais entendu dire qu’aucun de ceux qui ont eu recours à votre protection, imploré votre assistance, réclamé votre secours, ait été abandonné. Animé d’une pareille confiance, ô Vierge des vierges, ô ma Mère, je cours vers vous ; gémissant sous le poids de mes péchés, je me prosterne à vos pieds. Ô Mère du Verbe incarné, ne méprisez pas mes prières, mais écoutez-les favorablement et daignez les exaucer.
+@89 | T
+Indulgence : 3 ans ; plénière chaque mois
+@91 | T (poème conservé en italien)
+De Dante, « Paradis » XXXIII – prière de saint Bernard à la Vierge (original italien)
+@114 | T
+Forme générale du Rosaire
+@116.0 | T
+AUX GROS GRAINS
+@116.1 | DO
+=@79.1
+@118.0 | T
+AUX PETITS GRAINS
+@118.1 | DO
+Je vous salue, Marie, pleine de grâce, le Seigneur est avec vous ; vous êtes bénie entre toutes les femmes, et Jésus, le fruit de vos entrailles, est béni. Sainte Marie, Mère de Dieu, priez pour nous, pauvres pécheurs, maintenant et à l’heure de notre mort. Ainsi soit-il.
+@120.0 | T
+À LA FIN DE LA DIZAINE
+@120.1 | DO
+=@67.1
+@122.0 | T
+Ô MON JÉSUS
+@122.1 | U
+Ô mon Jésus, pardonnez-nous nos péchés, préservez-nous du feu de l’enfer, conduisez au ciel toutes les âmes, surtout celles qui ont le plus besoin de votre miséricorde. Ainsi soit-il.
+@124.0 | T
+ACTE DE RÉPARATION
+@124.1 | T
+Mon Dieu, je crois en Vous, je Vous adore, j’espère en Vous et je Vous aime. Je Vous demande pardon pour ceux qui ne croient pas, ne Vous adorent pas, n’espèrent pas en Vous et ne Vous aiment pas. Très Sainte Trinité, Père, Fils et Saint-Esprit, je Vous adore profondément et je Vous offre le Corps, le Sang, l’Âme et la Divinité très précieux de votre Fils bien-aimé, notre Seigneur Jésus-Christ, présent dans tous les tabernacles de la terre, en réparation des outrages, des sacrilèges et des indifférences par lesquels Lui-même est offensé. Et par les mérites infinis de son Très Saint Cœur et par l’intercession du Cœur Immaculé de Marie, je Vous supplie pour la conversion des pauvres pécheurs. Ainsi soit-il.
+@124.3 | U
+Jésus, Marie, Joseph !
+@126 | T
+Indulgence : 7 ans ; plénière chaque mois
+@127.1 | T
+Jésus doux et humble de cœur, rendez notre cœur semblable au vôtre.
+@129 | T
+Indulgence : 500 jours ; plénière chaque mois
+@130.1 | T
+Tout pour vous, Cœur très sacré de Jésus.
+@131 | T
+Indulgence : 300 jours
+@132.1 | T
+Doux Cœur de mon Jésus, faites que je vous aime toujours davantage.
+@134 | T
+Indulgence : 300 jours ; plénière chaque mois
+@135.1 | T
+Doux Cœur de Marie, soyez mon salut.
+@137 | T
+Indulgence : 300 jours ; plénière chaque mois
+@138.1 | T
+Bénie soit la sainte et immaculée Conception de la bienheureuse Vierge Marie, Mère de Dieu.
+@140 | T
+Indulgence : 300 jours ; plénière chaque mois
+@141.1 | T
+Ô Marie, conçue sans péché, priez pour nous qui avons recours à vous.
+@143 | T
+Indulgence : 300 jours ; plénière chaque mois
+@144.1 | T
+Reine du Très Saint Rosaire, priez pour nous.
+@146 | T
+Indulgence : 300 jours
+@147.1 | T
+Marie, Mère de grâce,
+Mère de miséricorde,
+défendez-nous de l’ennemi
+et accueillez-nous à l’heure de la mort.
+@149 | T
+Indulgence : 300 jours ; plénière chaque mois
+@150.1 | T
+Souvenez-vous, Vierge Mère de Dieu, quand vous serez en présence du Seigneur, de parler en notre faveur et de détourner de nous son indignation.
+@152 | T
+Indulgence : 300 jours ; plénière chaque mois
+@156 | T
+Mystères joyeux
+@158 | T
+Lundi et jeudi
+@159.0 | T
+QUE VOUS, Ô VIERGE, AVEZ CONÇU.
+Premier mystère
+@159.1 | T
+Dans le premier mystère joyeux, nous contemplons comment l’archange Gabriel annonça à la très sainte Marie qu’elle serait la Mère de notre Seigneur Jésus-Christ (Lc 1, 26-38).
+Ô Marie, lis immaculé de pureté, par cette joie que vous avez éprouvée quand, à l’annonce de l’archange Gabriel, vous êtes devenue Mère de Dieu, obtenez-moi la vertu de pureté et d’humilité, afin que je devienne un digne enfant de vous et frère de Jésus-Christ.
+@161.0 | T
+QUE VOUS, Ô VIERGE, AVEZ PORTÉ EN VISITANT ÉLISABETH.
+Deuxième mystère
+@161.1 | T
+Dans le deuxième mystère joyeux, nous contemplons comment la très sainte Vierge visita sainte Élisabeth et demeura avec elle trois mois (Lc 1, 39-56).
+Ô Marie, Mère de grâce et de charité, par cette joie que vous avez éprouvée quand, en visitant sainte Élisabeth, vous avez apporté l’allégresse dans la maison de Zacharie et que le Baptiste fut sanctifié au son de votre voix, visitez mon âme ; faites-lui entendre le son de votre voix de Mère, et remplissez-la d’amour envers Dieu et envers le prochain.
+@164.0 | T
+QUE VOUS, Ô VIERGE, AVEZ ENGENDRÉ.
+Troisième mystère
+@164.1 | T
+Dans le troisième mystère joyeux, nous contemplons comment, le temps venu, la Vierge Marie mit au monde notre Rédempteur Jésus-Christ dans la ville de Bethléem (Lc 2, 1-7).
+Ô Marie, miroir d’humilité et de pauvreté, par cette joie que vous avez éprouvée quand, repoussée par les Bethléémites et contrainte de vous réfugier dans une étable froide et obscure, vous y avez donné le jour au divin Rédempteur, faites que, aimant le mépris et la pauvreté, je demeure fidèle à la Grâce et que, par les bonnes œuvres, je mérite d’obtenir le salut éternel.
+@166.0 | T
+QUE VOUS, Ô VIERGE, AVEZ PRÉSENTÉ AU TEMPLE.
+Quatrième mystère
+@166.1 | T
+Dans le quatrième mystère joyeux, nous contemplons comment la très sainte Marie, le jour de sa Purification, présenta au Temple Jésus-Christ notre Seigneur, dans les bras du saint vieillard Siméon (Lc 2, 22-32).
+Ô Marie, parfait exemple d’obéissance et de sacrifice, qui, Médiatrice entre Dieu et les hommes, avez offert pour nous Jésus à l’Éternel Père : posez votre Enfant sur mon cœur, afin qu’avec vous je Lui offre le sacrifice de mes peines et de moi-même.
+@169.0 | T
+QUE VOUS, Ô VIERGE, AVEZ RETROUVÉ AU TEMPLE.
+Cinquième mystère
+@169.1 | T
+Dans le cinquième mystère joyeux, nous contemplons comment la Vierge Marie, ayant perdu son Fils et l’ayant cherché trois jours, le retrouva le troisième jour au Temple, au milieu des docteurs, disputant, à l’âge de douze ans (Lc 2, 41-52).
+Ô Marie, splendide exemple de patience, par cette joie que vous avez éprouvée quand, après trois jours de recherche angoissée, vous avez retrouvé Jésus au Temple : faites que moi aussi, vous imitant, cherchant Jésus avec une amoureuse douleur à chaque moment de ma vie, je le retrouve enfin entre vos bras à l’heure de ma mort, pour ne plus le perdre jamais.
+@173 | T
+Mystères douloureux
+@175 | T
+Mardi et vendredi
+@176.0 | T
+QUI A SUÉ SANG.
+Premier mystère
+@176.1 | T
+Dans le premier mystère douloureux, nous contemplons comment notre Seigneur Jésus-Christ, priant au jardin, sua du sang (Mc 14, 32-42).
+Ô Vierge des Douleurs, par l’angoisse de cette nuit très triste où Jésus, agonisant au jardin des Oliviers, versa une abondante sueur de sang pour mes ingratitudes et, trahi, fut lié comme un coupable : obtenez-moi une parfaite douleur de mes péchés et la persévérance dans la prière, afin que je ne trahisse plus jamais le très aimable Cœur de Jésus.
+@178.0 | T
+QUI A ÉTÉ FLAGELLÉ.
+Deuxième mystère
+@178.1 | T
+Dans le deuxième mystère douloureux, nous contemplons comment notre Seigneur Jésus-Christ fut flagellé dans la maison de Pilate par d’innombrables et très cruels coups (Mc 15, 12-15).
+Ô Mère très affligée, par la douleur que vous avez souffert en voyant votre Fils, Innocent et Saint, publiquement dépouillé et déchiré jusqu’au sang par d’âpres fouets, obtenez-moi l’esprit de véritable pénitence, et la vertu de chasteté et de mortification des sens, dont les péchés furent cause de la flagellation de Jésus.
+@181.0 | T
+QUI A ÉTÉ COURONNÉ D’ÉPINES.
+Troisième mystère
+@181.1 | T
+Dans le troisième mystère douloureux, nous contemplons comment notre Seigneur Jésus-Christ fut couronné d’épines très aiguës (Jn 19, 2-4).
+Ô Mère des Douleurs, par cet atroce tourment qui transperça votre Cœur quand vous avez vu Jésus, Roi de gloire, devenu Roi de douleur, couronné d’épines et d’ignominies, un roseau dans les mains, exposé aux railleries du peuple : ceignez de ces épines mon intelligence et mon cœur, afin que je ne l’offense plus par des pensées et des affections dépravées ; et obtenez-moi la pureté de l’esprit et la droite intention dans l’action.
+@183.0 | T
+QUI A PORTÉ LA CROIX.
+Quatrième mystère
+@183.1 | T
+Dans le quatrième mystère douloureux, nous contemplons comment notre Seigneur Jésus-Christ fut condamné à mort et, pour sa plus grande ignominie et douleur, le lourd bois de la Croix fut posé sur ses épaules (Jn 19, 14-18).
+Ô Mère désolée, par le martyre de votre Cœur quand vous avez rencontré votre Fils accablé sous le poids de la Croix, qui marquait de son Sang les chemins du Calvaire : faites que, attaché à la Croix de Jésus, je Le suive avec courage, portant chaque jour la croix de mes peines avec douceur et une parfaite conformité à la Volonté de Dieu.
+@186.0 | T
+QUI A ÉTÉ CRUCIFIÉ.
+Cinquième mystère
+@186.1 | T
+Dans le cinquième mystère douloureux, nous contemplons comment notre Seigneur Jésus-Christ, arrivé au mont Calvaire, fut dépouillé de ses vêtements, et, cloué à la Croix par de très cruels clous, mourut en présence de sa Mère très affligée (Jn 19, 25-30).
+Ô Reine des Martyrs, par l’extrême tourment de votre Cœur quand vous avez vu Jésus mourir sur la Croix, au milieu de mille douleurs, abandonné et sans réconfort : faites que je meure à moi-même, au monde et au péché, et que je vive seulement dans le Cœur de Jésus, abandonné entre ses Très Saints Bras.
+@190 | T
+Mystères glorieux
+@192 | T
+Mercredi et samedi
+@193.0 | T
+QUI EST RESSUSCITÉ D’ENTRE LES MORTS.
+Premier mystère
+@193.1 | T
+Dans le premier mystère glorieux, nous contemplons comment notre Seigneur Jésus-Christ, le troisième jour après sa mort, ressuscita glorieusement (Mt 28, 1-10).
+Ô très Sainte Mère de Dieu, par cette joie que vous avez éprouvée en voyant Jésus ressuscité d’entre les morts, enveloppé de gloire, obtenez-moi, je vous en prie, que moi aussi je ressuscite de la mort du péché à la vie de la Grâce et de la Foi, et que j’y persévère jusqu’au dernier souffle de ma vie.
+@195.0 | T
+QUI EST MONTÉ AU CIEL.
+Deuxième mystère
+@195.1 | T
+Dans le deuxième mystère glorieux, nous contemplons comment notre Seigneur Jésus-Christ, le quarantième jour après sa Résurrection, monta dans la gloire du ciel (Lc 24, 50-53).
+Ô Reine suprême des Cieux, par cette joie que vous avez éprouvée en voyant Jésus monter triomphant au Ciel, comme Roi de l’univers et notre Avocat auprès du Père : obtenez-moi aussi sa bénédiction, qui de pécheur me change en saint et, me détournant de toute affection terrestre, allume en moi, par le don de l’espérance, le désir du Paradis.
+@198.0 | T
+QUI A ENVOYÉ LE SAINT-ESPRIT.
+Troisième mystère
+@198.1 | T
+Dans le troisième mystère glorieux, nous contemplons comment notre Seigneur Jésus-Christ envoya du Ciel le Saint-Esprit sur les Apôtres, dix jours après son Ascension (Ac 2, 1-4).
+Ô Reine de l’univers, par la joie que vous avez ressentie quand le Saint-Esprit descendit sur vous et sur les Apôtres : faites qu’Il vienne dans mon âme, et la remplisse de ses dons et de ses fruits célestes : la Charité, la Joie, la Patience et la Paix du cœur.
+@200.0 | T
+QUI VOUS A ASSUMÉE AU CIEL.
+Quatrième mystère
+@200.1 | T
+Dans le quatrième mystère glorieux, nous contemplons comment la Vierge Marie, sa vie terrestre achevée, fut assumée au ciel par les Anges (Ap 12, 1-4).
+Ô Reine, Dame des Anges, par cette joie que vous avez ressentie quand, parmi les Chœurs Angéliques, vous avez été élevée par votre Fils, en âme et en corps, à la Gloire du Paradis : venez, je vous en prie, avec Jésus auprès de moi à l’heure de la mort, pour m’aider et me conduire avec vous au bonheur éternel.
+@203.0 | T
+QUI VOUS A COURONNÉE DANS LES CIEUX.
+Cinquième mystère
+@203.1 | T
+Dans le cinquième mystère glorieux, nous contemplons comment la Vierge Marie, exaltée au-dessus de tous les Saints, fut couronnée dans les cieux par le Seigneur comme Reine des Anges et des hommes (Ps 45, 10).
+Ô Dame de tous les Saints, honneur et joie du genre humain, par la joie que vous avez éprouvée quand, par la Très Sainte Trinité, vous avez été couronnée Reine du ciel et de la terre : embrasez mon cœur de votre amour et de l’amour de Dieu, afin que je vous aime et vous serve sur la terre, et qu’après cette vie je vous glorifie au ciel, Reine de mon cœur.
+@207.0 | T
+LE MAGNIFICAT
+À la croisée
+@207.1 | DO
+Mon âme glorifie le Seigneur.
+Et mon esprit a tressailli d’allégresse en Dieu, mon Sauveur,
+Parce qu’Il a jeté les yeux sur la bassesse de Sa servante. Car voici que, désormais, toutes les générations me diront bienheureuse,
+Parce que Celui qui est puissant a fait en moi de grandes choses, et Son nom est saint ;
+et Sa miséricorde se répand d’âge en âge sur ceux qui Le craignent.
+Il a déployé la force de Son bras, Il a dispersé ceux qui s’enorgueillissaient dans les pensées de leur cœur.
+Il a renversé les puissants de leur trône, et il a élevé les humbles.
+Il a rempli de biens les affamés, et il a renvoyé les riches les mains vides.
+Il a relevé Israël, Son serviteur, se souvenant de Sa miséricorde :
+selon ce qu’Il avait dit à nos pères, à Abraham et sa race pour toujours.
+@209 | T
+Indulgence : 3 ans ; plénière chaque mois
+@222 | T
+Litanies de Lorette
+@224.0 | T
+Seigneur, ayez pitié de nous.
+@224.1 | T
+Christ, ayez pitié de nous.
+@224.2 | T
+Seigneur, ayez pitié de nous.
+@224.3 | T
+Christ, écoutez-nous.
+@224.4 | T
+Christ, exaucez-nous.
+@224.5 | T
+Père céleste, qui êtes Dieu, ayez pitié de nous.
+@224.6 | T
+Fils, Rédempteur du monde, qui êtes Dieu, ayez pitié de nous.
+@224.7 | T
+Esprit Saint, qui êtes Dieu, ayez pitié de nous.
+@224.8 | T
+Trinité sainte, qui êtes un seul Dieu, ayez pitié de nous.
+@225 | T
+À chaque invocation : priez pour nous
+@226.0 | U
+Sainte Marie,
+@226.1 | U
+Sainte Mère de Dieu,
+@226.2 | U
+Sainte Vierge des vierges,
+@226.3 | U
+Mère du Christ,
+@226.4 | U
+Mère de la divine grâce,
+@226.5 | U
+Mère très pure,
+@226.6 | U
+Mère très chaste,
+@226.7 | U
+Mère toujours vierge,
+@226.8 | U
+Mère immaculée,
+@226.9 | U
+Mère digne d’amour,
+@226.10 | U
+Mère admirable,
+@226.11 | U
+Mère du bon conseil,
+@226.12 | U
+Mère du Créateur,
+@226.13 | U
+Mère du Sauveur,
+@226.14 | U
+Vierge très prudente,
+@226.15 | U
+Vierge digne de vénération,
+@226.16 | U
+Vierge digne de louange,
+@226.17 | U
+Vierge puissante,
+@226.18 | U
+Vierge clémente,
+@226.19 | U
+Vierge fidèle,
+@226.20 | U
+Miroir de justice,
+@226.21 | U
+Siège de la sagesse,
+@226.22 | U
+Cause de notre joie,
+@226.23 | U
+Vase spirituel,
+@226.24 | U
+Vase d’honneur,
+@226.25 | U
+Vase insigne de dévotion,
+@226.26 | U
+Rose mystique,
+@226.27 | U
+Tour de David,
+@228.0 | U
+Tour d’ivoire,
+@228.1 | U
+Maison d’or,
+@228.2 | U
+Arche d’alliance,
+@228.3 | U
+Porte du ciel,
+@228.4 | U
+Étoile du matin,
+@228.5 | U
+Salut des infirmes,
+@228.6 | U
+Refuge des pécheurs,
+@228.7 | U
+Consolatrice des affligés,
+@228.8 | U
+Secours des chrétiens,
+@228.9 | U
+Reine des Anges,
+@228.10 | U
+Reine des Patriarches,
+@228.11 | U
+Reine des Prophètes,
+@228.12 | U
+Reine des Apôtres,
+@228.13 | U
+Reine des Martyrs,
+@228.14 | U
+Reine des Confesseurs,
+@228.15 | U
+Reine des Vierges,
+@228.16 | U
+Reine de tous les Saints,
+@228.17 | U
+Reine conçue sans le péché originel,
+@228.18 | U
+Reine élevée au ciel,
+@228.19 | U
+Reine du très saint Rosaire,
+@228.20 | U
+Reine de la paix,
+@228.21 | U
+Agneau de Dieu, qui ôtez les péchés du monde, pardonnez-nous, Seigneur.
+@228.22 | U
+Agneau de Dieu, qui ôtez les péchés du monde, exaucez-nous, Seigneur.
+@228.23 | U
+Agneau de Dieu, qui ôtez les péchés du monde, ayez pitié de nous.
+@230 | T
+Indulgence : 7 ans ; plénière chaque mois
+@250 | T
+Litanie de la B. Vierge Marie — Ordre des Prêcheurs
+@252.0 | T
+Seigneur, ayez pitié de nous.
+@252.1 | T
+Christ, ayez pitié de nous.
+@252.2 | T
+Seigneur, ayez pitié de nous.
+@252.3 | T
+Christ, écoutez-nous.
+@252.4 | T
+Christ, exaucez-nous.
+@252.5 | T
+Père céleste, qui êtes Dieu, ayez pitié de nous.
+@252.6 | T
+Fils, Rédempteur du monde, qui êtes Dieu, ayez pitié de nous.
+@252.7 | T
+Esprit Saint, qui êtes Dieu, ayez pitié de nous.
+@252.8 | T
+Trinité sainte, qui êtes un seul Dieu, ayez pitié de nous.
+@253 | T
+Avant chaque invocation on dit « Sainte Marie » et on conclut « priez pour nous »
+@254 | T
+Lundi
+@255.0 | T
+espérance des malheureux et douce consolation des affligés,
+@255.1 | T
+très sainte Mère du Christ,
+@255.2 | T
+Vierge Mère de Dieu,
+@255.3 | T
+Mère sans noces,
+@255.4 | T
+Mère inviolée,
+@255.5 | T
+Vierge des vierges,
+@255.6 | T
+Vierge perpétuelle,
+@255.7 | T
+pleine de la grâce de Dieu,
+@255.8 | T
+fille du Roi éternel,
+@255.9 | T
+Mère et Épouse du Christ,
+@255.10 | T
+temple du Saint-Esprit,
+@255.11 | T
+Reine des cieux,
+@255.12 | T
+Dame des Anges,
+@255.13 | T
+échelle de Dieu,
+@255.14 | T
+porte du Paradis,
+@255.15 | T
+notre Mère et notre Dame,
+@255.16 | T
+notre véritable espérance,
+@255.17 | T
+Mère nouvelle,
+@255.18 | T
+foi de tous les fidèles,
+@260 | T
+Mardi
+@261.0 | T
+charité parfaite de Dieu,
+@261.1 | T
+notre impératrice,
+@261.2 | T
+source de douceur,
+@261.3 | T
+Mère de miséricorde,
+@261.4 | T
+Mère du Prince éternel,
+@261.5 | T
+Mère du vrai conseil,
+@261.6 | T
+Mère de la vraie foi,
+@261.7 | T
+notre résurrection,
+@261.8 | T
+par qui toute créature est renouvelée,
+@261.9 | T
+qui engendrez la Lumière éternelle,
+@261.10 | T
+qui portez Celui qui soutient toutes choses,
+@261.11 | T
+force de la divine Incarnation,
+@262 | T
+Mercredi
+@263.0 | T
+chambre nuptiale du trésor céleste,
+@263.1 | T
+qui engendrez le Créateur de toutes choses,
+@263.2 | T
+secret du dessein céleste,
+@263.3 | T
+notre véritable salut,
+@263.4 | T
+trésor des fidèles,
+@263.5 | T
+très belle Dame,
+@263.6 | T
+arc-en-ciel plein de joie,
+@263.7 | T
+Mère de la vraie joie,
+@263.8 | T
+notre chemin vers le Seigneur,
+@263.9 | T
+notre avocate,
+@263.10 | T
+étoile très lumineuse du ciel,
+@263.11 | T
+plus resplendissante que la lune,
+@263.12 | T
+qui surpassez le soleil en splendeur,
+@263.13 | T
+Mère du Dieu éternel,
+@263.14 | T
+qui dissipez les ténèbres de la nuit éternelle,
+@264 | T
+Jeudi
+@265.0 | T
+qui effacez le décret de notre perdition,
+@265.1 | T
+source de la vraie sagesse,
+@265.2 | T
+lumière de la droite science,
+@265.3 | T
+notre joie inestimable,
+@265.4 | T
+notre récompense,
+@265.5 | T
+désir de la patrie céleste,
+@265.6 | T
+miroir de la contemplation divine,
+@265.7 | T
+très bienheureuse entre tous les Bienheureux,
+@265.8 | T
+très digne de toute louange,
+@265.9 | T
+très clémente Dame,
+@265.10 | T
+consolatrice de ceux qui recourent à vous,
+@265.11 | T
+pleine de pitié,
+@265.12 | T
+débordante de toute douceur,
+@267 | T
+Vendredi
+@268.0 | T
+beauté des Anges,
+@268.1 | T
+fleur des Patriarches,
+@268.2 | T
+humilité des Prophètes,
+@268.3 | T
+trésor des Apôtres,
+@268.4 | T
+louange des Martyrs,
+@268.5 | T
+gloire des Prêtres,
+@268.6 | T
+parure des Vierges,
+@268.7 | T
+lis de chasteté,
+@268.8 | T
+bénie entre toutes les femmes,
+@268.9 | T
+rançon de tous les perdus,
+@268.10 | T
+louange de tous les justes,
+@268.11 | T
+qui connaissez les secrets de Dieu,
+@268.12 | T
+très sainte entre toutes les femmes,
+@269 | T
+Samedi
+@270.0 | T
+très resplendissante Dame,
+@270.1 | T
+perle de l’Époux céleste,
+@270.2 | T
+palais du Christ,
+@270.3 | T
+Vierge immaculée,
+@270.4 | T
+temple du Seigneur,
+@270.5 | T
+gloire de Jérusalem,
+@270.6 | T
+joie d’Israël,
+@270.7 | T
+fille de Dieu,
+@270.8 | T
+très aimée Épouse du Christ,
+@270.9 | T
+étoile de la mer,
+@270.10 | T
+étendez la main et touchez notre cœur,
+@270.11 | T
+pour nous éclairer et nous délivrer, nous pécheurs,
+@270.12 | T
+diadème sur la tête du Roi suprême,
+@270.13 | T
+très digne de tout honneur,
+@270.14 | T
+pleine de toute douceur,
+@270.15 | T
+mérite du Royaume céleste,
+@271 | T
+Dimanche
+@272.0 | T
+porte de la vie céleste,
+@272.1 | T
+porte fermée et ouverte,
+@272.2 | T
+par laquelle on entre auprès du Seigneur,
+@272.3 | T
+rose qui ne se flétrit pas,
+@272.4 | T
+plus précieuse que le monde entier,
+@272.5 | T
+plus désirable que tout trésor,
+@272.6 | T
+plus haute que le ciel,
+@272.7 | T
+plus pure que les Anges,
+@272.8 | T
+joie des Archanges,
+@272.9 | T
+exultation de tous les Saints,
+@272.10 | T
+notre honneur, louange, gloire et confiance,
+@273 | T
+Conclusion
+@274.0 | T
+Fille de Dieu, Marie, regardez-nous.
+@274.1 | T
+Fille de Joachim, Marie, aimez-nous.
+@274.2 | T
+Fille d’Anne, Marie, accueillez-nous.
+@274.3 | T
+Agnelle de Dieu, vous, porte de l’espérance, conduisez-nous au Fils.
+@274.4 | T
+Agnelle de Dieu, unissez-nous à Lui, lis virginal.
+@274.5 | T
+Agnelle de Dieu, donnez-nous le Royaume du repos après l’exil.
+@278 | T
+Antiennes finales
+@280.0 | T
+Ô GLORIEUSE DAME
+@280.1 | T
+Ô glorieuse Dame, / élevée au-dessus des étoiles, / vous avez allaité de votre sein sacré / Celui qui dans sa providence vous a créée.
+Ce que la triste Ève nous a ôté, / vous nous le rendez par votre saint Rejeton ; / afin que les affligés entrent dans les astres, / vous êtes devenue la fenêtre du ciel.
+Vous êtes la porte du Roi très haut / et le passage éclatant de la lumière ; / ô peuples rachetés, acclamez / la vie donnée par la Vierge.
+Gloire à Vous, ô Seigneur, / qui êtes né de la Vierge, / avec le Père et le Saint-Esprit, / dans les siècles éternels. Ainsi soit-il.
+@282 | T
+Indulgence : 3 ans ; plénière chaque mois
+@284 | T
+Neuf Ave Maria
+@285.0 | T
+Ave Maria, pour votre très sainte charité,
+@285.1 | T
+Ave Maria, pour votre très profonde humilité,
+@285.2 | T
+Ave Maria, pour votre très parfaite obéissance,
+@285.3 | T
+Ave Maria, pour votre très pure chasteté,
+@285.4 | T
+Ave Maria, pour votre très ardente dévotion,
+@285.5 | T
+Ave Maria, pour votre très abondante compassion,
+@285.6 | T
+Ave Maria, pour votre très resplendissante pureté,
+@285.7 | T
+Ave Maria, pour votre très suave douceur,
+@285.8 | T
+Ave Maria, pour votre très magnifique louange,
+@288 | T
+Aux fêtes de la Bienheureuse Vierge Marie
+@289.1 | DO
+V. Priez pour nous, Reine du très saint Rosaire.
+R. Afin que nous soyons rendus dignes des promesses du Christ.
+@290 | T
+Prions
+@291.1 | T
+Ô Dieu, dont le Fils unique, par sa vie, sa mort et sa résurrection, nous a procuré les récompenses du salut éternel : accordez-nous, nous vous en prions, qu’en vénérant ces mystères dans le très saint Rosaire de la Bienheureuse Vierge Marie, nous imitions ce qu’ils contiennent et obtenions ce qu’ils promettent. Par le même Christ notre Seigneur. Ainsi soit-il.
+@292 | T
+Antienne
+@293.1 | T
+Sous votre protection nous cherchons refuge, sainte Mère de Dieu : ne méprisez pas les supplications de nous qui sommes dans l’épreuve, et délivrez-nous toujours de tout danger, ô Vierge glorieuse et bénie.
+@294 | T
+Indulgence : 5 ans ; plénière chaque mois
+@296 | T
+De la veille du 1er dimanche
+@297 | T
+de l’Avent à la veille de Noël
+@298.1 | DO
+V. L’Ange du Seigneur annonça à Marie.
+R. Et elle conçut du Saint-Esprit.
+@299 | T
+Prions
+@300.1 | T
+Ô Dieu, qui avez voulu que votre Verbe, à l’annonce de l’Ange, prenne chair dans le sein de la Bienheureuse Vierge Marie : accordez à nous, vos suppliants, que, la croyant véritablement Mère de Dieu, nous soyons aidés auprès de Vous par son intercession. Par le même Christ notre Seigneur. Ainsi soit-il.
+@301 | T
+Antienne
+@302.1 | DO
+Féconde Mère du Rédempteur, vous qui êtes la porte du ciel sans cesse ouverte, et l’Étoile de la mer, secourez ce peuple qui tombe, mais qui désire se relever. Ô vous qui avez, au grand étonnement de la nature, donné naissance à votre très saint Créateur, Vierge avant et après l’enfantement, accueillez cet Ave qui sortit de la bouche de Gabriel, et daignez prendre pitié des pécheurs.
+@304 | T
+Indulgence : 5 ans ; plénière chaque mois
+@307 | T
+De Noël à la veille de la
+@308 | T
+Purification de la B.V. Marie
+@309.1 | DO
+V. Vous êtes demeurée sans tache après l’enfantement, ô Vierge.
+R. Mère de Dieu, intercédez pour nous.
+@310 | T
+Prions
+@311.1 | DO
+Ô Dieu, qui par la virginité féconde de la bienheureuse Marie, avez procuré au genre humain les avantages du salut éternel ; accordez-nous, s’il vous plaît, de ressentir les effets de l’intercession de celle par qui nous avons eu la grâce de recevoir l’auteur de la vie, notre Seigneur Jésus-Christ, votre Fils. Ainsi soit-il.
+@312 | T
+Antienne
+@313.1 | T
+Salut, étoile de la mer, Mère nourricière de Dieu et toujours Vierge, heureuse porte du ciel. Accueillant cet Ave de la bouche de Gabriel, établissez-nous dans la paix, changeant le nom d’Ève. Brisez les chaînes des coupables, apportez la lumière aux aveugles, chassez nos maux, demandez pour nous tous les biens. Montrez-vous Mère : qu’il accueille par vous nos prières, Celui qui, né pour nous, a voulu être votre Fils. Vierge incomparable, douce entre toutes, rendus libres de nos fautes, rendez-nous doux et chastes. Donnez-nous une vie pure, préparez-nous un chemin sûr, afin que, voyant Jésus, nous nous réjouissions toujours avec vous. Louange à Dieu le Père, gloire au Christ très haut, et à l’Esprit Saint, aux trois un seul honneur. Ainsi soit-il.
+@314 | T
+Indulgence : 3 ans
+@316 | T
+De la Purification de la B.V. Marie
+@317 | T
+au Mercredi Saint
+@318.1 | DO
+V. Rendez-moi digne de vous louer, ô Vierge sainte.
+R. Donnez-moi de la force contre vos ennemis.
+@319 | T
+Prions
+@320.1 | DO
+Accordez, ô Dieu de miséricorde, votre secours à notre fragilité ; afin que nous, qui célébrons la mémoire de la sainte Mère de Dieu, nous puissions, à l’aide de son intercession, nous relever de nos iniquités. Par le même Christ, notre Seigneur. Ainsi soit-il.
+@321 | T
+Antienne
+@322.1 | DO
+Salut, Reine des Cieux ! Salut, Souveraine des Anges ! Salut, tige féconde ! Salut, porte par laquelle la lumière s’est levée sur le monde. Réjouissez-vous, Vierge glorieuse, qui l’emportez sur toutes en beauté ! Triomphez, ô toute belle, et implorez le Christ en notre faveur.
+@324 | T
+Indulgence : 5 ans ; plénière chaque mois
+@327 | T
+Du dimanche de Pâques au
+@328 | T
+vendredi dans l’octave de la Pentecôte
+@329.1 | DO
+V. Réjouissez-vous et soyez dans l’allégresse, Vierge Marie, alléluia.
+R. Parce que le Seigneur est vraiment ressuscité, alléluia.
+@330 | T
+Prions
+@331.1 | DO
+Ô Dieu, qui avez daigné réjouir le monde par la résurrection de Jésus-Christ, votre Fils ; faites, nous vous en supplions, qu’aidés par sa Mère, la Vierge Marie, nous arrivions à la possession des joies de la vie éternelle. Par le même Christ, notre Seigneur. Ainsi soit-il.
+@332 | T
+Antienne
+@333.1 | DO
+Reine du Ciel, réjouissez-vous, alléluia ; car celui que vous avez mérité de porter, alléluia ; est ressuscité comme il l’avait dit, alléluia ; priez Dieu pour nous, alléluia.
+@335 | T
+Du samedi dans l’octave de la
+@336 | T
+Pentecôte jusqu’au 1er
+@337 | T
+dimanche de l’Avent
+@338.1 | DO
+V. Priez pour nous, sainte Mère de Dieu.
+R. Afin que nous soyons rendus dignes des promesses du Christ.
+@339 | T
+Prions
+@340.1 | T
+Accordez à nous, vos serviteurs, nous vous en prions, Seigneur Dieu, de jouir d’une santé perpétuelle d’âme et de corps, et, par la glorieuse intercession de la Bienheureuse toujours Vierge Marie, d’être délivrés de la tristesse présente et de jouir de l’éternelle allégresse. Par le Christ notre Seigneur. Ainsi soit-il.
+@341 | T
+Antienne
+@342.1 | DO
+Salut, ô Reine, Mère de Miséricorde ! Notre vie, notre douceur, notre espoir, salut ! Vers vous, nous crions dans notre exil, fils d’Ève. Vers vous nous soupirons, gémissant et pleurant, dans cette vallée de larmes. Ô vous donc, notre avocate, tournez vers nous vos yeux compatissants. Et Jésus, le fruit béni de vos entrailles, après notre exil, montrez-le-nous. Ô clémente, ô bonne, ô douce Vierge Marie.
+@344 | T
+Indulgence : 5 ans ; 7 ans au mois de mai ; plénière chaque mois
+@347 | T
+Prières de conclusion
+@350.0 | T
+À VOUS, Ô BIENHEUREUX JOSEPH
+@350.1 | T
+À vous, ô bienheureux Joseph, nous recourons dans notre tribulation et, après avoir imploré le secours de votre très sainte Épouse, nous invoquons avec confiance aussi votre patronage. Par cette charité qui vous unit à la Vierge Immaculée Mère de Dieu, et par l’amour paternel dont vous avez serré l’Enfant Jésus, nous vous supplions : regardez avec bienveillance l’héritage que Jésus-Christ a acquis par son Sang, et de votre pouvoir et de votre aide secourez nos nécessités. Protégez, ô très prévoyant Gardien de la divine Famille, la descendance choisie de Jésus-Christ ; éloignez de nous, ô très aimant Père, toute contagion d’erreurs et de corruptions ; assistez-nous du haut du ciel, ô notre très fort protecteur, dans ce combat contre le pouvoir des ténèbres ; et comme autrefois vous avez arraché l’Enfant Jésus au suprême danger de mort, ainsi défendez maintenant la sainte Église de Dieu contre les embûches de l’ennemi et toute adversité : et protégez chacun de nous par votre patronage perpétuel, afin que, soutenus par votre exemple et votre aide, nous puissions vivre saintement, mourir pieusement et obtenir au ciel l’éternelle béatitude. Ainsi soit-il.
+@352.0 | T
+À SAINT MICHEL ARCHANGE
+Prière de Léon XIII
+@352.1 | T
+Très glorieux Prince de la milice céleste, saint Michel Archange, défendez-nous dans le combat et dans la lutte que nous soutenons contre les princes et les puissances, contre les dominateurs de ce monde de ténèbres, contre les esprits mauvais répandus dans les cieux. Venez en aide aux hommes, que Dieu a créés immortels, faits à l’image de sa ressemblance et rachetés à grand prix de la tyrannie du diable. Combattez aujourd’hui, avec l’armée des bienheureux Anges, les batailles du Seigneur, comme jadis vous avez combattu contre Lucifer, chef de l’orgueil, et ses anges apostats : ils ne purent prévaloir, et il n’y eut plus de place pour eux dans le ciel. Mais il fut précipité, ce grand dragon, le serpent antique, qu’on appelle diable et satan, qui séduit toute la terre ; il fut jeté sur la terre, et ses anges furent jetés avec lui. Voici que l’antique ennemi et homicide s’est violemment dressé. Transfiguré en ange de lumière, avec toute la troupe des esprits mauvais il va rôdant en secret et envahit la terre, pour y effacer le Nom de Dieu et de son Christ, et pour ravir, abattre et perdre dans l’éternelle ruine les âmes destinées à la couronne de gloire. Le dragon maléfique déverse le poison de sa malice, comme un fleuve très immonde, sur les hommes dépravés d’esprit et corrompus de cœur : l’esprit de mensonge, d’impiété et de blasphème ; et le souffle mortifère de la luxure, de tous les vices et de toutes les iniquités. Les ennemis les plus rusés ont rempli d’amertume l’Église, Épouse de l’Agneau immaculé, ils l’ont abreuvée d’absinthe ; sur tout ce qu’elle a de plus cher ils ont étendu leurs mains impies. Là où fut placé le siège du bienheureux Pierre et la Chaire de la vérité, établie comme lumière des nations, là ils ont placé le trône de leur abominable impiété ; afin que, le Pasteur frappé, ils puissent disperser le troupeau. Soyez donc présent, ô Chef invincible, au peuple de Dieu contre les iniquités spirituelles qui l’assaillent, et donnez-lui la victoire. La sainte Église vous vénère comme gardien et patron ; elle se glorifie de vous comme défenseur contre les puissances impies de la terre et de l’enfer ; à vous le Seigneur a confié les âmes des rachetés, pour les établir dans la félicité d’en haut. Priez le Dieu de la paix d’écraser satan sous nos pieds, afin qu’il ne puisse plus tenir captifs les hommes et nuire à l’Église. Présentez nos prières en présence du Très-Haut, afin que bientôt les miséricordes du Seigneur nous devancent, et que vous saisissiez le dragon, le serpent antique, qui est le diable et satan, et que, enchaîné, vous le jetiez dans l’abîme, pour qu’il ne séduise plus les nations. C’est pourquoi, confiants dans votre protection et votre tutelle,
+par la sainte autorité de la Sainte Mère l’Église
+[Prêtre : par l’autorité de notre saint ministère]
+nous entreprenons, avec confiance et assurance, de repousser les assauts de la fraude diabolique, au Nom de Jésus-Christ, notre Dieu et Seigneur.
+@354.1 | T
+V. Voici la Croix du Seigneur : fuyez, puissances ennemies.
+R. Il a vaincu, le Lion de la tribu de Juda, le rejeton de David.
+V. Que votre miséricorde, Seigneur, descende sur nous.
+R. Comme nous avons espéré en Vous.
+V. Seigneur, exaucez ma prière.
+R. Et que ma voix monte jusqu’à Vous.
+V. [Prêtre] Le Seigneur soit avec vous.
+R. Et avec votre esprit.
+@355 | T
+Prions
+@356.1 | T
+Ô Dieu, Père de notre Seigneur Jésus-Christ, nous invoquons votre saint Nom et nous implorons en suppliants votre clémence : par l’intercession de l’Immaculée toujours Vierge Marie, Mère de Dieu, du bienheureux Michel Archange, du bienheureux Joseph, Époux de la même bienheureuse Vierge, des bienheureux Apôtres Pierre et Paul et de tous les Saints, daignez nous prêter secours contre satan et tous les autres esprits impurs, qui parcourent le monde pour nuire au genre humain et perdre les âmes. Par le même Christ notre Seigneur. Ainsi soit-il.
+@358 | T
+Prières pour les âmes du Purgatoire
+@361.0 | T
+DU FOND DES ABÎMES
+@361.1 | DO
+Du fond des abîmes je crie vers Vous, Seigneur ; Seigneur, exaucez ma voix.
+Que Vos oreilles soient attentives à la voix de ma supplication.
+Si Vous examinez nos iniquités, Seigneur, Seigneur, qui subsistera devant Vous ?
+Mais auprès de Vous est la miséricorde, et à cause de Votre loi j’ai espéré en Vous.
+Mon âme s’est soutenue par Sa parole ; Mon âme a espéré dans le Seigneur.
+Depuis la veille du matin jusqu’à la nuit, qu’Israël espère dans le Seigneur ;
+car auprès du Seigneur est la miséricorde, et on trouve en Lui une rédemption abondante.
+Il rachètera lui-même Israël de toutes ses iniquités.
+@361.2 | DO
+V. Seigneur, exaucez ma prière.
+R. Et que ma voix monte jusqu’à vous.
+@363 | T
+Indulgence : 3 ans ; 5 ans chaque jour de novembre ; plénière chaque mois
+@365 | T
+Prions
+@366.0 | T
+Ô DIEU, CRÉATEUR ET RÉDEMPTEUR
+@366.1 | T
+Ô Dieu, Créateur et Rédempteur de tous les fidèles, accordez aux âmes de vos serviteurs et de vos servantes la rémission de tous leurs péchés, afin qu’elles obtiennent, par nos pieuses supplications, ce pardon qu’elles ont toujours désiré.
+Vous qui vivez et régnez dans les siècles des siècles. Ainsi soit-il.
+@366.2 | DO
+V. Donnez-leur, Seigneur, le repos éternel.
+R. Et que la lumière perpétuelle brille sur eux.
+V. Qu’ils reposent en paix. R. Ainsi soit-il.
+@369 | T
+Indulgence : 7 ans ; plénière
+@370 | T
+Dimanche
+@371.1 | T
+Seigneur Dieu Tout-Puissant, je Vous en supplie, par le Sang Précieux que votre divin Fils, notre Seigneur Jésus-Christ, versa au Jardin, délivrez les âmes du Purgatoire, et parmi toutes spécialement la plus abandonnée, et conduisez-la dans votre Gloire, afin qu’elle Vous bénisse et Vous glorifie dans les siècles des siècles. Ainsi soit-il.
+@373 | T
+Lundi
+@374.1 | T
+Seigneur Dieu Tout-Puissant, je Vous en supplie, par le Sang Précieux que votre divin Fils, notre Seigneur Jésus-Christ, versa dans sa très cruelle flagellation, délivrez les âmes du Purgatoire, et parmi toutes spécialement celle qui Vous est le plus obligée, et conduisez-la dans votre Gloire, afin qu’elle Vous bénisse et Vous glorifie dans les siècles des siècles. Ainsi soit-il.
+@377 | T
+Mardi
+@378.1 | T
+Seigneur Dieu Tout-Puissant, je Vous en supplie, par le Sang Précieux que votre divin Fils, notre Seigneur Jésus-Christ, versa dans son très amer couronnement d’épines, délivrez les âmes du Purgatoire, et parmi toutes spécialement celle qui est le plus redevable à votre Grandeur, et conduisez-la dans votre Gloire, afin qu’elle Vous bénisse et Vous glorifie dans les siècles des siècles. Ainsi soit-il.
+@380 | T
+Mercredi
+@381.1 | T
+Seigneur Dieu Tout-Puissant, je Vous en supplie, par le Sang Précieux que votre divin Fils, notre Seigneur Jésus-Christ, versa en portant la Croix, délivrez les âmes du Purgatoire, et parmi toutes spécialement celle qui fut la plus dévote à la Maternité de la Bienheureuse Marie, et conduisez-la dans votre Gloire, afin qu’elle Vous bénisse et Vous glorifie dans les siècles des siècles. Ainsi soit-il.
+@383 | T
+Jeudi
+@384.1 | T
+Seigneur Dieu Tout-Puissant, je Vous en supplie, par le Précieux Sacrement du Corps et du Sang que votre divin Fils, notre Seigneur Jésus-Christ, donna à ses disciples la veille de sa Passion, et qui dans toute l’Église est encore fidèlement administré et reçu, délivrez les âmes du Purgatoire, et parmi toutes spécialement celle qui aima le plus ce Sacrement, afin que par sa vertu elle soit introduite dans votre Gloire, et Vous bénisse et Vous glorifie dans les siècles des siècles. Ainsi soit-il.
+@386 | T
+Vendredi
+@387.1 | T
+Seigneur Dieu Tout-Puissant, je Vous en supplie, par le Sang Précieux que votre divin Fils, notre Seigneur Jésus-Christ, versa aujourd’hui sur le bois de la Croix, délivrez les âmes du Purgatoire, et parmi toutes spécialement celle qui est le plus redevable à votre Grandeur pour sa négligence envers votre Passion, et conduisez-la dans votre Gloire, afin qu’elle Vous bénisse et Vous glorifie dans les siècles des siècles. Ainsi soit-il.
+@389 | T
+Samedi
+@390.1 | T
+Seigneur Dieu Tout-Puissant, je Vous en supplie, par le Sang Précieux que votre divin Fils, notre Seigneur Jésus-Christ, versa de son Côté transpercé, délivrez les âmes du Purgatoire, et parmi toutes spécialement celle qui honora le plus la Maternité de la Bienheureuse Vierge Marie, et conduisez-la dans votre Gloire, afin qu’elle Vous bénisse et Vous glorifie dans les siècles des siècles. Ainsi soit-il.
+@393.0 | T
+Père éternel, je Vous offre
+@393.1 | U
+Père éternel, je Vous offre le Sang très précieux de votre divin Fils Jésus, en union avec toutes les Messes qui sont célébrées aujourd’hui dans le monde, pour toutes les saintes âmes du Purgatoire, pour les pécheurs de partout, pour les pécheurs de l’Église universelle, pour ceux de ma maison et de ma famille. Ainsi soit-il
+@393.2 | T
+SECOUREZ VOS SERVITEURS
+@393.3 | T
+Secourez donc, nous vous en prions, vos serviteurs, que vous avez rachetés de votre Sang précieux.
+@394 | T
+Cinq Pater et Ave
+@396 | T
+Indulgence : 300 jours
+@397.0 | T
+Ô MARIE, AYEZ PITIÉ
+@397.1 | T
+Ô Marie, ayez pitié de ces pauvres Âmes qui, enfermées dans les sombres prisons du lieu d’expiation, n’ont personne sur la terre qui pense à elles. Daignez, ô Bonne Mère, tourner vers ces abandonnées un regard de miséricorde ; inspirez à beaucoup de chrétiens riches de charité la pensée de prier pour elles, et cherchez dans votre Cœur maternel les moyens de les secourir avec miséricorde. Ô Mère du Perpétuel Secours, ayez pitié des Âmes les plus abandonnées du Purgatoire. Ô Jésus miséricordieux, donnez-leur le repos éternel.
+@398 | T
+Trois Salve Regina
+@399.1 | DO
+=@342.1
+@403 | T
+Âme du Christ
+@406.0 | U
+Âme du Christ, sanctifiez-moi.
+@406.1 | U
+Corps du Christ, sauvez-moi.
+@406.2 | U
+Sang du Christ, enivrez-moi.
+@406.3 | U
+Eau du côté du Christ, lavez-moi.
+@406.4 | U
+Passion du Christ, fortifiez-moi.
+@406.5 | U
+Ô bon Jésus, exaucez-moi.
+@406.6 | U
+Cachez-moi dans vos plaies.
+@406.7 | U
+Ne permettez pas que je sois séparé de Vous.
+@406.8 | U
+De l’ennemi malin défendez-moi.
+@406.9 | U
+À l’heure de ma mort appelez-moi,
+@406.10 | U
+et ordonnez-moi de venir à Vous,
+@406.11 | U
+afin qu’avec vos Saints je Vous loue
+@406.12 | U
+dans les siècles des siècles. Ainsi soit-il.
+@408 | T
+Indulgence : 300 jours ; 7 ans après la Communion ; plénière chaque mois
+@411 | T
+Les cinq Plaies du Seigneur
+@413.0 | T
+À LA CROIX
+@413.1 | T
+Ô bon Jésus, cachez-moi dans vos plaies.
+@414 | T
+Indulgence : 300 jours
+@415.1 | T
+Très aimable Seigneur Jésus Crucifié, profondément prosterné je Vous adore, avec la Très Sainte Marie, avec tous les Anges et les Bienheureux du ciel, le signe sacré de la Très Sainte Plaie de votre Main droite ; et je Vous demande la grâce, ô Seigneur, par l’amour infini avec lequel Vous avez voulu, de tout votre esprit, votre corps et votre âme, soutenir tant et de si atroces douleurs en expiation de mes péchés, que de tout mon cœur je déteste ; et d’accorder à l’Église la victoire sur ses ennemis, et à tous ses enfants de marcher saintement dans la voie de vos commandements. Ainsi soit-il.
+@419.1 | T
+Très aimable Seigneur Jésus Crucifié, profondément prosterné je Vous adore, avec la Très Sainte Marie, avec tous les Anges et les Bienheureux du ciel, le signe sacré de la Très Sainte Plaie de votre Main gauche ; et je Vous demande la grâce, ô Seigneur, pour les pauvres pécheurs et les mourants, spécialement pour ceux qui ne veulent pas se réconcilier avec Vous. Ainsi soit-il.
+@421.1 | T
+Très aimable Seigneur Jésus Crucifié, profondément prosterné je Vous adore, avec la Très Sainte Marie, avec tous les Anges et les Bienheureux du ciel, le signe sacré de la Très Sainte Plaie de votre Pied droit ; et je Vous demande la grâce, ô Seigneur, que dans tout le clergé et parmi les personnes qui Vous sont consacrées germent de nombreuses fleurs de sainteté. Ainsi soit-il.
+@423.1 | T
+Très aimable Seigneur Jésus Crucifié, profondément prosterné je Vous adore, avec la Très Sainte Marie, avec tous les Anges et les Bienheureux du ciel, le signe sacré de la Très Sainte Plaie de votre Pied gauche ; et je Vous demande la grâce, ô Seigneur, pour la délivrance des Âmes du Purgatoire, spécialement de celles qui, durant leur vie, furent les plus dévotes de vos Saintes Plaies. Ainsi soit-il.
+@425.1 | T
+Très aimable Seigneur Jésus Crucifié, profondément prosterné je Vous adore, avec la Très Sainte Marie, avec tous les Anges et les Bienheureux du ciel, le signe sacré de la Très Sainte Plaie de votre Côté Sacré ; et je Vous demande la grâce, ô Seigneur, que Vous bénissiez et exauciez toutes les personnes qui se recommandent à mes prières. Ainsi soit-il.
+@427.1 | T
+V. Vierge très douloureuse.
+R. Priez pour nous.
+@428 | T
+(trois fois)
+@429.0 | T
+JÉSUS CRUCIFIÉ
+@429.1 | T
+Jésus Crucifié, par les mérites de votre Passion, fortifiez ces prières : donnez-moi la sainteté de vie, la grâce de recevoir les saints Sacrements à l’article de la mort et la gloire éternelle. Ainsi soit-il.
+@431 | T
+Indulgence : 3 ans pour l’exercice entier
+@432.0 | T
+ME VOICI, Ô BON JÉSUS
+@432.1 | T
+Me voici, ô bon et très doux Jésus, qui me prosterne à genoux en votre présence et, avec la plus vive ardeur de mon âme, je Vous prie et Vous conjure de daigner imprimer en mon cœur de vifs sentiments de foi, d’espérance et de charité, un vrai repentir de mes péchés et un très ferme propos de m’amender ; tandis que, avec une grande affection et douleur, je contemple et considère en moi-même vos cinq Plaies, ayant devant les yeux ce que déjà le prophète David mettait sur vos lèvres à votre sujet, ô bon Jésus : « Ils ont percé mes mains et mes pieds ; ils ont compté tous mes os ».
+@434 | T
+Indulgence : 10 ans ; plénière avec confession et Communion
+@435.0 | T
+Ô DIEU, QUI PAR LA PASSION
+@435.1 | T
+Ô Dieu, qui par la Passion de votre Fils unique et par ses cinq Plaies, par l’effusion du Sang, avez réparé la nature humaine perdue par le péché : accordez-nous, nous vous en prions, qu’en vénérant sur la terre les Plaies qu’Il a reçues, nous méritions d’obtenir au ciel le fruit de son Sang Très Précieux. Par le même Christ notre Seigneur. Ainsi soit-il.
+@437 | T
+Indulgence : 5 ans ; plénière chaque mois
+@439.0 | T
+FAITES, Ô SEIGNEUR JÉSUS-CHRIST
+@439.1 | T
+Faites, ô Seigneur Jésus-Christ, que nous, qui vénérons dévotement vos Plaies, les gardions imprimées dans nos cœurs, dans nos mœurs et dans notre vie.
+@440 | T
+Cinq Gloire au Père
+@441 | T
+indulgence 3 ans
+@444 | T
+Prière pour le Souverain Pontife
+@446.1 | T
+Je Vous recommande, ô Seigneur, votre Église épouse, le Souverain Pontife, qui en est le chef visible, l’exaltation et le triomphe de l’Église Catholique, l’extirpation de l’hérésie et de l’idolâtrie, la paix entre les Princes catholiques, la conversion des pécheurs, tous ceux qui sont avec nous, les parents, les amis, les ennemis, les bienfaiteurs spirituels et temporels, tous ceux qui se recommandent à nos prières, et spécialement les Associés du Sanctuaire de Pompéi, les bienfaiteurs des fils et des filles des prisonniers et des orphelines de la Vierge de Pompéi, et tous les agrégés à la Pieuse Union pour les agonisants. Que tout serve aux saintes Âmes du Purgatoire.
+@447 | T
+Notre Père · Je vous salue, Marie · Gloire au Père, aux intentions du Souverain Pontife
+@450 | T
+Indulgence : 3 ans ; plénière chaque mois
+@455 | T
+Hymne eucharistique
+@457.1 | T
+Chante, ô langue, le mystère du Corps glorieux et du Sang précieux, que le Roi des nations, fruit d’un sein généreux, versa pour la rançon du monde.
+Donné à nous, né pour nous d’une Vierge intacte, et ayant vécu dans le monde, après avoir répandu la semence de la parole, il acheva dans un ordre admirable le temps de son séjour.
+La nuit de la dernière Cène, étendu à table avec ses frères, ayant pleinement observé la loi sur les mets prescrits, de ses propres mains il se donne en nourriture aux douze.
+Le Verbe fait chair change par sa parole le pain en chair ; et le vin devient le Sang du Christ ; et si les sens défaillent, pour rassurer un cœur sincère la foi seule suffit.
+Adorons donc, prosternés, un si grand Sacrement ; que l’ancienne figure cède au nouveau rite ; que la foi supplée au défaut des sens.
+Au Père et au Fils soient louange et jubilation, salut, honneur et puissance, et bénédiction ; et à Celui qui procède de l’un et de l’autre soit égale louange. Ainsi soit-il.
+@459 | T
+Indulgence : 7 ans ; 10 ans devant le Très Saint Sacrement ; plénière chaque mois
+@463 | T
+Louanges divines
+@466.0 | U
+Dieu soit béni.
+@466.1 | U
+Béni soit son saint Nom.
+@466.2 | U
+Béni soit Jésus-Christ, vrai Dieu et vrai Homme.
+@466.3 | U
+Béni soit le Nom de Jésus.
+@466.4 | U
+Béni soit son Très Sacré Cœur.
+@466.5 | U
+Béni soit son Très Précieux Sang.
+@466.6 | U
+Béni soit Jésus au Très Saint Sacrement de l’autel.
+@466.7 | U
+Béni soit l’Esprit Saint, le Paraclet.
+@466.8 | U
+Bénie soit l’excellente Mère de Dieu, Marie très sainte.
+@466.9 | U
+Bénie soit sa sainte et Immaculée Conception.
+@466.10 | U
+Bénie soit sa glorieuse Assomption.
+@466.11 | U
+Béni soit le Nom de Marie, Vierge et Mère.
+@466.12 | U
+Béni soit saint Joseph, son très chaste Époux.
+@466.13 | U
+Béni soit Dieu dans ses Anges et dans ses Saints.
+@466.14 | U
+Ainsi soit-il.
+@468 | T
+Indulgence : 3 ans ; 5 ans si elles sont récitées en public ; plénière chaque mois
+@471 | DO
+Au nom du Père ✠ et du Fils et du Saint-Esprit. Ainsi soit-il.
+@497 | T
+Note : lorsque l’indulgence plénière est accordée « aux conditions habituelles », sont requises la confession sacramentelle, la sainte Communion et la prière aux intentions du Souverain Pontife. Les numéros « Ench. » renvoient à l’Enchiridion Indulgentiarum, ed. altera, Imprimerie Polyglotte Vaticane 1952 ; la détermination temporelle de ces concessions, en jours et en années, a été modifiée par la suite.
+@500 | T
+Sources
+@503 | T
+Texte italien d’Éphésiens et du Psaume 90 traduit du latin par Giuseppe Cardillo · texte français : Divinum Officium
+@516 | T
+Crédits
+@517 | T
+Images et photographies
+@518 | T
+NOTRE-DAME
+@519 | T
+=<span class="b red s">p. 7</span> <span class="s">Titien, Vierge à l’Enfant avec saint Antoine et saint Roch, Prado  ·  domaine public</span>
+@520 | T
+=<span class="b red s">p. 10</span> <span class="s">Notre-Dame du Rosaire de Pompéi, artiste inconnu  ·  domaine public</span>
+@521 | T
+=<span class="b red s">p. 11</span> <span class="s">Lorenzo Lotto, Madone du Rosaire (1539), Cingoli  ·  domaine public</span>
+@522 | T
+=<span class="b red s">p. 15</span> <span class="s">Léonard de Vinci, Annonciation, Galerie des Offices, Florence  ·  domaine public</span>
+@523 | T
+=<span class="b red s">p. 16</span> <span class="s">Diego Vélasquez, Couronnement de la Vierge, musée du Prado  ·  domaine public</span>
+@524 | T
+=<span class="b red s">p. 17</span> <span class="s">Fra Angelico, Annonciation, couvent de San Marco, Florence  ·  domaine public ; recadré</span>
+@525 | T
+=<span class="b red s">p. 19</span> <span class="s">Statue de Notre-Dame du Secours, paroisse de Santa Maria del Soccorso all’Arenella, Naples  ·  photographie de Giuseppe Cardillo</span>
+@526 | T
+=<span class="b red s">p. 22</span> <span class="s">William Bouguereau, La Vierge au lys  ·  domaine public</span>
+@527 | T
+=<span class="b red s">p. 25</span> <span class="s">Notre-Dame des Douleurs de Castelpetroso, attribuée à G. B. Gagliardi, archives du sanctuaire  ·  domaine public</span>
+@528 | T
+=<span class="b red s">p. 28</span> <span class="s">Annibale Carrache, Assomption de la Vierge, musée du Prado  ·  domaine public</span>
+@529 | T
+=<span class="b red s">p. 29</span> <span class="s">Domenico Ghirlandaio, Visitation (1491), Louvre  ·  domaine public ; couleurs retouchées</span>
+@530 | T
+=<span class="b red s">p. 31</span> <span class="s">Notre-Dame de Lorette, inspirée de l’image de la Sainte Maison  ·  image générée par IA</span>
+@531 | T
+=<span class="b red s">p. 35</span> <span class="s">Notre-Dame de Guadalupe, artiste inconnu  ·  domaine public</span>
+@532 | T
+=<span class="b red s">p. 36</span> <span class="s">Notre-Dame de La Salette, statue du sanctuaire de La Salette ; photographie de Tylwyth Eldar  ·  CC BY-SA 4.0 ; recadré et éclairci</span>
+@533 | T
+=<span class="b red s">p. 37</span> <span class="s">Raphaël, Madone Sixtine, Gemäldegalerie de Dresde  ·  domaine public ; couleurs retouchées</span>
+@534 | T
+=<span class="b red s">p. 38</span> <span class="s">Bartolomé Esteban Murillo, Immaculée Conception de l’Escurial ; photographie de Jl FilpoC  ·  CC BY-SA 4.0</span>
+@535 | T
+=<span class="b red s">p. 39</span> <span class="s">Guido Reni, Présentation de Jésus au Temple, Louvre  ·  domaine public</span>
+@536 | T
+=<span class="b red s">p. 40</span> <span class="s">Michel-Ange, Pietà, basilique Saint-Pierre ; photographie de Stanislav Traykov  ·  CC BY 2.5 ; recadré</span>
+@537 | T
+=<span class="b red s">p. 47</span> <span class="s">Luca Giordano, Vierge à l’Enfant avec les âmes du Purgatoire, Houston  ·  domaine public</span>
+@538 | T
+=<span class="b red s">p. 51</span> <span class="s">Piero della Francesca, Madone de la Miséricorde, Sansepolcro  ·  domaine public</span>
+@539 | T
+LE CHRIST, LE SAINT-ESPRIT ET L’ÉGLISE
+@540 | T
+=<span class="b red s">p. 8</span> <span class="s">Colombe du Saint-Esprit dans la Chaire de Pierre du Bernin, basilique Saint-Pierre ; photographie de Dnalor 01  ·  CC BY-SA 3.0 AT</span>
+@541 | T
+=<span class="b red s">p. 13</span> <span class="s">Raphaël, Dispute du Saint-Sacrement (1509-1510), Chambres du Vatican  ·  domaine public ; recadré</span>
+@542 | T
+=<span class="b red s">p. 41</span> <span class="s">Guerchin, Le Christ ressuscité apparaît à sa Mère, Cento  ·  domaine public ; éclairci</span>
+@543 | T
+=<span class="b red s">p. 42</span> <span class="s">Jean II Restout, Pentecôte  ·  domaine public</span>
+@544 | T
+=<span class="b red s">p. 46</span> <span class="s">Lion de Juda, dans le style d’une gravure sur acier  ·  image générée par IA</span>
+@545 | T
+=<span class="b red s">p. 55</span> <span class="s">Pierre Pérugin, Remise des clés (1481-1482), chapelle Sixtine  ·  domaine public</span>
+@546 | T
+=<span class="b red s">p. 56</span> <span class="s">Alessandro Allori, Cène, 1582, monastère d’Astino (Bergame)  ·  domaine public</span>
+@547 | T
+=<span class="b red s">p. 57</span> <span class="s">Albrecht Dürer, Adoration de la Trinité (retable Landauer), Vienne  ·  domaine public ; recadré</span>
+@548 | T
+=<span class="b red s">p. 58</span> <span class="s">Le Christ Roi, dans le style d’une gravure sur acier  ·  image générée par IA</span>
+@549 | T
+SAINTS, ANGES ET SYMBOLES
+@550 | T
+=<span class="b red s">couv.</span> <span class="s">Croix camarguaise (foi, espérance, charité), inspirée du symbole dessiné en 1926 par Hermann-Paul à la demande du marquis Folco de Baroncelli  ·  image générée par IA</span>
+@551 | T
+=<span class="b red s">p. 3</span> <span class="s">Armure spirituelle  ·  image générée par IA</span>
+@552 | T
+=<span class="b red s">p. 5</span> <span class="s">Médaille de saint Benoît (revers), graphique vectoriel de SajoR  ·  CC BY-SA 4.0</span>
+@553 | T
+=<span class="b red s">p. 12</span> <span class="s">Dominiquin, Ange gardien, musée de Capodimonte, Naples  ·  domaine public</span>
+@554 | T
+=<span class="b red s">p. 43</span> <span class="s">Statue de saint Joseph, paroisse de Santa Maria del Soccorso all’Arenella, Naples  ·  photographie de Giuseppe Cardillo</span>
+@555 | T
+=<span class="b red s">p. 44</span> <span class="s">Guido Reni, Saint Michel Archange  ·  domaine public ; éclairci</span>
+@556 | T
+NOTES
+@557 | T
+Les tableaux et gravures anciens sont dans le domaine public ; les reproductions proviennent surtout de Wikimedia Commons et de Google Arts &amp; Culture. Lorsque cela est indiqué, les images ont été recadrées, éclaircies ou retouchées en couleur pour l’impression.
+@558 | T
+Les images générées par IA ont été créées avec Gemini (Google) à partir d’instructions de Giuseppe Cardillo.
+@559 | T
+Licences : CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0), CC BY-SA 3.0 AT (creativecommons.org/licenses/by-sa/3.0/at), CC BY 2.5 (creativecommons.org/licenses/by/2.5).
+@4 | T
+Le Saint Rosaire

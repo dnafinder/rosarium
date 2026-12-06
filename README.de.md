@@ -6,9 +6,9 @@
 
 ## 📖 Überblick
 
-Rosarium ist eine installierbare Web-App, die durch das Beten des heiligen Rosenkranzes auf Latein führt, wahlweise mit Italienisch oder Englisch daneben. Grundlage ist das Büchlein *Ad Jesum per Mariam* von Giuseppe Cardillo. Die App folgt der vorkonziliaren Tradition: Texte und Ablässe stehen so da wie im Büchlein.
+Rosarium ist eine installierbare Web-App, die durch das Beten des heiligen Rosenkranzes auf Latein führt, wahlweise mit Italienisch, Englisch, Französisch, Spanisch oder Deutsch daneben. Grundlage ist das Büchlein *Ad Jesum per Mariam* von Giuseppe Cardillo. Die App folgt der vorkonziliaren Tradition: Texte und Ablässe stehen so da wie im Büchlein.
 
-Die Oberfläche ist italienisch oder englisch. Die App läuft im Browser, lässt sich auf dem Startbildschirm des Telefons ablegen und funktioniert nach dem ersten Besuch auch ohne Netz.
+Die Oberfläche ist italienisch, englisch, französisch, spanisch oder deutsch. Die App läuft im Browser, lässt sich auf dem Startbildschirm des Telefons ablegen und funktioniert nach dem ersten Besuch auch ohne Netz.
 
 ## ✨ Funktionen
 
@@ -18,7 +18,7 @@ Die Oberfläche ist italienisch oder englisch. Die App läuft im Browser, lässt
 - Liturgischer Kalender von 2026 bis 2060 (*Divino Afflatu*, 1954) mit Fest, Rang, Farbe und Kommemorationen. Der obere Balken nimmt die Farbe des Tages an.
 - Das vollständige Büchlein, nach Kapiteln geordnet.
 - Weiterbeten an der unterbrochenen Stelle oder Neubeginn.
-- Latein mit Italienisch oder Englisch daneben, nur Latein oder nur die Übersetzung; vier Schriftgrößen; helles und dunkles Design.
+- Latein mit Italienisch, Englisch, Französisch, Spanisch oder Deutsch daneben, nur Latein oder nur die Übersetzung; vier Schriftgrößen; helles und dunkles Design.
 - Fakultative Teile lassen sich ausblenden.
 - Der Bildschirm bleibt während des Betens an, sofern der Browser es erlaubt.
 
@@ -127,7 +127,7 @@ Der Programmcode und das eigene Material von Giuseppe Cardillo (Zusammenstellung
 Nicht von dieser Lizenz erfasst:
 
 - **Kalender:** erzeugt mit [Divinum Officium](https://github.com/DivinumOfficium/divinum-officium), MIT ([Kopie beiliegend](calendario/LICENSE-DivinumOfficium)).
-- **Englischer Text:** *The Raccolta* (1910), [Divinum Officium](https://github.com/DivinumOfficium/divinum-officium) (MIT), Douay-Rheims-Bibel; den Rest hat Claude (künstliche Intelligenz) übersetzt. Die Herkunft jedes Textes steht in [strumenti/inglese.txt](strumenti/inglese.txt).
+- **Englische, französische, spanische und deutsche Texte:** wo vorhanden aus [Divinum Officium](https://github.com/DivinumOfficium/divinum-officium) (MIT) übernommen; das Englische auch aus *The Raccolta* (1910) und der Douay-Rheims-Bibel; den Rest hat Claude (künstliche Intelligenz) übersetzt, er muss noch geprüft werden. Die Herkunft jedes Textes steht in den Dateien von [strumenti/lingue](strumenti/lingue).
 - **Texte und Bilder Dritter:** Quellen, Urheber und Lizenzen stehen im Büchlein, Kapitel *Fonti* und *Crediti e licenze*. Gemeinfreie Werke bleiben gemeinfrei; Bilder unter Creative-Commons-Lizenzen (CC BY-SA 4.0, CC BY-SA 3.0 AT, CC BY 2.5) behalten ihre eigenen Bedingungen.
 
 ---

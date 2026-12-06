@@ -1,0 +1,1221 @@
+# Columna española. "@clave | fuente" y después una línea por párrafo del original italiano. "=@clave" copia otra entrada.
+# Fuentes: DO = Divinum Officium (MIT, ver calendario/LICENSE-DivinumOfficium); T = traducido por Claude (IA) para esta app, a revisar;
+# U = forma de uso común escrita de memoria. Tras modificar: python3 strumenti/lingue.py es
+@7 | T
+No a nosotros, Señor, no a nosotros, sino a tu nombre da la gloria · Sal 115, 1
+@11 | T
+Preparación espiritual al Santo Rosario
+@13.0 | T
+SEÑAL DE LA CRUZ
+@13.1 | DO
+En el nombre del Padre ✠ y del Hijo y del Espíritu Santo. Amén.
+V. Señor, ábreme los labios,
+R. Y mi boca proclamará tu alabanza.
+V. Nuestro auxilio es el nombre del Señor,
+R. Que hizo el cielo y la tierra.
+@15.0 | T
+CONFITEOR
+@15.1 | DO + T
+Yo pecador me confieso a Dios todopoderoso, a la bienaventurada siempre Virgen María, al bienaventurado San Miguel Arcángel, al bienaventurado San Juan Bautista, a los santos Apóstoles San Pedro y San Pablo, a todos los Santos y a vos, hermanos, que pequé mucho con el pensamiento, palabra y obra; por mi culpa, por mi culpa, por mi grandísima culpa. Por tanto, ruego a la bienaventurada siempre Virgen María, al bienaventurado San Miguel Arcángel, al bienaventurado San Juan Bautista, a los santos Apóstoles San Pedro y San Pablo, a todos los Santos y a vos, hermanos, que roguéis por mí a Dios Nuestro Señor.
+@17.0 | T
+ACTO DE CONTRICIÓN
+@17.1 | T
+Dios mío, me arrepiento de todo corazón de todos mis pecados y los detesto, porque al pecar no solo merecí los castigos que Tú has establecido justamente, sino sobre todo porque te ofendí a Ti, sumo Bien, digno de ser amado sobre todas las cosas. Por eso propongo firmemente, con la ayuda de tu gracia, no pecar más en adelante y huir de las ocasiones próximas de pecado. Amén.
+@17.2 | T
+GLORIA
+@17.3 | DO
+Gloria a Dios en las alturas, y en la tierra paz a los hombres de buena voluntad. Os alabamos. Os bendecimos. Os adoramos. Os glorificamos. Os damos gracias por vuestra grande gloria. Señor, Dios, Rey de los cielos, Dios Padre omnipotente. Señor, Hijo Unigénito, Jesucristo. Señor Dios, Cordero de Dios, Hijo del Padre. Vos que quitáis los pecados del mundo, compadeceos de nosotros. Vos que quitáis los pecados del mundo, recibid nuestra súplica. Vos que estáis sentado a la diestra del Padre, compadeceos de nosotros. Porque Vos solo sois Santo. Vos solo sois el Señor. Vos solo sois el Altísimo, Jesucristo. Con el Espíritu Santo, en la gloria de Dios Padre. Amén.
+@19.0 | T
+LA ARMADURA DE DIOS
+@19.1 | T
+Oh Coraza de la Sangre del Redentor, defiéndeme en todos mis caminos y en los combates espirituales; envuelve mis pensamientos, mis fuerzas y mis sentidos con tu coraza protectora; derrama tu Virtud en mi cuerpo. Que las flechas incendiarias del maligno no me alcancen ni en el cuerpo ni en el alma; que ni veneno, ni hechizo, ni ocultismo me dañen; que ningún espíritu, encarnado o incorpóreo, me perturbe. Que Satanás y las legiones de los malvados huyan lejos de mí, al ver la protección de la coraza de tu Sangre. De todo mal y de todo peligro líbrame, oh gloriosa Sangre del Redentor, para que pueda cumplir la misión que se me ha confiado y dar gloria a Dios. Me consagro libre y gustosamente, a mí y a mi familia, al poder de tu Sangre redentora. Señor Jesús, líbrame a mí, a mi familia y a todos mis allegados de todo mal y de todo peligro. Amén.
+@21.0 | T
+CARTA A LOS EFESIOS
+6, 10–18
+@21.1 | DO (v. 10-17) + T (v. 18)
+Hermanos: Buscad vuestra fuerza en el Señor y en su invencible poder. Poneos las armas de Dios, para poder afrontar las asechanzas del diablo, porque nuestra lucha no es contra hombres de carne y hueso sino contra los principados, contra las potestades, contra los dominadores de este mundo de tinieblas, contra los espíritus malignos del aire. Por eso, tomad las armas de Dios para poder resistir en el día malo y manteneros firmes después de haber superado todas las pruebas. Estad firmes; ceñid la cintura con la verdad, y revestid la coraza de la justicia; calzad los pies con la prontitud para el evangelio de la paz. Embrazad el escudo de la fe, donde se apagarán las flechas incendiarias del maligno. Poneos el casco de la salvación y empuñad la espada del Espíritu que es la palabra de Dios. Orad en todo tiempo en el Espíritu, con toda clase de oraciones y súplicas; velad en ello con perseverancia total, y rogad por todos los santos.
+@23.0 | T
+SALMO 90
+hebr. 91
+@23.1 | DO
+Tú que habitas al amparo del Altísimo, que vives a la sombra del Omnipotente, di al Señor: «Refugio mío, alcázar mío, Dios mío, confío en Ti». Él te librará de la red del cazador, de la peste funesta. Te cubrirá con sus plumas, bajo sus alas te refugiarás: su brazo es escudo y armadura. No temerás el espanto nocturno, ni la flecha que vuela de día, ni la peste que se desliza en las tinieblas, ni la epidemia que devasta a mediodía. Caerán a tu izquierda mil, diez mil a tu derecha; a ti no te alcanzará. Nada más mirar con tus ojos, verás la paga de los malvados, porque hiciste del Señor tu refugio, tomaste al Altísimo por defensa. No se te acercará la desgracia, ni la plaga llegará hasta tu tienda, porque a sus ángeles ha dado órdenes para que te guarden en tus caminos; te llevarán en sus palmas, para que tu pie no tropiece en la piedra; caminarás sobre áspides y víboras, pisotearás leones y dragones. «Se puso junto a mí: lo libraré; lo protegeré porque conoce mi nombre, me invocará y lo escucharé. Con él estaré en la tribulación, lo defenderé, lo glorificaré, lo saciaré de largos días y le haré ver mi salvación».
+@26.0 | T
+A SAN MIGUEL ARCÁNGEL
+@26.1 | U
+San Miguel Arcángel, defiéndenos en la lucha; sé nuestro amparo contra la maldad y las asechanzas del demonio. Que Dios manifieste sobre él su poder, es nuestra humilde súplica; y tú, Príncipe de la milicia celestial, con el poder que Dios te ha conferido, arroja al infierno a Satanás y a los demás espíritus malignos que andan por el mundo para perdición de las almas. Amén.
+@29.0 | T
+CRUZ DE SAN BENITO
+@29.1 | T
+¡Que la santa Cruz sea mi luz,
+que jamás el dragón sea mi guía!
+¡Retírate, Satanás!
+Nunca me aconsejes cosas vanas:
+¡es malo lo que me ofreces,
+bebe tú mismo tu veneno!
+@32.0 | T
+CRUZ DE SAN ZACARÍAS
+@34 | T
+Contra la peste
+@35.0 | T
+Que la Cruz de Cristo me salve.
+@35.1 | T
+Que el celo de tu casa me libre.
+@35.2 | T
+La Cruz de Cristo vence, reina, impera; con la señal de la Cruz, líbrame, Señor, de esta peste.
+@35.3 | T
+Dios mío, aleja la peste de este lugar y líbrame.
+@35.4 | T
+En tus manos encomiendo mi espíritu, mi corazón y mi cuerpo.
+@35.5 | T
+Antes del cielo y de la tierra Dios existía, y Dios es poderoso para librarme de esta peste.
+@35.6 | T
+La Cruz de Cristo es poderosa para alejar la peste de este lugar y de mi cuerpo.
+@35.7 | T
+Es bueno esperar en silencio el auxilio de Dios, para que aleje de mí la peste.
+@35.8 | T
+Incliné mi corazón a cumplir tus mandamientos; que no sea yo confundido, porque te invoco.
+@35.9 | T
+Envidié a los injustos, viendo la prosperidad de los malvados, y esperé en ti.
+@35.10 | T
+Que la Cruz de Cristo ponga en fuga a los demonios, aleje el aire corrompido y la peste.
+@35.11 | T
+Yo soy la salvación, dice el Señor; llamadme y os escucharé, y os libraré de esta peste.
+@35.12 | T
+Un abismo llama a otro abismo, y con tu voz expulsaste a los demonios: líbrame de esta peste.
+@35.13 | T
+Dichoso el hombre que pone su esperanza en el nombre del Señor y no se vuelve hacia las vanidades y las locuras engañosas.
+@35.14 | T
+Que la Cruz de Cristo, antes oprobio y desprecio y ahora gloria y nobleza, sea mi salvación y aleje de mí al diablo, el aire corrompido y la peste.
+@35.15 | T
+Que el celo por el honor de Dios me convierta antes de que muera, y en tu nombre sálvame de esta peste.
+@37.0 | T
+Que la señal de la Cruz libre al pueblo de Dios, y de esta peste a quienes confían en ella.
+@37.1 | T
+¿Así pagáis al Señor, pueblo necio y sin sabiduría? Cumplid vuestros votos al Altísimo.
+@37.2 | T
+Que mi lengua se pegue al paladar si no te bendigo: libra a los que esperan en ti; en ti confío, líbrame, oh Dios, de esta peste y de este lugar donde se invoca tu nombre.
+@37.3 | T
+Hubo tinieblas sobre toda la tierra a tu muerte, Señor Dios mío: que el poder del diablo se vuelva incierto y tenebroso, porque para esto vino el Hijo de Dios, para destruir las obras del diablo; aleja con tu poder de este lugar y de mí, tu siervo, esta peste, y que el aire corrompido se aleje de mí hacia las tinieblas exteriores.
+@37.4 | T
+Que la Cruz de Cristo nos defienda y aleje la peste de este lugar y de mí, tu siervo, porque eres bueno y misericordioso, compasivo y fiel.
+@37.5 | T
+Dichoso el hombre que no se vuelve hacia las vanidades y las locuras engañosas: el día de la desgracia el Señor lo librará. Señor, en ti he esperado: líbrame de esta peste.
+@37.6 | T
+El Señor se ha hecho mi refugio, porque he esperado en ti: líbrame de esta peste.
+@37.7 | T
+Vuélvete a mí y ten piedad de mí, Señor Dios mío Adonai, desde tu santa morada de majestad, y en tu misericordia líbrame de esta peste.
+@37.8 | T
+Tú eres mi salvación: sáname y seré sano, sálvame y seré salvo.
+@41 | T
+Oraciones de introducción al Rosario
+@44.0 | T
+Ven, Espíritu Santo
+@44.1 | T
+Ven, Espíritu Santo, y envía desde el cielo un rayo de tu luz. Ven, padre de los pobres, ven, dador de dones, ven, luz de los corazones. Consolador perfecto, dulce huésped del alma, dulce alivio. En la fatiga, descanso; en el ardor, frescura; en el llanto, consuelo. Oh luz bienaventurada, llena lo más íntimo del corazón de tus fieles. Sin tu fuerza nada hay en el hombre, nada que esté sin culpa. Lava lo que está manchado, riega lo que está árido, sana lo que está herido. Doblega lo que está rígido, calienta lo que está frío, endereza lo que está extraviado. Concede a tus fieles, que en ti confían, los siete dones sagrados. Concede el mérito de la virtud, concede la muerte santa, concede el gozo eterno. Amén.
+@46 | T
+Indulgencia: 5 años; plenaria cada mes
+@48.0 | T
+SALVE, REINA
+@48.1 | DO
+Salve, Reina y Madre de misericordia, vida, dulzura y esperanza nuestra; Salve. A ti llamamos los desterrados hijos de Eva; a ti suspiramos, gimiendo y llorando, en este valle de lágrimas. Ea, pues, Señora, abogada nuestra, vuelve a nosotros esos tus ojos misericordiosos, y después de este destierro muéstranos a Jesús, fruto bendito de tu vientre. ¡Oh clementísima, oh piadosa, oh dulce Virgen María!
+V. Permíteme alabarte, Virgen santa.
+R. Dame fuerzas contra tus enemigos.
+@50 | T
+Indulgencia: 5 años; 7 años en el mes de mayo; plenaria cada mes
+@52.0 | T
+OREMOS
+@52.1 | T
+Oh Dios omnipotente, mientras meditamos los venerables misterios del santísimo Rosario, que tu Iglesia ha consagrado con fe en honor de la Madre de Dios, siempre Virgen María, acompáñalos con tu benévolo favor: para que muestres a todos los que esperan en Ti el don de tu auxilio, y se alcance la virtud de los misterios y el efecto de nuestros deseos. Por el mismo Cristo nuestro Señor. Amén.
+@54.0 | T
+OFRECIMIENTO A LA VIRGEN DE POMPEYA
+@54.1 | T
+Oh María, Reina del Rosario, dispensadora de gracias en el Valle de Pompeya, dulce Señora de mi corazón, acoge hoy esta corona que te ofrezco, para que te dignes dilatar tu Amor en mi corazón y en el corazón de todos los que te honran con este homenaje. Quisiera que el mundo entero conociera tus prodigios y tus gracias desde tu queridísimo Santuario de Pompeya, para que todo el mundo te ame y experimente el poder de tu intercesión, fruto de tu abundante misericordia. Haz que todos los pecadores de la tierra vengan a tus pies y, arrepentidos, encuentren a Jesús, fuente de paz y de verdadera felicidad; y, por tu intercesión, haz que también yo, al final de mi vida, lo encuentre. Ángel mío de la guarda, san Domingo mi padre y santa Catalina mi madre, san Miguel Arcángel y vosotros, nueve Coros de los Ángeles, reavivad en mí las llagas de Jesucristo y revestid a María de una preciosa corona.
+@58 | T
+Recitación del Santo Rosario
+@61 | T
+Por el rezo del Rosario: 5 años; plenaria cada mes
+@65.0 | T
+OH DIOS, VEN EN MI AYUDA
+@65.1 | DO
+V. Dios mío, ven en mi auxilio.
+R. Señor, date prisa en socorrerme.
+@67.0 | T
+GLORIA AL PADRE
+@67.1 | DO
+Gloria al Padre, al Hijo y al Espíritu Santo. Como era en el principio, ahora y siempre, y por los siglos de los siglos. Amén.
+@69.0 | T
+ÁNGEL DE DIOS
+@69.1 | U
+Ángel de Dios, que eres mi custodio, ilumíname, guárdame, rígeme y gobiérname, a mí que te fui confiado por la piedad celestial. Amén.
+@71 | T
+Indulgencia: 300 días; plenaria cada mes y en la fiesta de los Santos Ángeles Custodios
+@75 | T
+Al comienzo del Santo Rosario
+@77.0 | T
+CREDO
+En el Crucifijo
+@77.1 | DO
+Creo en un solo Dios, Padre todopoderoso, Creador del cielo y de la tierra y de todas las cosas visibles e invisibles. Y en un solo Señor Jesucristo, Hijo Unigénito de Dios. Y nacido del Padre antes de todos los siglos. Dios de Dios, luz de luz, Dios verdadero del verdadero Dios. Engendrado, no hecho, consustancial al Padre, por quien fueron hechas todas las cosas. El cual, por nosotros los hombres y por nuestra salvación, bajó de los cielos (aquí se hace genuflexión) y por obra del Espíritu Santo se encarnó de María Virgen, y se hizo Hombre. Fue crucificado también por nosotros, padeció y fue sepultado bajo el poder de Poncio Pilato. Y resucitó al tercer día, según las Escrituras. Subió al cielo, donde está sentado a la diestra de Dios Padre. Y ha de venir segunda vez con gloria para juzgar a los vivos y a los muertos y su reino no tendrá fin. Creo en el Espíritu Santo, Señor y vivificador que procede del Padre y del Hijo. Y que con el Padre y el Hijo es juntamente adorado y glorificado; que habló por boca de los profetas. Y creo en la Iglesia, que es una, santa, católica y apostólica. Confieso un solo bautismo para la remisión de los pecados. Y espero la resurrección de los muertos. Y la vida del siglo venidero. Amén.
+@79.0 | T
+PADRE NUESTRO
+En el primer grano grande
+@79.1 | DO
+Padre nuestro, que estás en los cielos, santificado sea tu nombre, venga a nosotros tu reino, hágase tu voluntad así en la tierra como en el cielo. El pan nuestro de cada día dánosle hoy; perdónanos nuestras deudas, así como nosotros perdonamos a nuestros deudores, y no nos dejes caer en la tentación, mas líbranos del mal. Amén.
+@81.0 | T
+ACTO DE FE
+En el primer grano pequeño
+@81.1 | T + DO
+Señor Dios, creo firmemente y profeso todas y cada una de las verdades que la santa Iglesia católica propone, porque Tú, oh Dios, las has revelado todas, Tú que eres la Verdad y la Sabiduría eternas, que ni puedes engañar ni ser engañado. En esta fe quiero vivir y morir.
+Ave, María, llena de gracia, el Señor es contigo, bendita Tú eres entre todas las mujeres, y bendito es el fruto de tu vientre, Jesús. Santa María, Madre de Dios, ruega por nosotros pecadores, ahora y en la hora de nuestra muerte. Amén.
+@83.0 | T
+ACTO DE ESPERANZA
+En el segundo grano pequeño
+@83.1 | T + DO
+Señor Dios, espero de tu gracia el perdón de todos mis pecados y, después de esta vida, la felicidad eterna, porque Tú lo has prometido, Tú que eres infinitamente poderoso, fiel, bueno y misericordioso. En esta esperanza quiero vivir y morir.
+Ave, María, llena de gracia, el Señor es contigo, bendita Tú eres entre todas las mujeres, y bendito es el fruto de tu vientre, Jesús. Santa María, Madre de Dios, ruega por nosotros pecadores, ahora y en la hora de nuestra muerte. Amén.
+@83.2 | T
+ACTO DE CARIDAD
+En el tercer grano pequeño
+@83.3 | T + DO
+Señor Dios, te amo sobre todas las cosas, y al prójimo por amor a Ti, porque Tú eres el Bien sumo, infinito y perfectísimo, digno de todo amor. En esta caridad quiero vivir y morir.
+Ave, María, llena de gracia, el Señor es contigo, bendita Tú eres entre todas las mujeres, y bendito es el fruto de tu vientre, Jesús. Santa María, Madre de Dios, ruega por nosotros pecadores, ahora y en la hora de nuestra muerte. Amén.
+@85.0 | T
+GLORIA AL PADRE
+En el segundo grano grande
+@85.1 | DO
+Gloria al Padre, al Hijo y al Espíritu Santo. Como era en el principio, ahora y siempre, y por los siglos de los siglos. Amén.
+@87.0 | T
+ACORDAOS
+En la encrucijada
+@87.1 | U
+Acordaos, oh piadosísima Virgen María, que jamás se ha oído decir que ninguno de los que han acudido a vuestra protección, implorado vuestra asistencia y reclamado vuestro socorro, haya sido abandonado de Vos. Animado por esta confianza, a Vos acudo, oh Virgen entre las vírgenes, oh Madre mía; gimiendo bajo el peso de mis pecados me postro a vuestros pies. Oh Madre del Verbo encarnado, no desechéis mis súplicas, antes bien, escuchadlas benignamente y dignaos atenderlas.
+@89 | T
+Indulgencia: 3 años; plenaria cada mes
+@91 | T (poema conservado en italiano)
+De Dante, «Paraíso» XXXIII – oración de san Bernardo a la Virgen (original italiano)
+@114 | T
+Forma general del Rosario
+@116.0 | T
+EN LOS GRANOS GRANDES
+@116.1 | DO
+=@79.1
+@118.0 | T
+EN LOS GRANOS PEQUEÑOS
+@118.1 | DO
+Ave, María, llena de gracia, el Señor es contigo, bendita Tú eres entre todas las mujeres, y bendito es el fruto de tu vientre, Jesús. Santa María, Madre de Dios, ruega por nosotros pecadores, ahora y en la hora de nuestra muerte. Amén.
+@120.0 | T
+AL FINAL DE LA DECENA
+@120.1 | DO
+=@67.1
+@122.0 | T
+OH JESÚS MÍO
+@122.1 | U
+Oh Jesús mío, perdona nuestros pecados, líbranos del fuego del infierno, lleva al cielo a todas las almas, especialmente a las más necesitadas de tu misericordia. Amén.
+@124.0 | T
+ACTO DE REPARACIÓN
+@124.1 | T
+Dios mío, creo en Ti, te adoro, espero en Ti y te amo. Te pido perdón por los que no creen, no te adoran, no esperan en Ti y no te aman. Santísima Trinidad, Padre, Hijo y Espíritu Santo, te adoro profundamente y te ofrezco el Cuerpo, la Sangre, el Alma y la Divinidad preciosísimos de tu amadísimo Hijo, nuestro Señor Jesucristo, presente en todos los sagrarios de la tierra, en reparación de los ultrajes, sacrilegios e indiferencias con que Él mismo es ofendido. Y por los méritos infinitos de su Sacratísimo Corazón y por la intercesión del Inmaculado Corazón de María, te pido la conversión de los pobres pecadores. Amén.
+@124.3 | U
+¡Jesús, María y José!
+@126 | T
+Indulgencia: 7 años; plenaria cada mes
+@127.1 | T
+Jesús manso y humilde de corazón, haz nuestro corazón semejante al tuyo.
+@129 | T
+Indulgencia: 500 días; plenaria cada mes
+@130.1 | T
+Todo por Ti, Sacratísimo Corazón de Jesús.
+@131 | T
+Indulgencia: 300 días
+@132.1 | T
+Dulce Corazón de mi Jesús, haz que te ame cada vez más.
+@134 | T
+Indulgencia: 300 días; plenaria cada mes
+@135.1 | T
+Dulce Corazón de María, sé la salvación mía.
+@137 | T
+Indulgencia: 300 días; plenaria cada mes
+@138.1 | T
+Bendita sea la santa e inmaculada Concepción de la bienaventurada Virgen María, Madre de Dios.
+@140 | T
+Indulgencia: 300 días; plenaria cada mes
+@141.1 | T
+Oh María, sin pecado concebida, ruega por nosotros que recurrimos a ti.
+@143 | T
+Indulgencia: 300 días; plenaria cada mes
+@144.1 | T
+Reina del Santísimo Rosario, ruega por nosotros.
+@146 | T
+Indulgencia: 300 días
+@147.1 | T
+María, Madre de gracia,
+Madre de misericordia,
+defiéndenos del enemigo
+y acógenos en la hora de la muerte.
+@149 | T
+Indulgencia: 300 días; plenaria cada mes
+@150.1 | T
+Acuérdate, Virgen Madre de Dios, cuando estés en presencia del Señor, de hablar en favor nuestro y de apartar de nosotros su indignación.
+@152 | T
+Indulgencia: 300 días; plenaria cada mes
+@156 | T
+Misterios gozosos
+@158 | T
+Lunes y jueves
+@159.0 | T
+QUE, OH VIRGEN, CONCEBISTE.
+Primer misterio
+@159.1 | T
+En el primer misterio gozoso contemplamos cómo el arcángel Gabriel anunció a la santísima María que sería la Madre de nuestro Señor Jesucristo (Lc 1, 26-38).
+Oh María, lirio inmaculado de pureza, por aquel gozo que sentiste cuando, al anuncio del arcángel Gabriel, te hiciste Madre de Dios, alcánzame la virtud de la pureza y de la humildad, para que llegue a ser digno hijo tuyo y hermano de Jesucristo.
+@161.0 | T
+QUE, OH VIRGEN, LLEVASTE A VISITAR A ISABEL.
+Segundo misterio
+@161.1 | T
+En el segundo misterio gozoso contemplamos cómo la santísima Virgen visitó a santa Isabel y permaneció con ella tres meses (Lc 1, 39-56).
+Oh María, Madre de gracia y de caridad, por aquel gozo que sentiste cuando, al visitar a santa Isabel, llevaste la alegría a la casa de Zacarías y el Bautista fue santificado al sonido de tu voz, visita mi alma; hazle oír el sonido de tu voz de Madre y llénala de amor a Dios y al prójimo.
+@164.0 | T
+QUE, OH VIRGEN, ENGENDRASTE.
+Tercer misterio
+@164.1 | T
+En el tercer misterio gozoso contemplamos cómo, llegado el tiempo, la Virgen María dio a luz a nuestro Redentor Jesucristo en la ciudad de Belén (Lc 2, 1-7).
+Oh María, espejo de humildad y de pobreza, por aquel gozo que sentiste cuando, rechazada por los betlemitas y obligada a refugiarte en un establo frío y oscuro, diste allí a luz al divino Redentor, haz que, amando el desprecio y la pobreza, permanezca fiel a la Gracia y que, con las buenas obras, merezca alcanzar la salvación eterna.
+@166.0 | T
+QUE, OH VIRGEN, PRESENTASTE EN EL TEMPLO.
+Cuarto misterio
+@166.1 | T
+En el cuarto misterio gozoso contemplamos cómo la santísima María, el día de su Purificación, presentó en el Templo a Jesucristo nuestro Señor, en brazos del santo anciano Simeón (Lc 2, 22-32).
+Oh María, perfecto ejemplo de obediencia y de sacrificio, que, Mediadora entre Dios y los hombres, ofreciste por nosotros a Jesús al Padre Eterno: pon a tu Niño sobre mi corazón, para que contigo le ofrezca el sacrificio de mis penas y de mí mismo.
+@169.0 | T
+QUE, OH VIRGEN, ENCONTRASTE EN EL TEMPLO.
+Quinto misterio
+@169.1 | T
+En el quinto misterio gozoso contemplamos cómo la Virgen María, habiendo perdido a su Hijo y buscándolo durante tres días, lo encontró al tercer día en el Templo, en medio de los doctores, disputando, a los doce años de edad (Lc 2, 41-52).
+Oh María, espléndido ejemplo de paciencia, por aquel gozo que sentiste cuando, tras tres días de angustiosa búsqueda, encontraste a Jesús en el Templo: haz que también yo, imitándote, buscando a Jesús con amoroso dolor en cada momento de mi vida, lo encuentre por fin entre tus brazos en la hora de mi muerte, para no perderlo nunca más.
+@173 | T
+Misterios dolorosos
+@175 | T
+Martes y viernes
+@176.0 | T
+QUE SUDÓ SANGRE.
+Primer misterio
+@176.1 | T
+En el primer misterio doloroso contemplamos cómo nuestro Señor Jesucristo, orando en el huerto, sudó sangre (Mc 14, 32-42).
+Oh Virgen de los Dolores, por la angustia de aquella noche tristísima en que Jesús, agonizando en el huerto de los Olivos, derramó abundante sudor de sangre por mis ingratitudes y, traicionado, fue atado como un reo: alcánzame un perfecto dolor de mis pecados y la perseverancia en la oración, para que nunca más traicione al amabilísimo Corazón de Jesús.
+@178.0 | T
+QUE FUE AZOTADO.
+Segundo misterio
+@178.1 | T
+En el segundo misterio doloroso contemplamos cómo nuestro Señor Jesucristo fue azotado en la casa de Pilato con innumerables y crudelísimos golpes (Mc 15, 12-15).
+Oh Madre afligidísima, por el dolor que sufriste al ver a tu Hijo, Inocente y Santo, públicamente despojado y desgarrado hasta la sangre por ásperos azotes, alcánzame el espíritu de verdadera penitencia, y la virtud de la castidad y de la mortificación de los sentidos, cuyos pecados fueron causa de la flagelación de Jesús.
+@181.0 | T
+QUE FUE CORONADO DE ESPINAS.
+Tercer misterio
+@181.1 | T
+En el tercer misterio doloroso contemplamos cómo nuestro Señor Jesucristo fue coronado de agudísimas espinas (Jn 19, 2-4).
+Oh Madre de los Dolores, por aquel atroz tormento que traspasó tu Corazón cuando viste a Jesús, Rey de gloria, convertido en Rey de dolor, coronado de espinas e ignominias, con una caña en las manos, expuesto a las burlas del pueblo: ciñe con esas espinas mi inteligencia y mi corazón, para que no le ofenda más con pensamientos y afectos depravados; y alcánzame la pureza de la mente y la recta intención en el obrar.
+@183.0 | T
+QUE LLEVÓ LA CRUZ.
+Cuarto misterio
+@183.1 | T
+En el cuarto misterio doloroso contemplamos cómo nuestro Señor Jesucristo fue condenado a muerte y, para mayor ignominia y dolor suyo, el pesado madero de la Cruz fue puesto sobre sus hombros (Jn 19, 14-18).
+Oh Madre desolada, por el martirio de tu Corazón cuando encontraste a tu Hijo abrumado bajo el peso de la Cruz, que señalaba con su Sangre los caminos del Calvario: haz que, unido a la Cruz de Jesús, le siga con valentía, llevando cada día la cruz de mis penas con mansedumbre y perfecta conformidad con la Voluntad de Dios.
+@186.0 | T
+QUE FUE CRUCIFICADO.
+Quinto misterio
+@186.1 | T
+En el quinto misterio doloroso contemplamos cómo nuestro Señor Jesucristo, llegado al monte Calvario, fue despojado de sus vestiduras y, clavado en la Cruz con crudelísimos clavos, murió en presencia de su Madre afligidísima (Jn 19, 25-30).
+Oh Reina de los Mártires, por el extremo tormento de tu Corazón cuando viste morir a Jesús en la Cruz, entre mil dolores, abandonado y sin consuelo: haz que muera a mí mismo, al mundo y al pecado, y que viva solo en el Corazón de Jesús, abandonado entre sus Santísimos Brazos.
+@190 | T
+Misterios gloriosos
+@192 | T
+Miércoles y sábado
+@193.0 | T
+QUE RESUCITÓ DE ENTRE LOS MUERTOS.
+Primer misterio
+@193.1 | T
+En el primer misterio glorioso contemplamos cómo nuestro Señor Jesucristo, al tercer día de su muerte, resucitó gloriosamente (Mt 28, 1-10).
+Oh santísima Madre de Dios, por aquel gozo que sentiste al ver a Jesús resucitado de entre los muertos, envuelto en gloria, alcánzame, te ruego, que también yo resucite de la muerte del pecado a la vida de la Gracia y de la Fe, y que persevere en ella hasta el último aliento de mi vida.
+@195.0 | T
+QUE SUBIÓ AL CIELO.
+Segundo misterio
+@195.1 | T
+En el segundo misterio glorioso contemplamos cómo nuestro Señor Jesucristo, cuarenta días después de su Resurrección, subió a la gloria del cielo (Lc 24, 50-53).
+Oh Reina suprema de los Cielos, por aquel gozo que sentiste al ver a Jesús subir triunfante al Cielo, como Rey del universo y Abogado nuestro ante el Padre: alcánzame también su bendición, que de pecador me convierta en santo y, apartándome de todo afecto terreno, encienda en mí, con el don de la esperanza, el deseo del Paraíso.
+@198.0 | T
+QUE ENVIÓ EL ESPÍRITU SANTO.
+Tercer misterio
+@198.1 | T
+En el tercer misterio glorioso contemplamos cómo nuestro Señor Jesucristo envió desde el Cielo el Espíritu Santo sobre los Apóstoles, diez días después de su Ascensión (Hch 2, 1-4).
+Oh Reina del universo, por el gozo que sentiste cuando el Espíritu Santo descendió sobre ti y sobre los Apóstoles: haz que venga a mi alma y la llene de sus dones y de sus frutos celestiales: la Caridad, el Gozo, la Paciencia y la Paz del corazón.
+@200.0 | T
+QUE TE ASUMIÓ EN EL CIELO.
+Cuarto misterio
+@200.1 | T
+En el cuarto misterio glorioso contemplamos cómo la Virgen María, terminada su vida terrena, fue asunta al cielo por los Ángeles (Ap 12, 1-4).
+Oh Reina, Señora de los Ángeles, por aquel gozo que sentiste cuando, entre los Coros Angélicos, fuiste elevada por tu Hijo, en alma y cuerpo, a la Gloria del Paraíso: ven, te ruego, con Jesús a mi lado en la hora de la muerte, para ayudarme y conducirme contigo a la felicidad eterna.
+@203.0 | T
+QUE TE CORONÓ EN LOS CIELOS.
+Quinto misterio
+@203.1 | T
+En el quinto misterio glorioso contemplamos cómo la Virgen María, exaltada sobre todos los Santos, fue coronada en los cielos por el Señor como Reina de los Ángeles y de los hombres (Sal 45, 10).
+Oh Señora de todos los Santos, honor y alegría del género humano, por el gozo que sentiste cuando, por la Santísima Trinidad, fuiste coronada Reina del cielo y de la tierra: enciende mi corazón con tu amor y con el amor de Dios, para que te ame y te sirva en la tierra, y después de esta vida te glorifique en el cielo, Reina de mi corazón.
+@207.0 | T
+EL MAGNÍFICAT
+En la encrucijada
+@207.1 | DO
+Proclama mi alma la grandeza del Señor.
+Se alegra mi espíritu en Dios, mi salvador;
+porque ha mirado la humillación de su esclava. Desde ahora me felicitarán todas las generaciones,
+porque el Poderoso ha hecho obras grandes por mí: su nombre es santo,
+y su misericordia llega a sus fieles de generación en generación.
+Él hace proezas con su brazo: dispersa a los soberbios de corazón,
+derriba del trono a los poderosos y enaltece a los humildes,
+a los hambrientos los colma de bienes y a los ricos los despide vacíos.
+Auxilia a Israel, su siervo, acordándose de la misericordia,
+como lo había prometido a nuestros padres, en favor de Abrahán y su descendencia por siempre.
+@209 | T
+Indulgencia: 3 años; plenaria cada mes
+@222 | T
+Letanías Lauretanas
+@224.0 | T
+Señor, ten piedad de nosotros.
+@224.1 | T
+Cristo, ten piedad de nosotros.
+@224.2 | T
+Señor, ten piedad de nosotros.
+@224.3 | T
+Cristo, óyenos.
+@224.4 | T
+Cristo, escúchanos.
+@224.5 | T
+Dios Padre celestial, ten piedad de nosotros.
+@224.6 | T
+Dios Hijo, Redentor del mundo, ten piedad de nosotros.
+@224.7 | T
+Dios Espíritu Santo, ten piedad de nosotros.
+@224.8 | T
+Santísima Trinidad, un solo Dios, ten piedad de nosotros.
+@225 | T
+A cada invocación: ruega por nosotros
+@226.0 | U
+Santa María,
+@226.1 | U
+Santa Madre de Dios,
+@226.2 | U
+Santa Virgen de las vírgenes,
+@226.3 | U
+Madre de Cristo,
+@226.4 | U
+Madre de la divina gracia,
+@226.5 | U
+Madre purísima,
+@226.6 | U
+Madre castísima,
+@226.7 | U
+Madre siempre virgen,
+@226.8 | U
+Madre inmaculada,
+@226.9 | U
+Madre amable,
+@226.10 | U
+Madre admirable,
+@226.11 | U
+Madre del buen consejo,
+@226.12 | U
+Madre del Creador,
+@226.13 | U
+Madre del Salvador,
+@226.14 | U
+Virgen prudentísima,
+@226.15 | U
+Virgen digna de veneración,
+@226.16 | U
+Virgen digna de alabanza,
+@226.17 | U
+Virgen poderosa,
+@226.18 | U
+Virgen clemente,
+@226.19 | U
+Virgen fiel,
+@226.20 | U
+Espejo de justicia,
+@226.21 | U
+Trono de la sabiduría,
+@226.22 | U
+Causa de nuestra alegría,
+@226.23 | U
+Vaso espiritual,
+@226.24 | U
+Vaso digno de honor,
+@226.25 | U
+Vaso insigne de devoción,
+@226.26 | U
+Rosa mística,
+@226.27 | U
+Torre de David,
+@228.0 | U
+Torre de marfil,
+@228.1 | U
+Casa de oro,
+@228.2 | U
+Arca de la alianza,
+@228.3 | U
+Puerta del cielo,
+@228.4 | U
+Estrella de la mañana,
+@228.5 | U
+Salud de los enfermos,
+@228.6 | U
+Refugio de los pecadores,
+@228.7 | U
+Consuelo de los afligidos,
+@228.8 | U
+Auxilio de los cristianos,
+@228.9 | U
+Reina de los Ángeles,
+@228.10 | U
+Reina de los Patriarcas,
+@228.11 | U
+Reina de los Profetas,
+@228.12 | U
+Reina de los Apóstoles,
+@228.13 | U
+Reina de los Mártires,
+@228.14 | U
+Reina de los Confesores,
+@228.15 | U
+Reina de las Vírgenes,
+@228.16 | U
+Reina de todos los Santos,
+@228.17 | U
+Reina concebida sin pecado original,
+@228.18 | U
+Reina elevada al cielo,
+@228.19 | U
+Reina del santísimo Rosario,
+@228.20 | U
+Reina de la paz,
+@228.21 | U
+Cordero de Dios, que quitas los pecados del mundo, perdónanos, Señor.
+@228.22 | U
+Cordero de Dios, que quitas los pecados del mundo, escúchanos, Señor.
+@228.23 | U
+Cordero de Dios, que quitas los pecados del mundo, ten piedad de nosotros.
+@230 | T
+Indulgencia: 7 años; plenaria cada mes
+@250 | T
+Letanía de la B. V. María — Orden de Predicadores
+@252.0 | T
+Señor, ten piedad de nosotros.
+@252.1 | T
+Cristo, ten piedad de nosotros.
+@252.2 | T
+Señor, ten piedad de nosotros.
+@252.3 | T
+Cristo, óyenos.
+@252.4 | T
+Cristo, escúchanos.
+@252.5 | T
+Dios Padre celestial, ten piedad de nosotros.
+@252.6 | T
+Dios Hijo, Redentor del mundo, ten piedad de nosotros.
+@252.7 | T
+Dios Espíritu Santo, ten piedad de nosotros.
+@252.8 | T
+Santísima Trinidad, un solo Dios, ten piedad de nosotros.
+@253 | T
+Antes de cada invocación se dice «Santa María» y se concluye «ruega por nosotros»
+@254 | T
+Lunes
+@255.0 | T
+esperanza de los desdichados y dulce consuelo de los afligidos,
+@255.1 | T
+santísima Madre de Cristo,
+@255.2 | T
+Virgen Madre de Dios,
+@255.3 | T
+Madre sin nupcias,
+@255.4 | T
+Madre intacta,
+@255.5 | T
+Virgen de las vírgenes,
+@255.6 | T
+Virgen perpetua,
+@255.7 | T
+llena de la gracia de Dios,
+@255.8 | T
+hija del Rey eterno,
+@255.9 | T
+Madre y Esposa de Cristo,
+@255.10 | T
+templo del Espíritu Santo,
+@255.11 | T
+Reina de los cielos,
+@255.12 | T
+Señora de los Ángeles,
+@255.13 | T
+escala de Dios,
+@255.14 | T
+puerta del Paraíso,
+@255.15 | T
+Madre y Señora nuestra,
+@255.16 | T
+verdadera esperanza nuestra,
+@255.17 | T
+Madre nueva,
+@255.18 | T
+fe de todos los fieles,
+@260 | T
+Martes
+@261.0 | T
+caridad perfecta de Dios,
+@261.1 | T
+emperatriz nuestra,
+@261.2 | T
+fuente de dulzura,
+@261.3 | T
+Madre de misericordia,
+@261.4 | T
+Madre del Príncipe eterno,
+@261.5 | T
+Madre del verdadero consejo,
+@261.6 | T
+Madre de la verdadera fe,
+@261.7 | T
+resurrección nuestra,
+@261.8 | T
+por quien toda criatura es renovada,
+@261.9 | T
+que engendraste la Luz eterna,
+@261.10 | T
+que llevaste a Aquel que sostiene todas las cosas,
+@261.11 | T
+fuerza de la divina Encarnación,
+@262 | T
+Miércoles
+@263.0 | T
+cámara nupcial del tesoro celestial,
+@263.1 | T
+que engendraste al Creador de todas las cosas,
+@263.2 | T
+secreto del designio celestial,
+@263.3 | T
+verdadera salvación nuestra,
+@263.4 | T
+tesoro de los fieles,
+@263.5 | T
+hermosísima Señora,
+@263.6 | T
+arco iris lleno de alegría,
+@263.7 | T
+Madre de la verdadera alegría,
+@263.8 | T
+camino nuestro hacia el Señor,
+@263.9 | T
+abogada nuestra,
+@263.10 | T
+estrella luminosísima del cielo,
+@263.11 | T
+más resplandeciente que la luna,
+@263.12 | T
+que superas al sol en esplendor,
+@263.13 | T
+Madre del Dios eterno,
+@263.14 | T
+que disipas las tinieblas de la noche eterna,
+@264 | T
+Jueves
+@265.0 | T
+que borras el decreto de nuestra perdición,
+@265.1 | T
+fuente de la verdadera sabiduría,
+@265.2 | T
+luz de la recta ciencia,
+@265.3 | T
+alegría nuestra inestimable,
+@265.4 | T
+premio nuestro,
+@265.5 | T
+anhelo de la patria celestial,
+@265.6 | T
+espejo de la contemplación divina,
+@265.7 | T
+bienaventuradísima entre todos los Bienaventurados,
+@265.8 | T
+dignísima de toda alabanza,
+@265.9 | T
+clementísima Señora,
+@265.10 | T
+consoladora de los que acuden a ti,
+@265.11 | T
+llena de piedad,
+@265.12 | T
+rebosante de toda dulzura,
+@267 | T
+Viernes
+@268.0 | T
+hermosura de los Ángeles,
+@268.1 | T
+flor de los Patriarcas,
+@268.2 | T
+humildad de los Profetas,
+@268.3 | T
+tesoro de los Apóstoles,
+@268.4 | T
+alabanza de los Mártires,
+@268.5 | T
+gloria de los Sacerdotes,
+@268.6 | T
+adorno de las Vírgenes,
+@268.7 | T
+lirio de castidad,
+@268.8 | T
+bendita entre todas las mujeres,
+@268.9 | T
+rescate de todos los perdidos,
+@268.10 | T
+alabanza de todos los justos,
+@268.11 | T
+que conoces los secretos de Dios,
+@268.12 | T
+santísima entre todas las mujeres,
+@269 | T
+Sábado
+@270.0 | T
+resplandecientísima Señora,
+@270.1 | T
+perla del Esposo celestial,
+@270.2 | T
+palacio de Cristo,
+@270.3 | T
+Virgen inmaculada,
+@270.4 | T
+templo del Señor,
+@270.5 | T
+gloria de Jerusalén,
+@270.6 | T
+alegría de Israel,
+@270.7 | T
+hija de Dios,
+@270.8 | T
+amadísima Esposa de Cristo,
+@270.9 | T
+estrella del mar,
+@270.10 | T
+extiende la mano y toca nuestro corazón,
+@270.11 | T
+para iluminarnos y librarnos a nosotros, pecadores,
+@270.12 | T
+diadema en la cabeza del Rey supremo,
+@270.13 | T
+dignísima de todo honor,
+@270.14 | T
+llena de toda dulzura,
+@270.15 | T
+mérito del Reino celestial,
+@271 | T
+Domingo
+@272.0 | T
+puerta de la vida celestial,
+@272.1 | T
+puerta cerrada y abierta,
+@272.2 | T
+por la cual se entra al Señor,
+@272.3 | T
+rosa que no se marchita,
+@272.4 | T
+más preciosa que el mundo entero,
+@272.5 | T
+más deseable que todo tesoro,
+@272.6 | T
+más alta que el cielo,
+@272.7 | T
+más pura que los Ángeles,
+@272.8 | T
+alegría de los Arcángeles,
+@272.9 | T
+exultación de todos los Santos,
+@272.10 | T
+honor, alabanza, gloria y confianza nuestra,
+@273 | T
+Conclusión
+@274.0 | T
+Hija de Dios, María, míranos.
+@274.1 | T
+Hija de Joaquín, María, ámanos.
+@274.2 | T
+Hija de Ana, María, acógenos.
+@274.3 | T
+Cordera de Dios, tú, puerta de la esperanza, llévanos al Hijo.
+@274.4 | T
+Cordera de Dios, únenos a Él, lirio virginal.
+@274.5 | T
+Cordera de Dios, danos el Reino del descanso después del destierro.
+@278 | T
+Antífonas finales
+@280.0 | T
+OH GLORIOSA SEÑORA
+@280.1 | T
+Oh gloriosa Señora, / elevada sobre las estrellas, / amamantaste con tu sagrado pecho / a quien en su providencia te creó.
+Lo que la triste Eva nos quitó, / tú nos lo devuelves por tu santo Fruto; / para que los afligidos entren en los astros, / te has hecho ventana del cielo.
+Tú eres la puerta del Rey altísimo / y el paso resplandeciente de la luz; / oh pueblos redimidos, aclamad / la vida dada por la Virgen.
+Gloria a Ti, oh Señor, / que naciste de la Virgen, / con el Padre y el Espíritu Santo, / por los siglos eternos. Amén.
+@282 | T
+Indulgencia: 3 años; plenaria cada mes
+@284 | T
+Nueve Avemarías
+@285.0 | T
+Ave María, por tu santísima caridad,
+@285.1 | T
+Ave María, por tu profundísima humildad,
+@285.2 | T
+Ave María, por tu perfectísima obediencia,
+@285.3 | T
+Ave María, por tu purísima castidad,
+@285.4 | T
+Ave María, por tu ardentísima devoción,
+@285.5 | T
+Ave María, por tu abundantísima compasión,
+@285.6 | T
+Ave María, por tu resplandecientísima pureza,
+@285.7 | T
+Ave María, por tu suavísima dulzura,
+@285.8 | T
+Ave María, por tu magnífica alabanza,
+@288 | T
+En las fiestas de la Bienaventurada Virgen María
+@289.1 | DO
+V. Ruega por nosotros, Reina del santísimo Rosario.
+R. Para que seamos dignos de las promesas de Cristo.
+@290 | T
+Oremos
+@291.1 | T
+Oh Dios, cuyo Unigénito Hijo, con su vida, muerte y resurrección, nos mereció el premio de la salvación eterna: concédenos, te rogamos, que al venerar estos misterios en el santísimo Rosario de la Bienaventurada Virgen María, imitemos lo que contienen y alcancemos lo que prometen. Por el mismo Cristo nuestro Señor. Amén.
+@292 | T
+Antífona
+@293.1 | T
+Bajo tu amparo nos acogemos, santa Madre de Dios: no deseches las súplicas que te dirigimos en nuestras necesidades, antes bien líbranos siempre de todo peligro, oh Virgen gloriosa y bendita.
+@294 | T
+Indulgencia: 5 años; plenaria cada mes
+@296 | T
+Desde la víspera del 1.er domingo
+@297 | T
+de Adviento hasta la víspera de Navidad
+@298.1 | DO
+V. El ángel del Señor anunció a María.
+R. Y concibió del Espíritu Santo.
+@299 | T
+Oremos
+@300.1 | DO
+Derrama, Señor, tu gracia sobre nuestros corazones; y al reconocer, por el anuncio del ángel, la Encarnación de tu Hijo Jesucristo, conducidos por su Pasión y Cruz, lleguemos a la gloria de su Resurrección. Por Jesucristo Nuestro Señor. Amén.
+@301 | T
+Antífona
+@302.1 | DO
+Madre del Redentor, virgen fecunda, puerta del cielo siempre abierta, estrella del mar, ven a librar al pueblo que tropieza y quiere levantarse. Ante la admiración de cielo y tierra engendraste a tu santo Creador, y permaneces siempre virgen. Recibe el saludo del ángel Gabriel, y ten piedad de nosotros, pecadores.
+@304 | T
+Indulgencia: 5 años; plenaria cada mes
+@307 | T
+Desde Navidad hasta la víspera de la
+@308 | T
+Purificación de la B. V. María
+@309.1 | DO
+V. Después del parto, oh Virgen, has permanecido inviolada.
+R. Madre de Dios, intercede por nosotros.
+@310 | T
+Oremos
+@311.1 | DO
+Oh Dios, que por la fecunda virginidad de la bienaventurada María, diste al género humano los tesoros de la salvación eterna; concédenos, te rogamos, que experimentemos en favor nuestro la intercesión de Aquella por quien merecimos recibir al Autor de la vida, nuestro Señor Jesucristo, tu Hijo. Amén.
+@312 | T
+Antífona
+@313.1 | DO
+=@302.1
+@314 | T
+Indulgencia: 3 años
+@316 | T
+Desde la Purificación de la B. V. María
+@317 | T
+hasta el Miércoles Santo
+@318.1 | DO
+V. Permíteme cantar tus alabanzas, Virgen santa.
+R. Hazme fuerte contra tus enemigos.
+@319 | T
+Oremos
+@320.1 | DO
+¡Oh Dios de misericordia!, concédenos tu ayuda, pues somos débiles, para que, al recordar a la santa Madre de Dios, seamos auxiliados por su intercesión y nos levantemos de nuestra maldad. Por el mismo Jesucristo nuestro Señor. Amén.
+@321 | T
+Antífona
+@322.1 | DO
+Salve, Reina de los cielos y Señora de los ángeles; salve raíz, salve puerta que dio paso a nuestra luz. Alégrate, Virgen gloriosa, entre todas la más bella; salve, oh hermosa doncella, ruega a Cristo por nosotros.
+@324 | T
+Indulgencia: 5 años; plenaria cada mes
+@327 | T
+Desde el domingo de Pascua hasta el
+@328 | T
+viernes en la octava de Pentecostés
+@329.1 | DO
+V. Alégrate, Virgen María. Aleluya.
+R. Porque ha resucitado el Señor. Aleluya.
+@330 | T
+Oremos
+@331.1 | DO
+¡Oh Dios, que has alegrado al mundo por la resurrección de tu Hijo, nuestro Señor Jesucristo!, concédenos, por la intercesión de la Virgen María, su Madre, llegar a las alegrías de la eternidad. Por el mismo Jesucristo nuestro Señor. Amén.
+@332 | T
+Antífona
+@333.1 | DO
+Reina del cielo, alégrate, aleluya, porque el Señor, a quien has merecido llevar, aleluya, ha resucitado, según su palabra, aleluya. Ruega al Señor por nosotros, aleluya.
+@335 | T
+Desde el sábado en la octava de
+@336 | T
+Pentecostés hasta el 1.er
+@337 | T
+domingo de Adviento
+@338.1 | DO
+V. Ruega por nosotros, santa Madre de Dios.
+R. Para que seamos dignos de las promesas de Cristo.
+@339 | T
+Oremos
+@340.1 | T
+Concede, te rogamos, Señor Dios, a nosotros tus siervos gozar de perpetua salud de alma y cuerpo, y, por la gloriosa intercesión de la Bienaventurada siempre Virgen María, ser librados de la tristeza presente y disfrutar de la alegría eterna. Por Cristo nuestro Señor. Amén.
+@341 | T
+Antífona
+@342.1 | DO
+Salve, Reina y Madre de misericordia, vida, dulzura y esperanza nuestra; Salve. A ti llamamos los desterrados hijos de Eva; a ti suspiramos, gimiendo y llorando, en este valle de lágrimas. Ea, pues, Señora, abogada nuestra, vuelve a nosotros esos tus ojos misericordiosos, y después de este destierro muéstranos a Jesús, fruto bendito de tu vientre. ¡Oh clementísima, oh piadosa, oh dulce Virgen María!
+@344 | T
+Indulgencia: 5 años; 7 años en el mes de mayo; plenaria cada mes
+@347 | T
+Oraciones de conclusión
+@350.0 | T
+A TI, OH BIENAVENTURADO JOSÉ
+@350.1 | T
+A ti, oh bienaventurado José, acudimos en nuestra tribulación y, después de implorar el auxilio de tu santísima Esposa, solicitamos con confianza también tu patrocinio. Por aquella caridad que te unió a la Virgen Inmaculada Madre de Dios, y por el amor paternal con que estrechaste al Niño Jesús, te suplicamos que mires benigno la herencia que Jesucristo adquirió con su Sangre, y con tu poder y tu ayuda socorras nuestras necesidades. Protege, oh providentísimo Custodio de la divina Familia, la descendencia elegida de Jesucristo; aleja de nosotros, oh amantísimo Padre, toda contagio de errores y corrupciones; asístenos desde el cielo, oh fortísimo protector nuestro, en esta lucha contra el poder de las tinieblas; y como en otro tiempo libraste al Niño Jesús del peligro supremo de muerte, así defiende ahora a la santa Iglesia de Dios de las asechanzas del enemigo y de toda adversidad: y protege a cada uno de nosotros con tu perpetuo patrocinio, para que, sostenidos por tu ejemplo y tu ayuda, podamos vivir santamente, morir piadosamente y alcanzar en el cielo la eterna bienaventuranza. Amén.
+@352.0 | T
+A SAN MIGUEL ARCÁNGEL
+Oración de León XIII
+@352.1 | T
+Gloriosísimo Príncipe de la milicia celestial, san Miguel Arcángel, defiéndenos en la lucha y en el combate que sostenemos contra los príncipes y las potestades, contra los dominadores de este mundo de tinieblas, contra los espíritus malignos esparcidos por los aires. Acude en ayuda de los hombres, que Dios creó inmortales, hechos a imagen de su semejanza y rescatados a gran precio de la tiranía del diablo. Combate hoy, con el ejército de los bienaventurados Ángeles, las batallas del Señor, como antaño combatiste contra Lucifer, jefe de la soberbia, y sus ángeles apóstatas: no pudieron prevalecer, y ya no hubo lugar para ellos en el cielo. Pero fue precipitado aquel gran dragón, la serpiente antigua, que se llama diablo y satanás, el seductor de toda la tierra; fue arrojado a la tierra, y sus ángeles fueron arrojados con él. He aquí que el antiguo enemigo y homicida se ha levantado con violencia. Transfigurado en ángel de luz, con toda la turba de los espíritus malignos va rondando en secreto e invade la tierra, para borrar en ella el Nombre de Dios y de su Cristo, y para arrebatar, abatir y perder en la ruina eterna a las almas destinadas a la corona de gloria. El dragón maléfico derrama, como un río impurísimo, el veneno de su malicia sobre los hombres depravados de mente y corrompidos de corazón: el espíritu de mentira, de impiedad y de blasfemia; y el soplo mortífero de la lujuria, de todos los vicios y de todas las iniquidades. Los enemigos más astutos han colmado de amargura a la Iglesia, Esposa del Cordero inmaculado, la han embriagado de ajenjo; sobre todo lo que ella tiene de más querido han puesto sus manos impías. Allí donde fue puesta la sede del bienaventurado Pedro y la Cátedra de la verdad, establecida como luz de las naciones, allí han puesto el trono de su abominable impiedad; para que, herido el Pastor, puedan dispersar el rebaño. Presta, pues, tu ayuda, oh Jefe invencible, al pueblo de Dios contra las iniquidades espirituales que lo asaltan, y dale la victoria. La santa Iglesia te venera como guardián y patrono; se gloría de ti como defensor contra las potestades impías de la tierra y del infierno; a ti confió el Señor las almas de los redimidos, para establecerlas en la felicidad de lo alto. Ruega al Dios de la paz que aplaste a satanás bajo nuestros pies, para que no pueda ya retener cautivos a los hombres ni dañar a la Iglesia. Presenta nuestras oraciones en presencia del Altísimo, para que pronto nos alcancen las misericordias del Señor, y tú sujetes al dragón, la serpiente antigua, que es el diablo y satanás, y, encadenado, lo arrojes al abismo, para que no seduzca ya a las naciones. Por eso, confiados en tu protección y tutela,
+con la santa autoridad de la Santa Madre Iglesia
+[Sacerdote: con la autoridad de nuestro santo ministerio]
+emprendemos, con confianza y seguridad, rechazar los asaltos de la insidia diabólica, en el Nombre de Jesucristo, nuestro Dios y Señor.
+@354.1 | T
+V. He aquí la Cruz del Señor: huid, potestades enemigas.
+R. Ha vencido el León de la tribu de Judá, la raíz de David.
+V. Venga sobre nosotros tu misericordia, Señor.
+R. Como esperamos en Ti.
+V. Señor, escucha mi oración.
+R. Y llegue a Ti mi clamor.
+V. [Sacerdote] El Señor esté con vosotros.
+R. Y con tu espíritu.
+@355 | T
+Oremos
+@356.1 | T
+Oh Dios, Padre de nuestro Señor Jesucristo, invocamos tu santo Nombre e imploramos suplicantes tu clemencia: por intercesión de la Inmaculada siempre Virgen María, Madre de Dios, del bienaventurado Miguel Arcángel, del bienaventurado José, Esposo de la misma bienaventurada Virgen, de los bienaventurados Apóstoles Pedro y Pablo y de todos los Santos, dígnate prestarnos auxilio contra satanás y todos los demás espíritus impuros, que andan por el mundo para dañar al género humano y perder a las almas. Por el mismo Cristo nuestro Señor. Amén.
+@358 | T
+Oraciones por las almas del Purgatorio
+@361.0 | T
+DESDE LO HONDO
+@361.1 | DO
+Desde lo hondo a ti grito, Señor; Señor, escucha mi voz.
+Estén tus oídos atentos a la voz de mi súplica.
+Si llevas cuenta de los delitos, Señor, ¿quién podrá resistir?
+Pero de ti procede el perdón, y así infundes respeto.
+Mi alma espera en el Señor, espera en su palabra; mi alma aguarda al Señor, más que el centinela la aurora.
+Aguarde Israel al Señor, como el centinela la aurora;
+porque del Señor viene la misericordia, la redención copiosa;
+y Él redimirá a Israel de todos sus delitos.
+@361.2 | DO
+V. Señor, escucha mi oración.
+R. Y llegue a ti mi clamor.
+@363 | T
+Indulgencia: 3 años; 5 años cada día de noviembre; plenaria cada mes
+@365 | T
+Oremos
+@366.0 | T
+OH DIOS, CREADOR Y REDENTOR
+@366.1 | T
+Oh Dios, Creador y Redentor de todos los fieles, concede a las almas de tus siervos y siervas la remisión de todos sus pecados, para que obtengan, por nuestras piadosas súplicas, ese perdón que siempre desearon.
+Tú que vives y reinas por los siglos de los siglos. Amén.
+@366.2 | DO
+V. Dales, Señor, el descanso eterno.
+R. Y brille para ellos la luz perpetua.
+V. Descansen en paz. R. Amén.
+@369 | T
+Indulgencia: 7 años; plenaria
+@370 | T
+Domingo
+@371.1 | T
+Señor Dios Todopoderoso, te suplico, por la Sangre Preciosa que tu divino Hijo, nuestro Señor Jesucristo, derramó en el Huerto, que libres a las almas del Purgatorio, y entre todas especialmente a la más abandonada, y la conduzcas a tu Gloria, para que te bendiga y te glorifique por los siglos de los siglos. Amén.
+@373 | T
+Lunes
+@374.1 | T
+Señor Dios Todopoderoso, te suplico, por la Sangre Preciosa que tu divino Hijo, nuestro Señor Jesucristo, derramó en su crudelísima flagelación, que libres a las almas del Purgatorio, y entre todas especialmente a la que más obligada te está, y la conduzcas a tu Gloria, para que te bendiga y te glorifique por los siglos de los siglos. Amén.
+@377 | T
+Martes
+@378.1 | T
+Señor Dios Todopoderoso, te suplico, por la Sangre Preciosa que tu divino Hijo, nuestro Señor Jesucristo, derramó en su amarguísima coronación de espinas, que libres a las almas del Purgatorio, y entre todas especialmente a la más deudora de tu Grandeza, y la conduzcas a tu Gloria, para que te bendiga y te glorifique por los siglos de los siglos. Amén.
+@380 | T
+Miércoles
+@381.1 | T
+Señor Dios Todopoderoso, te suplico, por la Sangre Preciosa que tu divino Hijo, nuestro Señor Jesucristo, derramó al llevar la Cruz, que libres a las almas del Purgatorio, y entre todas especialmente a la que fue más devota de la Maternidad de la Bienaventurada María, y la conduzcas a tu Gloria, para que te bendiga y te glorifique por los siglos de los siglos. Amén.
+@383 | T
+Jueves
+@384.1 | T
+Señor Dios Todopoderoso, te suplico, por el Preciosísimo Sacramento del Cuerpo y de la Sangre que tu divino Hijo, nuestro Señor Jesucristo, dio a sus discípulos la víspera de su Pasión, y que en toda la Iglesia se administra y se recibe todavía fielmente, que libres a las almas del Purgatorio, y entre todas especialmente a la que más amó este Sacramento, para que por su virtud sea introducida en tu Gloria, y te bendiga y te glorifique por los siglos de los siglos. Amén.
+@386 | T
+Viernes
+@387.1 | T
+Señor Dios Todopoderoso, te suplico, por la Sangre Preciosa que tu divino Hijo, nuestro Señor Jesucristo, derramó hoy en el madero de la Cruz, que libres a las almas del Purgatorio, y entre todas especialmente a la más deudora de tu Grandeza por su descuido hacia tu Pasión, y la conduzcas a tu Gloria, para que te bendiga y te glorifique por los siglos de los siglos. Amén.
+@389 | T
+Sábado
+@390.1 | T
+Señor Dios Todopoderoso, te suplico, por la Sangre Preciosa que tu divino Hijo, nuestro Señor Jesucristo, derramó de su Costado traspasado, que libres a las almas del Purgatorio, y entre todas especialmente a la que más honró la Maternidad de la Bienaventurada Virgen María, y la conduzcas a tu Gloria, para que te bendiga y te glorifique por los siglos de los siglos. Amén.
+@393.0 | T
+Padre eterno, te ofrezco
+@393.1 | U
+Padre eterno, te ofrezco la Sangre preciosísima de tu divino Hijo Jesús, en unión con todas las Misas que se celebran hoy en el mundo, por todas las santas almas del Purgatorio, por los pecadores de todas partes, por los pecadores de la Iglesia universal, por los de mi casa y de mi familia. Amén
+@393.2 | T
+SOCORRE A TUS SIERVOS
+@393.3 | T
+Socorre, pues, te rogamos, a tus siervos, a quienes redimiste con tu Sangre preciosa.
+@394 | T
+Cinco Padrenuestros y Avemarías
+@396 | T
+Indulgencia: 300 días
+@397.0 | T
+OH MARÍA, TEN PIEDAD
+@397.1 | T
+Oh María, ten piedad de estas pobres Almas que, encerradas en las oscuras cárceles del lugar de expiación, no tienen a nadie en la tierra que piense en ellas. Dígnate, oh Buena Madre, volver hacia estas abandonadas una mirada de misericordia; inspira a muchos cristianos ricos en caridad el pensamiento de orar por ellas, y busca en tu Corazón materno los medios de socorrerlas con misericordia. Oh Madre del Perpetuo Socorro, ten piedad de las Almas más abandonadas del Purgatorio. Oh Jesús misericordioso, dales el descanso eterno.
+@398 | T
+Tres Salves
+@399.1 | DO
+=@342.1
+@403 | T
+Alma de Cristo
+@406.0 | U
+Alma de Cristo, santifícame.
+@406.1 | U
+Cuerpo de Cristo, sálvame.
+@406.2 | U
+Sangre de Cristo, embriágame.
+@406.3 | U
+Agua del costado de Cristo, lávame.
+@406.4 | U
+Pasión de Cristo, confórtame.
+@406.5 | U
+Oh buen Jesús, óyeme.
+@406.6 | U
+Dentro de tus llagas, escóndeme.
+@406.7 | U
+No permitas que me aparte de Ti.
+@406.8 | U
+Del maligno enemigo, defiéndeme.
+@406.9 | U
+En la hora de mi muerte, llámame,
+@406.10 | U
+y mándame ir a Ti,
+@406.11 | U
+para que con tus Santos te alabe
+@406.12 | U
+por los siglos de los siglos. Amén.
+@408 | T
+Indulgencia: 300 días; 7 años después de la Comunión; plenaria cada mes
+@411 | T
+Las cinco Llagas del Señor
+@413.0 | T
+A LA CRUZ
+@413.1 | T
+Oh buen Jesús, escóndeme en tus llagas.
+@414 | T
+Indulgencia: 300 días
+@415.1 | T
+Amabilísimo Señor Jesús Crucificado, profundamente postrado te adoro, con la Santísima María, con todos los Ángeles y los Bienaventurados del cielo, la señal sagrada de la Santísima Llaga de tu Mano derecha; y te pido la gracia, oh Señor, por el amor infinito con que quisiste, con todo tu espíritu, tu cuerpo y tu alma, sufrir tantos y tan atroces dolores en expiación de mis pecados, que de todo corazón detesto; y que concedas a la Iglesia la victoria sobre sus enemigos, y a todos sus hijos andar santamente en el camino de tus mandamientos. Amén.
+@419.1 | T
+Amabilísimo Señor Jesús Crucificado, profundamente postrado te adoro, con la Santísima María, con todos los Ángeles y los Bienaventurados del cielo, la señal sagrada de la Santísima Llaga de tu Mano izquierda; y te pido la gracia, oh Señor, para los pobres pecadores y los moribundos, especialmente para los que no quieren reconciliarse contigo. Amén.
+@421.1 | T
+Amabilísimo Señor Jesús Crucificado, profundamente postrado te adoro, con la Santísima María, con todos los Ángeles y los Bienaventurados del cielo, la señal sagrada de la Santísima Llaga de tu Pie derecho; y te pido la gracia, oh Señor, de que en todo el clero y entre las personas a Ti consagradas broten muchas flores de santidad. Amén.
+@423.1 | T
+Amabilísimo Señor Jesús Crucificado, profundamente postrado te adoro, con la Santísima María, con todos los Ángeles y los Bienaventurados del cielo, la señal sagrada de la Santísima Llaga de tu Pie izquierdo; y te pido la gracia, oh Señor, de la liberación de las Almas del Purgatorio, especialmente de las que, durante su vida, fueron más devotas de tus Santas Llagas. Amén.
+@425.1 | T
+Amabilísimo Señor Jesús Crucificado, profundamente postrado te adoro, con la Santísima María, con todos los Ángeles y los Bienaventurados del cielo, la señal sagrada de la Santísima Llaga de tu Sagrado Costado; y te pido la gracia, oh Señor, de que bendigas y escuches a todas las personas que se encomiendan a mis oraciones. Amén.
+@427.1 | T
+V. Virgen dolorosísima.
+R. Ruega por nosotros.
+@428 | T
+(tres veces)
+@429.0 | T
+JESÚS CRUCIFICADO
+@429.1 | T
+Jesús Crucificado, por los méritos de tu Pasión, fortalece estas oraciones: dame santidad de vida, la gracia de recibir los santos Sacramentos en el trance de la muerte y la gloria eterna. Amén.
+@431 | T
+Indulgencia: 3 años por el ejercicio completo
+@432.0 | T
+EN TU PRESENCIA, OH BUEN JESÚS
+@432.1 | T
+Heme aquí, oh buen y dulcísimo Jesús, que postrado de rodillas en tu presencia, con el más vivo ardor de mi alma te ruego y te suplico que te dignes imprimir en mi corazón vivos sentimientos de fe, de esperanza y de caridad, verdadero arrepentimiento de mis pecados y firmísimo propósito de enmienda; mientras, con grande afecto y dolor, contemplo y considero en mi interior tus cinco Llagas, teniendo ante los ojos lo que ya el profeta David ponía en tus labios acerca de Ti, oh buen Jesús: «Han taladrado mis manos y mis pies; han contado todos mis huesos».
+@434 | T
+Indulgencia: 10 años; plenaria con confesión y Comunión
+@435.0 | T
+OH DIOS, QUE POR LA PASIÓN
+@435.1 | T
+Oh Dios, que por la Pasión de tu Hijo unigénito y por sus cinco Llagas, con el derramamiento de la Sangre, reparaste la naturaleza humana perdida por el pecado: concédenos, te rogamos, que al venerar en la tierra las Llagas que Él recibió, merezcamos alcanzar en el cielo el fruto de su Sangre Preciosísima. Por el mismo Cristo nuestro Señor. Amén.
+@437 | T
+Indulgencia: 5 años; plenaria cada mes
+@439.0 | T
+HAZ, OH SEÑOR JESUCRISTO
+@439.1 | T
+Haz, oh Señor Jesucristo, que quienes veneramos devotamente tus Llagas las conservemos impresas en nuestros corazones, en nuestras costumbres y en nuestra vida.
+@440 | T
+Cinco Glorias al Padre
+@441 | T
+indulgencia 3 años
+@444 | T
+Oración por el Sumo Pontífice
+@446.1 | T
+Te encomiendo, oh Señor, a tu Iglesia esposa, al Sumo Pontífice, que es su cabeza visible, la exaltación y el triunfo de la Iglesia Católica, la extirpación de la herejía y de la idolatría, la paz entre los Príncipes católicos, la conversión de los pecadores, a todos los que están con nosotros, los parientes, los amigos, los enemigos, los benefactores espirituales y temporales, a todos los que se encomiendan a nuestras oraciones, y especialmente a los Asociados del Santuario de Pompeya, a los benefactores de los hijos e hijas de los encarcelados y de las huérfanas de la Virgen de Pompeya, y a todos los agregados a la Piadosa Unión por los agonizantes. Que todo aproveche a las santas Almas del Purgatorio.
+@447 | T
+Padre Nuestro · Ave María · Gloria al Padre, por las intenciones del Sumo Pontífice
+@450 | T
+Indulgencia: 3 años; plenaria cada mes
+@455 | T
+Himno eucarístico
+@457.1 | T
+Canta, oh lengua, el misterio del Cuerpo glorioso y de la Sangre preciosa, que el Rey de las naciones, fruto de un seno generoso, derramó para rescate del mundo.
+Dado a nosotros, nacido para nosotros de una Virgen intacta, y habiendo vivido en el mundo, tras esparcir la semilla de la palabra, concluyó en admirable orden el tiempo de su estancia.
+La noche de la última Cena, recostado a la mesa con sus hermanos, habiendo cumplido plenamente la ley sobre los manjares prescritos, con sus propias manos se da en alimento a los doce.
+El Verbo hecho carne convierte con su palabra el pan en carne; y el vino se hace Sangre de Cristo; y si los sentidos desfallecen, para afirmar un corazón sincero basta la sola fe.
+Adoremos, pues, postrados, tan gran Sacramento; ceda la antigua figura al nuevo rito; supla la fe el defecto de los sentidos.
+Al Padre y al Hijo sean alabanza y júbilo, salud, honor y poder, y bendición; y a Aquel que procede de ambos sea igual alabanza. Amén.
+@459 | T
+Indulgencia: 7 años; 10 años ante el Santísimo Sacramento; plenaria cada mes
+@463 | T
+Alabanzas divinas
+@466.0 | U
+Bendito sea Dios.
+@466.1 | U
+Bendito sea su santo Nombre.
+@466.2 | U
+Bendito sea Jesucristo, verdadero Dios y verdadero Hombre.
+@466.3 | U
+Bendito sea el Nombre de Jesús.
+@466.4 | U
+Bendito sea su Sacratísimo Corazón.
+@466.5 | U
+Bendita sea su Preciosísima Sangre.
+@466.6 | U
+Bendito sea Jesús en el Santísimo Sacramento del altar.
+@466.7 | U
+Bendito sea el Espíritu Santo Paráclito.
+@466.8 | U
+Bendita sea la excelsa Madre de Dios, María santísima.
+@466.9 | U
+Bendita sea su santa e Inmaculada Concepción.
+@466.10 | U
+Bendita sea su gloriosa Asunción.
+@466.11 | U
+Bendito sea el Nombre de María, Virgen y Madre.
+@466.12 | U
+Bendito sea san José, su castísimo Esposo.
+@466.13 | U
+Bendito sea Dios en sus Ángeles y en sus Santos.
+@466.14 | U
+Amén.
+@468 | T
+Indulgencia: 3 años; 5 años si se recitan en público; plenaria cada mes
+@471 | DO
+En el nombre del Padre ✠ y del Hijo y del Espíritu Santo. Amén.
+@497 | T
+Nota: cuando se concede la indulgencia plenaria «en las condiciones habituales», se requieren la confesión sacramental, la santa Comunión y la oración por las intenciones del Sumo Pontífice. Los números «Ench.» remiten al Enchiridion Indulgentiarum, ed. altera, Tipografía Políglota Vaticana 1952; la determinación temporal de estas concesiones, en días y años, fue modificada posteriormente.
+@500 | T
+Fuentes
+@503 | T
+Texto italiano de Efesios y del Salmo 90 traducido del latín por Giuseppe Cardillo · texto español: Divinum Officium
+@516 | T
+Créditos
+@517 | T
+Imágenes y fotografías
+@518 | T
+NUESTRA SEÑORA
+@519 | T
+=<span class="b red s">p. 7</span> <span class="s">Tiziano, Virgen con el Niño y los santos Antonio y Roque, Prado  ·  dominio público</span>
+@520 | T
+=<span class="b red s">p. 10</span> <span class="s">Nuestra Señora del Rosario de Pompeya, artista desconocido  ·  dominio público</span>
+@521 | T
+=<span class="b red s">p. 11</span> <span class="s">Lorenzo Lotto, Virgen del Rosario (1539), Cingoli  ·  dominio público</span>
+@522 | T
+=<span class="b red s">p. 15</span> <span class="s">Leonardo da Vinci, Anunciación, Galería de los Uffizi, Florencia  ·  dominio público</span>
+@523 | T
+=<span class="b red s">p. 16</span> <span class="s">Diego Velázquez, Coronación de la Virgen, Museo del Prado  ·  dominio público</span>
+@524 | T
+=<span class="b red s">p. 17</span> <span class="s">Fra Angelico, Anunciación, convento de San Marcos, Florencia  ·  dominio público; recortado</span>
+@525 | T
+=<span class="b red s">p. 19</span> <span class="s">Estatua de Nuestra Señora del Socorro, parroquia de Santa Maria del Soccorso all’Arenella, Nápoles  ·  fotografía de Giuseppe Cardillo</span>
+@526 | T
+=<span class="b red s">p. 22</span> <span class="s">William Bouguereau, La Vierge au lys  ·  dominio público</span>
+@527 | T
+=<span class="b red s">p. 25</span> <span class="s">Nuestra Señora de los Dolores de Castelpetroso, atribuida a G. B. Gagliardi, archivo del Santuario  ·  dominio público</span>
+@528 | T
+=<span class="b red s">p. 28</span> <span class="s">Annibale Carracci, Asunción de la Virgen, Museo del Prado  ·  dominio público</span>
+@529 | T
+=<span class="b red s">p. 29</span> <span class="s">Domenico Ghirlandaio, Visitación (1491), Louvre  ·  dominio público; colores retocados</span>
+@530 | T
+=<span class="b red s">p. 31</span> <span class="s">Nuestra Señora de Loreto, inspirada en la imagen de la Santa Casa  ·  imagen generada con IA</span>
+@531 | T
+=<span class="b red s">p. 35</span> <span class="s">Nuestra Señora de Guadalupe, artista desconocido  ·  dominio público</span>
+@532 | T
+=<span class="b red s">p. 36</span> <span class="s">Nuestra Señora de La Salette, estatua del santuario de La Salette; fotografía de Tylwyth Eldar  ·  CC BY-SA 4.0; recortado y aclarado</span>
+@533 | T
+=<span class="b red s">p. 37</span> <span class="s">Rafael, Madona Sixtina, Gemäldegalerie de Dresde  ·  dominio público; colores retocados</span>
+@534 | T
+=<span class="b red s">p. 38</span> <span class="s">Bartolomé Esteban Murillo, Inmaculada Concepción de El Escorial; fotografía de Jl FilpoC  ·  CC BY-SA 4.0</span>
+@535 | T
+=<span class="b red s">p. 39</span> <span class="s">Guido Reni, Presentación de Jesús en el Templo, Louvre  ·  dominio público</span>
+@536 | T
+=<span class="b red s">p. 40</span> <span class="s">Miguel Ángel, Piedad, basílica de San Pedro; fotografía de Stanislav Traykov  ·  CC BY 2.5; recortado</span>
+@537 | T
+=<span class="b red s">p. 47</span> <span class="s">Luca Giordano, Virgen con el Niño y las almas del Purgatorio, Houston  ·  dominio público</span>
+@538 | T
+=<span class="b red s">p. 51</span> <span class="s">Piero della Francesca, Virgen de la Misericordia, Sansepolcro  ·  dominio público</span>
+@539 | T
+CRISTO, EL ESPÍRITU SANTO Y LA IGLESIA
+@540 | T
+=<span class="b red s">p. 8</span> <span class="s">Paloma del Espíritu Santo en la Cátedra de Pedro de Bernini, basílica de San Pedro; fotografía de Dnalor 01  ·  CC BY-SA 3.0 AT</span>
+@541 | T
+=<span class="b red s">p. 13</span> <span class="s">Rafael, Disputa del Santísimo Sacramento (1509-1510), Estancias Vaticanas  ·  dominio público; recortado</span>
+@542 | T
+=<span class="b red s">p. 41</span> <span class="s">Guercino, Cristo resucitado se aparece a su Madre, Cento  ·  dominio público; aclarado</span>
+@543 | T
+=<span class="b red s">p. 42</span> <span class="s">Jean II Restout, Pentecostés  ·  dominio público</span>
+@544 | T
+=<span class="b red s">p. 46</span> <span class="s">León de Judá, al estilo de un grabado en acero  ·  imagen generada con IA</span>
+@545 | T
+=<span class="b red s">p. 55</span> <span class="s">Pietro Perugino, Entrega de las llaves (1481-1482), Capilla Sixtina  ·  dominio público</span>
+@546 | T
+=<span class="b red s">p. 56</span> <span class="s">Alessandro Allori, Última Cena, 1582, monasterio de Astino (Bérgamo)  ·  dominio público</span>
+@547 | T
+=<span class="b red s">p. 57</span> <span class="s">Alberto Durero, Adoración de la Trinidad (retablo Landauer), Viena  ·  dominio público; recortado</span>
+@548 | T
+=<span class="b red s">p. 58</span> <span class="s">Cristo Rey, al estilo de un grabado en acero  ·  imagen generada con IA</span>
+@549 | T
+SANTOS, ÁNGELES Y SÍMBOLOS
+@550 | T
+=<span class="b red s">port.</span> <span class="s">Cruz de la Camarga (fe, esperanza, caridad), inspirada en el símbolo diseñado en 1926 por Hermann-Paul a petición del marqués Folco de Baroncelli  ·  imagen generada con IA</span>
+@551 | T
+=<span class="b red s">p. 3</span> <span class="s">Armadura espiritual  ·  imagen generada con IA</span>
+@552 | T
+=<span class="b red s">p. 5</span> <span class="s">Medalla de san Benito (reverso), gráfico vectorial de SajoR  ·  CC BY-SA 4.0</span>
+@553 | T
+=<span class="b red s">p. 12</span> <span class="s">Domenichino, Ángel de la Guarda, Museo de Capodimonte, Nápoles  ·  dominio público</span>
+@554 | T
+=<span class="b red s">p. 43</span> <span class="s">Estatua de san José, parroquia de Santa Maria del Soccorso all’Arenella, Nápoles  ·  fotografía de Giuseppe Cardillo</span>
+@555 | T
+=<span class="b red s">p. 44</span> <span class="s">Guido Reni, San Miguel Arcángel  ·  dominio público; aclarado</span>
+@556 | T
+NOTAS
+@557 | T
+Las pinturas y grabados antiguos son de dominio público; las reproducciones proceden sobre todo de Wikimedia Commons y Google Arts &amp; Culture. Donde se indica, las imágenes se han recortado, aclarado o retocado en color para la impresión.
+@558 | T
+Las imágenes generadas con IA se crearon con Gemini (Google) a partir de instrucciones de Giuseppe Cardillo.
+@559 | T
+Licencias: CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0), CC BY-SA 3.0 AT (creativecommons.org/licenses/by-sa/3.0/at), CC BY 2.5 (creativecommons.org/licenses/by/2.5).
+@4 | T
+El Santo Rosario

@@ -5,9 +5,12 @@ const salva = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } ca
 
 const OPZ = Object.assign({ lingua: 'due', volgare: 'it', corpo: 1, tema: 'auto', salta: [] }, leggi('opzioni', {}));
 // lingua accanto al latino: i testi stanno in en.js, le scritte dell'app in ui-en.js; dove manca resta l'italiano
-const inglese = () => OPZ.volgare === 'en';
-const t = s => inglese() ? UI_EN[s] ?? s : s;
-const testo = (chiave, originale) => inglese() ? EN[chiave] ?? originale : originale;
+const LINGUE = [['it', 'Italiano', 'it-IT'], ['en', 'English', 'en-GB'], ['fr', 'Français', 'fr-FR'], ['es', 'Español', 'es-ES'], ['de', 'Deutsch', 'de-DE']];
+const volgare = () => LINGUE.some(l => l[0] === OPZ.volgare) ? OPZ.volgare : 'it';
+const trad = () => window.TR?.[volgare()];
+const t = s => window.UI?.[volgare()]?.[s] ?? s;
+const testo = (chiave, originale) => trad()?.[chiave] ?? originale;
+const luogo = () => LINGUE.find(l => l[0] === volgare())[2];
 const range = (a, b) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
 
 // numeri = posizione del blocco nel documento di origine (vedi strumenti/estrai.py)
@@ -42,7 +45,7 @@ const blocco = v => {
   if (!b || INDICE_CARTA.includes(i)) return '';
   if (b.p) return `<div class="par">${testo(i, b.p)}</div>`;
   return `<div class="tab">${b.t.slice(da, a).map((r, k) => {
-    const chiave = `${i}.${(da || 0) + k}`, lingua = inglese() && EN[chiave] ? 'en' : 'it';
+    const chiave = `${i}.${(da || 0) + k}`, lingua = trad()?.[chiave] ? volgare() : 'it';
     return `<div class="riga"><div class="la" lang="la">${r[0] || ''}</div><div class="it" lang="${lingua}">${testo(chiave, r[1] || '')}</div></div>`;
   }).join('')}</div>`;
 };
@@ -60,7 +63,7 @@ async function anno(y) {
   return cache[y];
 }
 const voceDi = async d => (await anno(d.getFullYear()))?.[chiave(d)] || null;
-const lunga = d => d.toLocaleDateString(inglese() ? 'en-GB' : 'it-IT', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+const lunga = d => { const x = d.toLocaleDateString(luogo(), { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }); return x.charAt(0).toUpperCase() + x.slice(1); };
 
 // ---------- sequenza della recita ----------
 function sequenza(d, tipo, voce) {
@@ -78,7 +81,7 @@ function sequenza(d, tipo, voce) {
   agg('Ricordati', [87, 88, 89, 90], { corona: 6 }); agg('Preghiera di San Bernardo', range(91, 112), { corona: 6 });
   const m = MISTERI[tipo];
   m.v.forEach((v, n) => {
-    const et = inglese() ? `Decade ${n + 1}` : `${n + 1}ª decina`;
+    const et = volgare() === 'it' ? `${n + 1}ª decina` : `${t('Decina')} ${n + 1}`;
     const pater = Corona.pater(n), ave = Corona.decina(n), gloria = ave + 10;
     agg(`${et} · ${t('Mistero')}`, (n ? [] : m.testa).concat(v), { corona: pater });
     agg(`${et} · ${t('Padre Nostro')}`, [116], { corona: pater });
@@ -138,7 +141,9 @@ async function inizio() {
   ${r && r.data === iso(d) ? `<a class="grande" href="#recita/${r.data}/${r.tipo}/${r.i}">${t('Riprendi la recita')}</a>` : ''}
   <a class="grande" id="inizia" href="#recita/${iso(d)}/${tipo}/0">${t(r && r.data === iso(d) ? 'Ricomincia da capo' : 'Inizia il Rosario')}</a>
   <p class="altri">${t('Altri misteri')}: ${Object.keys(MISTERI).filter(k => k !== tipo).map(k => `<a href="#recita/${iso(d)}/${k}/0">${t(k)}</a>`).join(' · ')}</p>
-  <nav><a href="#libretto">${t('Libretto')}</a><a href="#calendario">${t('Calendario')}</a><a href="#opzioni">${t('Opzioni')}</a></nav>`;
+  <nav><a href="#libretto">${t('Libretto')}</a><a href="#calendario">${t('Calendario')}</a><a href="#opzioni">${t('Opzioni')}</a></nav>
+  <p class="scelta-lingua"><label>🌐 <select id="lingua-home" aria-label="Language">${LINGUE.map(l => `<option value="${l[0]}" ${l[0] === volgare() ? 'selected' : ''}>${l[1]}</option>`).join('')}</select></label></p>`;
+  $('#lingua-home').onchange = e => { OPZ.volgare = e.target.value; salva('opzioni', OPZ); applica(); inizio(); };
   $('#inizia').onclick = () => { try { localStorage.removeItem('ripresa'); } catch {} grano = 0; ultimo = ''; };
 }
 
@@ -203,7 +208,7 @@ async function calendario(mese) {
   const giorni = range(1, Lit.D(y, m + 1, 0).getDate()).map(g => {
     const d = Lit.D(y, m, g), v = dati?.[chiave(d)];
     return `<li class="${d.getDay() ? '' : 'domenica'} ${iso(d) === iso(oggi()) ? 'oggi' : ''}"><a href="#recita/${iso(d)}/${Lit.misteri(d)}/0">
-      <span class="num">${g}<small>${d.toLocaleDateString(inglese() ? 'en-GB' : 'it-IT', { weekday: 'short' })}</small></span><i class="colore ${v ? v[2] : ''}"></i>
+      <span class="num">${g}<small>${d.toLocaleDateString(luogo(), { weekday: 'short' })}</small></span><i class="colore ${v ? v[2] : ''}"></i>
       <span>${v ? `${v[0]}<small>${v[1]}</small>${v[3].map(c => `<small class="comm">Comm. ${c}</small>`).join('')}` : '—'}</span></a></li>`;
   }).join('');
   main.innerHTML = `<div class="mesi"><a href="#calendario/${muovi(-1)}">‹</a><input type="month" id="mese" value="${mese}" min="2026-01" max="2060-12"><a href="#calendario/${muovi(1)}">›</a></div>
@@ -212,7 +217,7 @@ async function calendario(mese) {
 }
 
 function applica() {
-  document.documentElement.lang = OPZ.volgare;
+  document.documentElement.lang = volgare();
   document.documentElement.dataset.lingua = OPZ.lingua;
   document.documentElement.dataset.tema = OPZ.tema;
   document.documentElement.style.setProperty('--scala', OPZ.corpo);
@@ -221,8 +226,8 @@ function opzioni() {
   testata('Opzioni');
   const sel = (k, voci) => `<select data-k="${k}">${voci.map(([v, n]) => `<option value="${v}" ${String(OPZ[k]) === String(v) ? 'selected' : ''}>${t(n)}</option>`).join('')}</select>`;
   main.innerHTML = `<form class="opzioni">
-    <label>${t('Lingua accanto al latino')} ${sel('volgare', [['it', 'Italiano'], ['en', 'English']])}</label>
-    <label>${t('Lingua')} ${sel('lingua', [['due', inglese() ? 'Latin and English' : 'Latino e italiano'], ['la', 'Solo latino'], ['it', inglese() ? 'English only' : 'Solo italiano']])}</label>
+    <label>${t('Lingua accanto al latino')} ${sel('volgare', LINGUE.map(l => [l[0], l[1]]))}</label>
+    <label>${t('Lingua')} ${sel('lingua', [['due', volgare() === 'it' ? 'Latino e italiano' : t('Latino e traduzione')], ['la', 'Solo latino'], ['it', volgare() === 'it' ? 'Solo italiano' : t('Solo traduzione')]])}</label>
     <label>${t('Grandezza del testo')} ${sel('corpo', [[0.9, 'Piccolo'], [1, 'Normale'], [1.2, 'Grande'], [1.45, 'Molto grande']])}</label>
     <label>${t('Tema')} ${sel('tema', [['auto', 'Come il telefono'], ['chiaro', 'Chiaro'], ['notte', 'Notte']])}</label>
     <fieldset><legend>${t('Parti da includere nella recita')}</legend>

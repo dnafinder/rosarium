@@ -6,9 +6,9 @@
 
 ## 📖 Présentation
 
-Rosarium est une application web installable qui guide la récitation du Saint Rosaire en latin, avec l’italien ou l’anglais en regard. Elle est tirée du livret *Ad Jesum per Mariam* de Giuseppe Cardillo et reste fidèle à la tradition préconciliaire : les textes et les indulgences sont reproduits tels qu’ils figurent dans le livret.
+Rosarium est une application web installable qui guide la récitation du Saint Rosaire en latin, avec l’italien, l’anglais, le français, l’espagnol ou l’allemand en regard. Elle est tirée du livret *Ad Jesum per Mariam* de Giuseppe Cardillo et reste fidèle à la tradition préconciliaire : les textes et les indulgences sont reproduits tels qu’ils figurent dans le livret.
 
-L’interface est en italien ou en anglais. L’application fonctionne dans le navigateur, peut être ajoutée à l’écran d’accueil du téléphone et fonctionne hors ligne après la première visite.
+L’interface est en italien, anglais, français, espagnol ou allemand. L’application fonctionne dans le navigateur, peut être ajoutée à l’écran d’accueil du téléphone et fonctionne hors ligne après la première visite.
 
 ## ✨ Fonctions
 
@@ -18,7 +18,7 @@ L’interface est en italien ou en anglais. L’application fonctionne dans le n
 - Calendrier liturgique de 2026 à 2060 (*Divino Afflatu*, 1954), avec fête, rang, couleur et commémoraisons. Le bandeau supérieur prend la couleur du jour.
 - Livret complet, consultable par chapitres.
 - Reprise là où l’on s’était arrêté, ou depuis le début.
-- Latin avec italien ou anglais en regard, latin seul ou traduction seule ; quatre tailles de texte ; thème clair et thème nuit.
+- Latin avec italien, anglais, français, espagnol ou allemand en regard, latin seul ou traduction seule ; quatre tailles de texte ; thème clair et thème nuit.
 - Les parties facultatives peuvent être exclues.
 - L’écran reste allumé pendant la récitation, si le navigateur le permet.
 
@@ -127,7 +127,7 @@ Le code de l’application et le contenu original de Giuseppe Cardillo (composit
 Ne sont pas couverts par cette licence :
 
 - **Calendrier :** généré avec [Divinum Officium](https://github.com/DivinumOfficium/divinum-officium), MIT ([copie jointe](calendario/LICENSE-DivinumOfficium)).
-- **Texte anglais :** *The Raccolta* (1910), [Divinum Officium](https://github.com/DivinumOfficium/divinum-officium) (MIT), version Douay-Rheims ; le reste est traduit par Claude (intelligence artificielle). La provenance de chaque texte figure dans [strumenti/inglese.txt](strumenti/inglese.txt).
+- **Textes anglais, français, espagnol et allemand :** repris de [Divinum Officium](https://github.com/DivinumOfficium/divinum-officium) (MIT) lorsqu’ils y figuraient ; l’anglais aussi de *The Raccolta* (1910) et de la version Douay-Rheims ; le reste est traduit par Claude (intelligence artificielle) et reste à relire. La provenance de chaque texte figure dans les fichiers de [strumenti/lingue](strumenti/lingue).
 - **Textes et images de tiers :** sources, auteurs et licences figurent dans le livret, chapitres *Fonti* et *Crediti e licenze*. Les œuvres du domaine public le restent ; les images sous licence Creative Commons (CC BY-SA 4.0, CC BY-SA 3.0 AT, CC BY 2.5) conservent leurs propres conditions.
 
 ---
