@@ -142,7 +142,8 @@ async function inizio() {
   <a class="grande" id="inizia" href="#recita/${iso(d)}/${tipo}/0">${t(r && r.data === iso(d) ? 'Ricomincia da capo' : 'Inizia il Rosario')}</a>
   <p class="altri">${t('Altri misteri')}: ${Object.keys(MISTERI).filter(k => k !== tipo).map(k => `<a href="#recita/${iso(d)}/${k}/0">${t(k)}</a>`).join(' · ')}</p>
   <nav><a href="#libretto">${t('Libretto')}</a><a href="#calendario">${t('Calendario')}</a><a href="#opzioni">${t('Opzioni')}</a></nav>
-  <p class="scelta-lingua"><label>🌐 <select id="lingua-home" aria-label="Language">${LINGUE.map(l => `<option value="${l[0]}" ${l[0] === volgare() ? 'selected' : ''}>${l[1]}</option>`).join('')}</select></label></p>`;
+  <p class="scelta-lingua"><label>🌐 <select id="lingua-home" aria-label="Language">${LINGUE.map(l => `<option value="${l[0]}" ${l[0] === volgare() ? 'selected' : ''}>${l[1]}</option>`).join('')}</select></label></p>
+  <p class="admdg">Ad majórem Dei glóriam</p>`;
   $('#lingua-home').onchange = e => { OPZ.volgare = e.target.value; salva('opzioni', OPZ); applica(); inizio(); };
   $('#inizia').onclick = () => { try { localStorage.removeItem('ripresa'); } catch {} grano = 0; ultimo = ''; };
 }

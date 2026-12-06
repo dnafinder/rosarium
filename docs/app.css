@@ -56,3 +56,5 @@ footer{position:fixed;bottom:0;left:0;right:0;background:var(--fondo);border-top
 #daccapo{display:block;margin:.4rem auto 0;font:inherit;font-size:.85rem;background:none;border:0;color:var(--tenue);text-decoration:underline;padding:.3rem 1rem}
 
 .scelta-lingua{text-align:center;margin:1.2rem 0 .4rem}.scelta-lingua select{font:inherit;padding:.3rem .5rem;border:1px solid var(--linea);border-radius:.4rem;background:transparent;color:inherit}
+
+.admdg{text-align:center;font-style:italic;color:var(--tenue);margin:1.4rem 0 .6rem;letter-spacing:.04em}
