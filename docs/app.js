@@ -85,16 +85,21 @@ const durata = gg => {
   if (G || !A) v.push(`${G} ${t(G === 1 ? 'giorno' : 'giorni')}`);
   return v.join(` ${t('e')} `);
 };
-// ogni plenaria si conta: una per preghiera e per mese («semel in mense»), una per preghiera nella festa degli Angeli
+// una sola plenaria al giorno (can. 928 del Codice del 1917), e per ogni preghiera una volta al mese («semel in mense»);
+// nella festa degli Angeli Custodi la plenaria della festa è una concessione in più per quella preghiera
 const conta = (l, data) => {
   const x = indulgenzeDi(l, data);
   if (!x.gg && !x.pl.length) return '';
-  const c = leggi('indulgenze', { gg: 0, mesi: [] }), nuove = [];
+  const c = leggi('indulgenze', { gg: 0, mesi: [] });
+  c.usate ||= [];
   c.gg += x.gg;
-  for (const k of x.pl.map(b => `${data.slice(0, 7)}:${b}`).concat(x.ang.map(b => `${data.slice(0, 4)}-angeli:${b}`)))
-    if (!c.mesi.includes(k)) { c.mesi.push(k); nuove.push(k); }
+  let nuova = false;
+  if (x.pl.length && !c.mesi.includes(data)) {
+    const cand = x.pl.map(b => `${data.slice(0, 7)}:${b}`).concat(x.ang.map(b => `${data.slice(0, 4)}-angeli:${b}`)).filter(k => !c.usate.includes(k));
+    if (cand.length) { c.usate.push(cand[0]); c.mesi.push(data); nuova = true; }
+  }
   salva('indulgenze', c);
-  return [x.gg ? `+${durata(x.gg)}` : '', nuove.length ? `+${nuove.length} ${t(nuove.length === 1 ? 'plenaria' : 'plenarie')}` : ''].filter(Boolean).join(' · ');
+  return [x.gg ? `+${durata(x.gg)}` : '', nuova ? `+1 ${t('plenaria')}` : ''].filter(Boolean).join(' · ');
 };
 function avviso(m) {
   if (!m) return;
@@ -189,7 +194,7 @@ function indulgenzeHome() {
   return `<p class="indul"><a href="#indulgenze" title="${t('Indulgenze lucrate')}">✠ ${durata(c.gg)}${pl}</a></p>`;
 }
 
-const NOTA_INDUL = 'Il computo segue l’Enchiridion Indulgentiarum del 1952, come nel libretto, e prende la concessione base di ogni preghiera, più i bonus che dipendono dalla data (maggio, ottobre, novembre, festa degli Angeli Custodi). Quelli che dipendono da come preghi (in pubblico, dopo la Comunione, davanti al Santissimo) si contano solo se li spunti nelle Opzioni; le spunte si tolgono da sole a fine recita. Ogni indulgenza plenaria è contata, una volta al mese per ciascuna preghiera come dice il libretto, e anche nella festa degli Angeli Custodi. Si applica a te o ai defunti, alle condizioni consuete: confessione sacramentale, santa Comunione e preghiera secondo le intenzioni del Sommo Pontefice. Il contatore si fida di te: conta le sezioni che hai percorso fino in fondo.';
+const NOTA_INDUL = 'Il computo segue l’Enchiridion Indulgentiarum del 1952, come nel libretto, e prende la concessione base di ogni preghiera, più i bonus che dipendono dalla data (maggio, ottobre, novembre, festa degli Angeli Custodi). Quelli che dipendono da come preghi (in pubblico, dopo la Comunione, davanti al Santissimo) si contano solo se li spunti nelle Opzioni; le spunte si tolgono da sole a fine recita. Si conta una sola indulgenza plenaria al giorno (can. 928 del Codice del 1917), e per ogni preghiera una volta al mese, come dice il libretto. Si applica a te o ai defunti, alle condizioni consuete: confessione sacramentale, santa Comunione e preghiera secondo le intenzioni del Sommo Pontefice. Il contatore si fida di te: conta le sezioni che hai percorso fino in fondo.';
 function indulgenze() {
   testata('Indulgenze lucrate');
   const c = leggi('indulgenze', { gg: 0, mesi: [] });
