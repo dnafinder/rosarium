@@ -1,0 +1,1221 @@
+# Deutsche Spalte. "@Schlüssel | Quelle", dann eine Zeile je Absatz des italienischen Originals. "=@Schlüssel" kopiert einen anderen Eintrag.
+# Quellen: DO = Divinum Officium (MIT, siehe calendario/LICENSE-DivinumOfficium); T = von Claude (KI) für diese App übersetzt, zu prüfen;
+# U = gebräuchliche Fassung aus dem Gedächtnis. Nach Änderungen: python3 strumenti/lingue.py de
+@7 | T
+Nicht uns, Herr, nicht uns, sondern deinem Namen gib die Ehre · Ps 115, 1
+@11 | T
+Geistliche Vorbereitung auf den Heiligen Rosenkranz
+@13.0 | T
+KREUZZEICHEN
+@13.1 | DO + T
+Im Namen des Vaters ✠ und des Sohnes und des Heiligen Geistes. Amen.
+V. Herr, öffne meine Lippen,
+R. Und mein Mund wird dein Lob verkünden.
+V. Unsere Hilfe ist im Namen des Herrn,
+R. Der Himmel und Erde erschaffen hat.
+@15.0 | T
+CONFITEOR
+@15.1 | DO
+Ich bekenne Gott dem Allmächtigen, der seligen, allzeit reinen Jungfrau Maria, dem heiligen Erzengel Michael, dem heiligen Johannes dem Täufer, den heiligen Aposteln Petrus und Paulus, allen Heiligen, und euch, Brüder, daß ich viel gesündigt habe in Gedanken, Worten und Werken: durch meine Schuld, durch meine Schuld, durch meine große Schuld. Darum bitte ich die selige Jungfrau Maria, den heiligen Erzengel Michael, den heiligen Johannes den Täufer, die heiligen Apostel Petrus und Paulus, alle Heiligen und euch, Brüder, für mich zu beten bei Gott, unserm Herrn.
+@17.0 | T
+REUEGEBET
+@17.1 | T
+Mein Gott, von Herzen reut mich alle meine Sünde, und ich verabscheue sie, weil ich durch das Sündigen nicht nur die Strafen verdient habe, die du gerechterweise festgesetzt hast, sondern vor allem weil ich dich beleidigt habe, das höchste Gut, das über alles geliebt zu werden verdient. Darum nehme ich mir fest vor, mit der Hilfe deiner Gnade künftig nicht mehr zu sündigen und die nächste Gelegenheit zur Sünde zu meiden. Amen.
+@17.2 | T
+GLORIA
+@17.3 | DO
+Ehre sei Gott in der Höhe und auf Erden Frieden den Menschen, die guten Willens sind. Wir loben dich. Wir preisen dich. Wir beten dich an. Wir verherrlichen dich. Wir sagen dir Dank ob deiner großen Herrlichkeit. Herr und Gott, König des Himmels, Gott, allmächtiger Vater! Herr Jesus Christus, eingeborener Sohn! Herr und Gott, Lamm Gottes, Sohn des Vaters! Du nimmst hinweg die Sünden der Welt: erbarme dich unser. Du nimmst hinweg die Sünden der Welt: nimm unser Flehen gnädig auf. Du sitzest zur Rechten des Vaters: erbarme dich unser. Denn du allein bist der Heilige, du allein der Herr, du allein der Höchste, Jesus Christus, mit dem Heiligen Geiste, in der Herrlichkeit Gottes des Vaters. Amen.
+@19.0 | T
+DIE WAFFENRÜSTUNG GOTTES
+@19.1 | T
+O Panzer des Blutes des Erlösers, verteidige mich auf allen meinen Wegen und in den geistlichen Kämpfen; hülle meine Gedanken, meine Kräfte und meine Sinne in deinen schützenden Panzer; ergieße deine Kraft in meinen Leib. Die feurigen Pfeile des Bösen sollen mich weder am Leib noch an der Seele treffen; weder Gift noch Zauber noch Okkultismus sollen mir schaden; kein Geist, verkörpert oder körperlos, soll mich beunruhigen. Satan und die Heerscharen der Bösen sollen fern von mir fliehen, wenn sie den Schutz des Panzers deines Blutes sehen. Von allem Übel und aller Gefahr befreie mich, o glorreiches Blut des Erlösers, damit ich die mir anvertraute Sendung erfüllen und Gott die Ehre geben kann. Ich weihe mich frei und gern, mich und meine Familie, der Macht deines erlösenden Blutes. Herr Jesus, befreie mich, meine Familie und alle meine Angehörigen von allem Übel und aller Gefahr. Amen.
+@21.0 | T
+BRIEF AN DIE EPHESER
+6, 10–18
+@21.1 | T
+Brüder, werdet stark durch die Kraft und Macht des Herrn. Zieht die Waffenrüstung Gottes an, damit ihr den listigen Anschlägen des Teufels widerstehen könnt. Denn wir haben nicht gegen Fleisch und Blut zu kämpfen, sondern gegen die Mächte und Gewalten, gegen die Beherrscher dieser finsteren Welt, gegen die bösen Geister des himmlischen Bereichs. Darum greift zur Waffenrüstung Gottes, damit ihr am bösen Tag standhalten, alles vollbringen und das Feld behaupten könnt. Seid also standhaft: Gürtet euch mit Wahrheit, zieht den Panzer der Gerechtigkeit an und tragt als Schuhe die Bereitschaft, das Evangelium des Friedens zu verkünden. Vor allem greift zum Schild des Glaubens; mit ihm könnt ihr alle feurigen Pfeile des Bösen auslöschen. Nehmt den Helm des Heils und das Schwert des Geistes, das ist das Wort Gottes. Betet zu jeder Zeit im Geist, mit allem Bitten und Flehen; wacht dafür mit aller Ausdauer und bittet für alle Heiligen.
+@23.0 | T
+PSALM 90
+hebr. 91
+@23.1 | DO
+Wer unter dem Beistand des Allerhöchsten wohnt, wird im Schutz des Gottes des Himmels weilen. Er wird zum Herrn sagen: „Mein Hort bist Du und meine Zuflucht! Mein Gott, auf ihn will ich hoffen, denn er hat mich befreit aus der Schlinge der Jäger und von dem schroffen Wort.“ Mit seinen Schwingen wird er dich überschatten, und unter seinen Flügeln darfst du hoffen. Wie ein Schild wird dich seine Wahrheit umgeben, du mußt nicht bangen vor dem Schrecken der Nacht, vor dem Pfeil, der bei Tag fliegt, vor dem Unheil, das im Finstern schleicht, vor dem Anschlag und dem mittags Dämon. An deiner Seite werden tausend fallen und zehntausend zu deiner Rechten, aber dir wird es nicht nahen. Doch mit deinen Augen wirst du es schauen und die Vergeltung an den Sündern sehen. Denn Du, Herr, bist meine Hoffnung. Den Allerhöchsten hast du zu deiner Zuflucht gemacht. Kein Unheil wird dir widerfahren, und keine Plage wird deinem Zelt sich nahen, denn seinen Engeln hat er deinetwegen geboten, daß sie dich behüten auf all deinen Wegen. Auf Händen werden sie dich tragen, daß du deinen Fuß nicht etwa an einen Stein stößt. Über Natter und Otter wirst du schreiten und Löwen und Drachen zertreten. Weil er auf mich gehofft hat, will ich ihn befreien, ich will ihn beschützen, denn er kennt meinen Namen. Er wird zu mir rufen und ich werde ihn erhören, ich bin bei ihm in der Bedrängnis, ich werde ihn retten und ihn verherrlichen. Mit langem Leben will ich ihn erfüllen und ihm zeigen mein Heil.
+@26.0 | T
+ZUM HEILIGEN ERZENGEL MICHAEL
+@26.1 | U
+Heiliger Erzengel Michael, verteidige uns im Kampf; sei unser Schutz gegen die Bosheit und die Nachstellungen des Teufels. „Gott gebiete ihm!“, so bitten wir flehentlich; und du, Fürst der himmlischen Heerscharen, stoße den Satan und die anderen bösen Geister, die in der Welt umhergehen, um die Seelen zu verderben, durch die Kraft Gottes in die Hölle hinab. Amen.
+@29.0 | T
+KREUZ DES HEILIGEN BENEDIKT
+@29.1 | T
+Das heilige Kreuz sei mein Licht,
+nie sei der Drache mein Führer!
+Weiche, Satan!
+Rate mir nie zu eitlen Dingen:
+böse ist, was du mir bietest,
+trink selbst dein Gift!
+@32.0 | T
+KREUZ DES HEILIGEN ZACHARIAS
+@34 | T
+Gegen die Pest
+@35.0 | T
+Das Kreuz Christi rette mich.
+@35.1 | T
+Der Eifer um dein Haus befreie mich.
+@35.2 | T
+Das Kreuz Christi siegt, herrscht, gebietet; durch das Zeichen des Kreuzes befreie mich, Herr, von dieser Pest.
+@35.3 | T
+Mein Gott, vertreibe die Pest von diesem Ort und befreie mich.
+@35.4 | T
+In deine Hände befehle ich meinen Geist, mein Herz und meinen Leib.
+@35.5 | T
+Vor Himmel und Erde war Gott, und Gott ist mächtig, mich von dieser Pest zu befreien.
+@35.6 | T
+Das Kreuz Christi ist mächtig, die Pest von diesem Ort und von meinem Leib zu vertreiben.
+@35.7 | T
+Gut ist es, schweigend auf die Hilfe Gottes zu warten, damit er die Pest von mir vertreibe.
+@35.8 | T
+Ich habe mein Herz geneigt, deine Satzungen zu erfüllen; ich werde nicht zuschanden, denn ich rufe dich an.
+@35.9 | T
+Ich beneidete die Ungerechten, als ich das Glück der Bösen sah, und ich hoffte auf dich.
+@35.10 | T
+Das Kreuz Christi schlage die Dämonen in die Flucht, vertreibe die verdorbene Luft und die Pest.
+@35.11 | T
+Ich bin das Heil, spricht der Herr; ruft mich an, und ich werde euch erhören und euch von dieser Pest befreien.
+@35.12 | T
+Ein Abgrund ruft dem anderen, und mit deiner Stimme hast du die Dämonen vertrieben: befreie mich von dieser Pest.
+@35.13 | T
+Wohl dem Menschen, dessen Hoffnung der Name des Herrn ist und der sich nicht den Nichtigkeiten und lügnerischen Torheiten zuwendet.
+@35.14 | T
+Das Kreuz Christi, einst Schmach und Verachtung, nun Ruhm und Adel, sei mein Heil und vertreibe von mir den Teufel, die verdorbene Luft und die Pest.
+@35.15 | T
+Der Eifer für die Ehre Gottes bekehre mich, bevor ich sterbe, und in deinem Namen rette mich vor dieser Pest.
+@37.0 | T
+Das Zeichen des Kreuzes befreie das Volk Gottes und von dieser Pest alle, die auf es vertrauen.
+@37.1 | T
+Ist das euer Dank an den Herrn, törichtes und unweises Volk? Erfüllt eure Gelübde dem Allerhöchsten.
+@37.2 | T
+Meine Zunge soll am Gaumen kleben, wenn ich dich nicht preise: befreie, die auf dich hoffen; auf dich vertraue ich, befreie mich, o Gott, von dieser Pest und von diesem Ort, an dem dein Name angerufen wird.
+@37.3 | T
+Finsternis lag über der ganzen Erde bei deinem Tod, Herr, mein Gott: die Macht des Teufels werde ungewiss und finster, denn dazu ist der Sohn Gottes gekommen, die Werke des Teufels zu zerstören; vertreibe mit deiner Macht von diesem Ort und von mir, deinem Diener, diese Pest, und die verdorbene Luft entferne sich von mir in die äußere Finsternis.
+@37.4 | T
+Das Kreuz Christi verteidige uns und vertreibe die Pest von diesem Ort und von mir, deinem Diener, denn du bist gut und barmherzig, voll Mitleid und treu.
+@37.5 | T
+Wohl dem Menschen, der sich nicht den Nichtigkeiten und lügnerischen Torheiten zuwendet: am Tag des Unglücks wird der Herr ihn befreien. Herr, auf dich habe ich gehofft: befreie mich von dieser Pest.
+@37.6 | T
+Der Herr ist meine Zuflucht geworden, denn ich habe auf dich gehofft: befreie mich von dieser Pest.
+@37.7 | T
+Wende dich mir zu und erbarme dich meiner, Herr, mein Gott Adonai, aus deiner heiligen Wohnung der Majestät, und in deiner Barmherzigkeit befreie mich von dieser Pest.
+@37.8 | T
+Du bist mein Heil: heile mich, und ich werde geheilt, rette mich, und ich werde gerettet.
+@41 | T
+Einleitende Gebete zum Rosenkranz
+@44.0 | T
+Komm, Heiliger Geist
+@44.1 | T
+Komm, Heiliger Geist, und sende vom Himmel einen Strahl deines Lichtes. Komm, Vater der Armen, komm, Spender der Gaben, komm, Licht der Herzen. Vollkommener Tröster, süßer Gast der Seele, süße Erquickung. In der Mühe Ruhe, in der Glut Kühlung, im Weinen Trost. O seliges Licht, erfülle das Innerste des Herzens deiner Gläubigen. Ohne deine Kraft ist nichts im Menschen, nichts, was ohne Schuld wäre. Wasche, was schmutzig ist, benetze, was dürr ist, heile, was verwundet ist. Beuge, was starr ist, wärme, was kalt ist, lenke, was irregeht. Gib deinen Gläubigen, die auf dich vertrauen, die sieben heiligen Gaben. Gib den Lohn der Tugend, gib seligen Tod, gib ewige Freude. Amen.
+@46 | T
+Ablass: 5 Jahre; vollkommen jeden Monat
+@48.0 | T
+SEI GEGRÜSST, O KÖNIGIN
+@48.1 | DO
+Sei gegrüßt, o Königin, Mutter voll Barmherzigkeit, du unser Leben, unsere Süßigkeit, unsere Hoffnung, sei gegrüßt. Zu dir rufen wir in der Fremde weilende Kinder Evas, zu dir seufzen wir klagend und weinend in diesem Tal voller Tränen. Wohlan denn, unsere Fürsprecherin, lenke deine barmherzigen Augen auf uns und nach diesem Aufenthalt hier in der Fremde zeig uns Jesum, dein hochzupreisendes Kind. O gütige, o milde, o süße Jungfrau Maria.
+V. Mach mich würdig, dich zu loben, o heilige Jungfrau.
+R. Gib mir Kraft gegen deine Feinde.
+@50 | T
+Ablass: 5 Jahre; 7 Jahre im Monat Mai; vollkommen jeden Monat
+@52.0 | T
+LASSET UNS BETEN
+@52.1 | T
+Allmächtiger Gott, während wir die ehrwürdigen Geheimnisse des heiligsten Rosenkranzes betrachten, den deine Kirche im Glauben zu Ehren der Gottesmutter, der allzeit jungfräulichen Maria, geweiht hat, begleite sie mit deiner gütigen Gnade: damit du allen, die auf dich hoffen, die Gabe deiner Hilfe zeigst und die Kraft der Geheimnisse und die Erfüllung unserer Bitten erlangt werde. Durch denselben Christus, unseren Herrn. Amen.
+@54.0 | T
+OPFERUNG AN DIE MUTTERGOTTES VON POMPEJI
+@54.1 | T
+O Maria, Königin des Rosenkranzes, Spenderin der Gnaden im Tal von Pompeji, süße Herrin meines Herzens, nimm heute diesen Kranz an, den ich dir darbringe, damit du deine Liebe in meinem Herzen und im Herzen all derer erweitern wollest, die dich mit dieser Huldigung ehren. Ich wünschte, die ganze Welt würde deine Wunder und Gnaden von deinem liebsten Heiligtum in Pompeji aus kennen, damit alle dich lieben und die Macht deiner Fürsprache erfahren, die Frucht deiner reichen Barmherzigkeit ist. Lass alle Sünder der Erde zu deinen Füßen kommen und, reumütig, Jesus finden, die Quelle des Friedens und des wahren Glücks; und lass durch deine Fürsprache auch mich am Ende meines Lebens ihn finden. Mein Schutzengel, heiliger Dominikus, mein Vater, und heilige Katharina, meine Mutter, heiliger Erzengel Michael und ihr alle, neun Chöre der Engel, erneuert in mir die Wunden Jesu Christi und bekleidet Maria mit einer kostbaren Krone.
+@58 | T
+Gebet des Heiligen Rosenkranzes
+@61 | T
+Für das Beten des Rosenkranzes: 5 Jahre; vollkommen jeden Monat
+@65.0 | T
+O GOTT, ZU MEINER HILFE
+@65.1 | DO + T
+V. O Gott, komm mir zu Hilfe.
+R. Herr, eile, mir zu helfen.
+@67.0 | T
+EHRE SEI DEM VATER
+@67.1 | DO
+Ehre sei dem Vater und dem Sohne und dem Heiligen Geiste. Wie es war im Anfang, so auch jetzt und alle Zeit und in Ewigkeit. Amen.
+@69.0 | T
+ENGEL GOTTES
+@69.1 | U
+Engel Gottes, mein Beschützer, erleuchte mich, behüte mich, leite und regiere mich, der ich dir anvertraut bin von der himmlischen Güte. Amen.
+@71 | T
+Ablass: 300 Tage; vollkommen jeden Monat und am Fest der heiligen Schutzengel
+@75 | T
+Zu Beginn des Heiligen Rosenkranzes
+@77.0 | T
+CREDO
+Am Kruzifix
+@77.1 | DO
+Ich glaube an den einen Gott. Den allmächtigen Vater, Schöpfer des Himmels und der Erde, aller sichtbaren und unsichtbaren Dinge. Und an den einen Herrn Jesus Christus, Gottes eingeborenen Sohn. Er ist aus dem Vater geboren vor aller Zeit. Gott von Gott, Licht vom Lichte, wahrer Gott vom wahren Gott, gezeugt, nicht geschaffen, eines Wesens mit dem Vater; durch ihn ist alles geschaffen. Für uns Menschen und um unseres Heiles willen ist er vom Himmel herabgestiegen. (hier kniet man) Er hat Fleisch angenommen durch den Heiligen Geist aus Maria, der Jungfrau, und ist Mensch geworden. Gekreuzigt wurde er sogar für uns. Unter Pontius Pilatus hat er den Tod erlitten und ist begraben worden. Er ist auferstanden am dritten Tage, gemäß der Schrift; er ist aufgefahren in den Himmel und sitzet zur Rechten des Vaters. Er wird wiederkommen in Herrlichkeit, Gericht zu halten über Lebende und Tote, und seines Reiches wird kein Ende sein. Ich glaube an den Heiligen Geist, den Herrn und Lebensspender, der vom Vater und vom Sohne ausgeht. Er wird mit dem Vater und dem Sohne zugleich angebetet und verherrlicht. Er hat gesprochen durch die Propheten. Ich glaube an die eine, heilige, katholische und apostolische Kirche. Ich bekenne die eine Taufe zur Vergebung der Sünden. Ich erwarte die Auferstehung der Toten. Und das Leben der zukünftigen Welt. Amen.
+@79.0 | T
+VATER UNSER
+Am ersten großen Perlen
+@79.1 | DO
+Vater unser, der Du bist im Himmel. Geheiligt werde dein Name. Zu uns komme Dein Reich. Dein Wille geschehe, wie im Himmel, also auch auf Erden. Unser tägliches Brot gib uns heute, und vergib uns unsere Schuld, wie auch wir vergeben unseren Schuldigern. Und führe uns nicht in Versuchung, sondern erlöse uns von dem Übel. Amen.
+@81.0 | T
+GLAUBENSAKT
+Auf der ersten kleinen Perle
+@81.1 | T + DO
+Herr und Gott, ich glaube fest und bekenne alle und jede der Wahrheiten, die die heilige katholische Kirche vorlegt, weil du, o Gott, sie alle geoffenbart hast, der du die ewige Wahrheit und Weisheit bist, die weder täuschen noch getäuscht werden kann. In diesem Glauben will ich leben und sterben.
+Gegrüßet seist du, Maria, voll der Gnade, der Herr ist mit dir. Du bist gebenedeit unter den Frauen, und gebenedeit ist die Frucht deines Leibes, Jesus. Heilige Maria, Mutter Gottes, bitte für uns Sünder jetzt und in der Stunde unseres Todes. Amen.
+@83.0 | T
+HOFFNUNGSAKT
+Auf der zweiten kleinen Perle
+@83.1 | T + DO
+Herr und Gott, ich hoffe von deiner Gnade die Vergebung aller meiner Sünden und nach diesem Leben die ewige Seligkeit, weil du es verheißen hast, der du unendlich mächtig, treu, gütig und barmherzig bist. In dieser Hoffnung will ich leben und sterben.
+Gegrüßet seist du, Maria, voll der Gnade, der Herr ist mit dir. Du bist gebenedeit unter den Frauen, und gebenedeit ist die Frucht deines Leibes, Jesus. Heilige Maria, Mutter Gottes, bitte für uns Sünder jetzt und in der Stunde unseres Todes. Amen.
+@83.2 | T
+LIEBESAKT
+Auf der dritten kleinen Perle
+@83.3 | T + DO
+Herr und Gott, ich liebe dich über alles und meinen Nächsten um deinetwillen, weil du das höchste, unendliche und vollkommenste Gut bist, aller Liebe würdig. In dieser Liebe will ich leben und sterben.
+Gegrüßet seist du, Maria, voll der Gnade, der Herr ist mit dir. Du bist gebenedeit unter den Frauen, und gebenedeit ist die Frucht deines Leibes, Jesus. Heilige Maria, Mutter Gottes, bitte für uns Sünder jetzt und in der Stunde unseres Todes. Amen.
+@85.0 | T
+EHRE SEI DEM VATER
+Auf der zweiten großen Perle
+@85.1 | DO
+Ehre sei dem Vater und dem Sohne und dem Heiligen Geiste. Wie es war im Anfang, so auch jetzt und alle Zeit und in Ewigkeit. Amen.
+@87.0 | T
+GEDENKE
+Am Kreuzungspunkt
+@87.1 | U
+Gedenke, o gütigste Jungfrau Maria, es ist noch nie gehört worden, dass jemand, der zu dir seine Zuflucht nahm, deine Hilfe anrief und um deine Fürsprache flehte, von dir verlassen worden sei. Von solchem Vertrauen beseelt, eile ich zu dir, o Jungfrau der Jungfrauen, o meine Mutter; seufzend unter der Last meiner Sünden werfe ich mich dir zu Füßen. O Mutter des menschgewordenen Wortes, verschmähe nicht mein Flehen, sondern höre es gnädig an und erhöre es.
+@89 | T
+Ablass: 3 Jahre; vollkommen jeden Monat
+@91 | T (Gedicht auf Italienisch belassen)
+Von Dante, „Paradies“ XXXIII – Gebet des heiligen Bernhard an die Jungfrau (italienisches Original)
+@114 | T
+Allgemeine Form des Rosenkranzes
+@116.0 | T
+AN DEN GROSSEN PERLEN
+@116.1 | DO
+=@79.1
+@118.0 | T
+AN DEN KLEINEN PERLEN
+@118.1 | DO
+Gegrüßet seist du, Maria, voll der Gnade, der Herr ist mit dir. Du bist gebenedeit unter den Frauen, und gebenedeit ist die Frucht deines Leibes, Jesus. Heilige Maria, Mutter Gottes, bitte für uns Sünder jetzt und in der Stunde unseres Todes. Amen.
+@120.0 | T
+AM ENDE DES ZEHNERS
+@120.1 | DO
+=@67.1
+@122.0 | T
+O MEIN JESUS
+@122.1 | U
+O mein Jesus, vergib uns unsere Sünden, bewahre uns vor dem Feuer der Hölle, führe alle Seelen in den Himmel, besonders jene, die deiner Barmherzigkeit am meisten bedürfen. Amen.
+@124.0 | T
+SÜHNEGEBET
+@124.1 | T
+Mein Gott, ich glaube an dich, ich bete dich an, ich hoffe auf dich und ich liebe dich. Ich bitte dich um Verzeihung für jene, die nicht glauben, dich nicht anbeten, nicht auf dich hoffen und dich nicht lieben. Allerheiligste Dreifaltigkeit, Vater, Sohn und Heiliger Geist, ich bete dich zutiefst an und opfere dir den kostbarsten Leib, das Blut, die Seele und die Gottheit deines geliebten Sohnes, unseres Herrn Jesus Christus, gegenwärtig in allen Tabernakeln der Erde, zur Sühne für die Schmähungen, Sakrilegien und Gleichgültigkeiten, durch die er selbst beleidigt wird. Und durch die unendlichen Verdienste seines heiligsten Herzens und durch die Fürsprache des Unbefleckten Herzens Mariens bitte ich dich um die Bekehrung der armen Sünder. Amen.
+@124.3 | U
+Jesus, Maria, Josef!
+@126 | T
+Ablass: 7 Jahre; vollkommen jeden Monat
+@127.1 | T
+Jesus, sanftmütig und demütig von Herzen, bilde unser Herz nach deinem Herzen.
+@129 | T
+Ablass: 500 Tage; vollkommen jeden Monat
+@130.1 | T
+Alles für dich, heiligstes Herz Jesu.
+@131 | T
+Ablass: 300 Tage
+@132.1 | T
+Süßes Herz meines Jesus, lass mich dich immer mehr lieben.
+@134 | T
+Ablass: 300 Tage; vollkommen jeden Monat
+@135.1 | T
+Süßes Herz Mariens, sei mein Heil.
+@137 | T
+Ablass: 300 Tage; vollkommen jeden Monat
+@138.1 | T
+Gebenedeit sei die heilige und unbefleckte Empfängnis der seligen Jungfrau Maria, der Mutter Gottes.
+@140 | T
+Ablass: 300 Tage; vollkommen jeden Monat
+@141.1 | T
+O Maria, ohne Sünde empfangen, bitte für uns, die wir zu dir unsere Zuflucht nehmen.
+@143 | T
+Ablass: 300 Tage; vollkommen jeden Monat
+@144.1 | T
+Königin des heiligsten Rosenkranzes, bitte für uns.
+@146 | T
+Ablass: 300 Tage
+@147.1 | T
+Maria, Mutter der Gnade,
+Mutter der Barmherzigkeit,
+beschütze uns vor dem Feind
+und nimm uns auf in der Stunde des Todes.
+@149 | T
+Ablass: 300 Tage; vollkommen jeden Monat
+@150.1 | T
+Gedenke, Jungfrau und Mutter Gottes, wenn du vor dem Herrn stehst, für uns zu sprechen und seinen Zorn von uns abzuwenden.
+@152 | T
+Ablass: 300 Tage; vollkommen jeden Monat
+@156 | T
+Freudenreiche Geheimnisse
+@158 | T
+Montag und Donnerstag
+@159.0 | T
+DEN DU, O JUNGFRAU, EMPFANGEN HAST.
+Erstes Geheimnis
+@159.1 | T
+Im ersten freudenreichen Geheimnis betrachten wir, wie der Erzengel Gabriel der heiligsten Maria verkündete, dass sie die Mutter unseres Herrn Jesus Christus werden würde (Lk 1, 26-38).
+O Maria, makellose Lilie der Reinheit, durch jene Freude, die du empfandest, als du auf die Verkündigung des Erzengels Gabriel Mutter Gottes wurdest, erwirke mir die Tugend der Reinheit und der Demut, damit ich ein würdiges Kind von dir und ein Bruder Jesu Christi werde.
+@161.0 | T
+DEN DU, O JUNGFRAU, ZU ELISABETH GETRAGEN HAST.
+Zweites Geheimnis
+@161.1 | T
+Im zweiten freudenreichen Geheimnis betrachten wir, wie die heiligste Jungfrau die heilige Elisabeth besuchte und drei Monate bei ihr blieb (Lk 1, 39-56).
+O Maria, Mutter der Gnade und der Liebe, durch jene Freude, die du empfandest, als du bei deinem Besuch der heiligen Elisabeth Jubel in das Haus des Zacharias brachtest und der Täufer beim Klang deiner Stimme geheiligt wurde, besuche meine Seele; lass sie den Klang deiner mütterlichen Stimme hören und erfülle sie mit Liebe zu Gott und zum Nächsten.
+@164.0 | T
+DEN DU, O JUNGFRAU, GEBOREN HAST.
+Drittes Geheimnis
+@164.1 | T
+Im dritten freudenreichen Geheimnis betrachten wir, wie die Jungfrau Maria, als die Zeit erfüllt war, unseren Erlöser Jesus Christus in der Stadt Bethlehem zur Welt brachte (Lk 2, 1-7).
+O Maria, Spiegel der Demut und der Armut, durch jene Freude, die du empfandest, als du, von den Bethlehemiten abgewiesen und gezwungen, dich in einen kalten und finsteren Stall zu flüchten, dort den göttlichen Erlöser gebarst, lass mich, die Verachtung und die Armut liebend, der Gnade treu bleiben und durch gute Werke das ewige Heil verdienen.
+@166.0 | T
+DEN DU, O JUNGFRAU, IM TEMPEL DARGESTELLT HAST.
+Viertes Geheimnis
+@166.1 | T
+Im vierten freudenreichen Geheimnis betrachten wir, wie die heiligste Maria am Tag ihrer Reinigung Jesus Christus, unseren Herrn, im Tempel darstellte, in den Armen des heiligen Greises Simeon (Lk 2, 22-32).
+O Maria, vollkommenes Beispiel des Gehorsams und des Opfers, die du als Mittlerin zwischen Gott und den Menschen Jesus für uns dem ewigen Vater dargebracht hast: lege dein Kind auf mein Herz, damit ich mit dir ihm das Opfer meiner Leiden und meiner selbst darbringe.
+@169.0 | T
+DEN DU, O JUNGFRAU, IM TEMPEL WIEDERGEFUNDEN HAST.
+Fünftes Geheimnis
+@169.1 | T
+Im fünften freudenreichen Geheimnis betrachten wir, wie die Jungfrau Maria, die ihren Sohn verloren und drei Tage lang gesucht hatte, ihn am dritten Tag im Tempel fand, mitten unter den Lehrern, im Alter von zwölf Jahren (Lk 2, 41-52).
+O Maria, strahlendes Beispiel der Geduld, durch jene Freude, die du empfandest, als du nach drei Tagen angstvollen Suchens Jesus im Tempel fandest: lass auch mich, dich nachahmend und Jesus in jedem Augenblick meines Lebens mit liebendem Schmerz suchend, ihn schließlich in der Stunde meines Todes in deinen Armen finden, um ihn nie mehr zu verlieren.
+@173 | T
+Schmerzhafte Geheimnisse
+@175 | T
+Dienstag und Freitag
+@176.0 | T
+DER BLUT GESCHWITZT HAT.
+Erstes Geheimnis
+@176.1 | T
+Im ersten schmerzhaften Geheimnis betrachten wir, wie unser Herr Jesus Christus im Garten betend Blut schwitzte (Mk 14, 32-42).
+O Schmerzensjungfrau, durch die Angst jener überaus traurigen Nacht, in der Jesus, im Todeskampf im Ölgarten, für meine Undankbarkeit reichlichen Blutschweiß vergoss und, verraten, wie ein Schuldiger gebunden wurde: erwirke mir vollkommene Reue über meine Sünden und Beharrlichkeit im Gebet, damit ich das liebenswerteste Herz Jesu nie mehr verrate.
+@178.0 | T
+DER GEGEISSELT WURDE.
+Zweites Geheimnis
+@178.1 | T
+Im zweiten schmerzhaften Geheimnis betrachten wir, wie unser Herr Jesus Christus im Haus des Pilatus mit unzähligen, überaus grausamen Hieben gegeißelt wurde (Mk 15, 12-15).
+O betrübteste Mutter, durch den Schmerz, den du littest, als du deinen Sohn, den Unschuldigen und Heiligen, öffentlich entkleidet und von harten Geißeln bis aufs Blut zerfleischt sahst, erwirke mir den Geist wahrer Buße und die Tugend der Keuschheit und der Abtötung der Sinne, deren Sünden die Ursache der Geißelung Jesu waren.
+@181.0 | T
+DER MIT DORNEN GEKRÖNT WURDE.
+Drittes Geheimnis
+@181.1 | T
+Im dritten schmerzhaften Geheimnis betrachten wir, wie unser Herr Jesus Christus mit überaus spitzen Dornen gekrönt wurde (Joh 19, 2-4).
+O Mutter der Schmerzen, durch jene grausame Qual, die dein Herz durchbohrte, als du Jesus, den König der Herrlichkeit, zum König des Schmerzes geworden sahst, mit Dornen und Schmach gekrönt, ein Rohr in den Händen, dem Spott des Volkes ausgesetzt: umgürte mit diesen Dornen meinen Verstand und mein Herz, damit ich ihn nicht mehr durch verkehrte Gedanken und Neigungen beleidige; und erwirke mir Reinheit des Geistes und rechte Absicht im Handeln.
+@183.0 | T
+DER DAS KREUZ GETRAGEN HAT.
+Viertes Geheimnis
+@183.1 | T
+Im vierten schmerzhaften Geheimnis betrachten wir, wie unser Herr Jesus Christus zum Tod verurteilt wurde und ihm, zu seiner größeren Schmach und Pein, das schwere Holz des Kreuzes auf die Schultern gelegt wurde (Joh 19, 14-18).
+O trostlose Mutter, durch das Martyrium deines Herzens, als du deinem Sohn begegnetest, der unter der Last des Kreuzes zusammenbrach und mit seinem Blut die Wege zum Kalvarienberg zeichnete: lass mich, mit dem Kreuz Jesu verbunden, ihm mutig folgen und täglich das Kreuz meiner Leiden mit Sanftmut und vollkommener Gleichförmigkeit mit dem Willen Gottes tragen.
+@186.0 | T
+DER GEKREUZIGT WURDE.
+Fünftes Geheimnis
+@186.1 | T
+Im fünften schmerzhaften Geheimnis betrachten wir, wie unser Herr Jesus Christus, auf dem Berg Kalvaria angekommen, seiner Kleider beraubt und mit überaus grausamen Nägeln ans Kreuz geheftet, im Beisein seiner betrübtesten Mutter starb (Joh 19, 25-30).
+O Königin der Märtyrer, durch die äußerste Qual deines Herzens, als du Jesus am Kreuz unter tausend Schmerzen sterben sahst, verlassen und ohne Trost: lass mich mir selbst, der Welt und der Sünde sterben und nur im Herzen Jesu leben, verlassen in seinen heiligsten Armen.
+@190 | T
+Glorreiche Geheimnisse
+@192 | T
+Mittwoch und Samstag
+@193.0 | T
+DER VON DEN TOTEN AUFERSTANDEN IST.
+Erstes Geheimnis
+@193.1 | T
+Im ersten glorreichen Geheimnis betrachten wir, wie unser Herr Jesus Christus am dritten Tag nach seinem Tod glorreich auferstand (Mt 28, 1-10).
+O heiligste Mutter Gottes, durch jene Freude, die du empfandest, als du Jesus von den Toten auferstanden, in Herrlichkeit gehüllt, sahst, erwirke mir, ich bitte dich, dass auch ich vom Tod der Sünde zum Leben der Gnade und des Glaubens auferstehe und darin bis zum letzten Atemzug meines Lebens verharre.
+@195.0 | T
+DER IN DEN HIMMEL AUFGEFAHREN IST.
+Zweites Geheimnis
+@195.1 | T
+Im zweiten glorreichen Geheimnis betrachten wir, wie unser Herr Jesus Christus vierzig Tage nach seiner Auferstehung in die Herrlichkeit des Himmels auffuhr (Lk 24, 50-53).
+O höchste Königin der Himmel, durch jene Freude, die du empfandest, als du Jesus triumphierend in den Himmel auffahren sahst, als König des Alls und unseren Fürsprecher beim Vater: erwirke mir auch seinen Segen, der mich vom Sünder zum Heiligen wandelt und, mich von jeder irdischen Neigung lösend, in mir durch die Gabe der Hoffnung das Verlangen nach dem Paradies entzündet.
+@198.0 | T
+DER DEN HEILIGEN GEIST GESANDT HAT.
+Drittes Geheimnis
+@198.1 | T
+Im dritten glorreichen Geheimnis betrachten wir, wie unser Herr Jesus Christus zehn Tage nach seiner Himmelfahrt vom Himmel den Heiligen Geist auf die Apostel sandte (Apg 2, 1-4).
+O Königin des Alls, durch die Freude, die du empfandest, als der Heilige Geist auf dich und auf die Apostel herabkam: lass ihn in meine Seele kommen und sie mit seinen Gaben und himmlischen Früchten erfüllen: der Liebe, der Freude, der Geduld und dem Frieden des Herzens.
+@200.0 | T
+DER DICH IN DEN HIMMEL AUFGENOMMEN HAT.
+Viertes Geheimnis
+@200.1 | T
+Im vierten glorreichen Geheimnis betrachten wir, wie die Jungfrau Maria nach Vollendung ihres irdischen Lebens von den Engeln in den Himmel aufgenommen wurde (Offb 12, 1-4).
+O Königin, Herrin der Engel, durch jene Freude, die du empfandest, als du unter den Chören der Engel von deinem Sohn mit Seele und Leib zur Herrlichkeit des Paradieses erhoben wurdest: komm, ich bitte dich, mit Jesus in der Stunde des Todes zu mir, um mir zu helfen und mich mit dir zur ewigen Seligkeit zu führen.
+@203.0 | T
+DER DICH IM HIMMEL GEKRÖNT HAT.
+Fünftes Geheimnis
+@203.1 | T
+Im fünften glorreichen Geheimnis betrachten wir, wie die Jungfrau Maria, über alle Heiligen erhoben, im Himmel vom Herrn als Königin der Engel und der Menschen gekrönt wurde (Ps 45, 10).
+O Herrin aller Heiligen, Ehre und Freude des Menschengeschlechts, durch die Freude, die du empfandest, als du von der Allerheiligsten Dreifaltigkeit zur Königin des Himmels und der Erde gekrönt wurdest: entzünde mein Herz mit deiner Liebe und der Liebe Gottes, damit ich dich auf Erden liebe und dir diene und dich nach diesem Leben im Himmel verherrliche, Königin meines Herzens.
+@207.0 | T
+DAS MAGNIFICAT
+Am Kreuzungspunkt
+@207.1 | T
+Meine Seele preist die Größe des Herrn.
+Und mein Geist jubelt über Gott, meinen Retter;
+denn auf die Niedrigkeit seiner Magd hat er geschaut. Siehe, von nun an preisen mich selig alle Geschlechter;
+denn der Mächtige hat Großes an mir getan, und sein Name ist heilig.
+Sein Erbarmen währt von Geschlecht zu Geschlecht über alle, die ihn fürchten.
+Er hat mit seinem Arm machtvoll gewirkt, die zerstreut, die im Herzen voll Hochmut sind.
+Er hat die Mächtigen vom Thron gestürzt und die Niedrigen erhöht.
+Die Hungernden hat er mit Gütern gefüllt, und die Reichen leer ausgehen lassen.
+Er hat sich seines Knechtes Israel angenommen und dabei seines Erbarmens gedacht,
+das er unseren Vätern verheißen hat, Abraham und seinen Nachkommen auf ewig.
+@209 | T
+Ablass: 3 Jahre; vollkommen jeden Monat
+@222 | T
+Lauretanische Litanei
+@224.0 | T
+Herr, erbarme dich unser.
+@224.1 | T
+Christus, erbarme dich unser.
+@224.2 | T
+Herr, erbarme dich unser.
+@224.3 | T
+Christus, höre uns.
+@224.4 | T
+Christus, erhöre uns.
+@224.5 | T
+Gott Vater im Himmel, erbarme dich unser.
+@224.6 | T
+Gott Sohn, Erlöser der Welt, erbarme dich unser.
+@224.7 | T
+Gott Heiliger Geist, erbarme dich unser.
+@224.8 | T
+Heiligste Dreifaltigkeit, ein einziger Gott, erbarme dich unser.
+@225 | T
+Nach jeder Anrufung: bitte für uns
+@226.0 | U
+Heilige Maria,
+@226.1 | U
+Heilige Mutter Gottes,
+@226.2 | U
+Heilige Jungfrau der Jungfrauen,
+@226.3 | U
+Mutter Christi,
+@226.4 | U
+Mutter der göttlichen Gnade,
+@226.5 | U
+Du reine Mutter,
+@226.6 | U
+Du keusche Mutter,
+@226.7 | U
+Du unversehrte Mutter,
+@226.8 | U
+Du unbefleckte Mutter,
+@226.9 | U
+Du liebenswürdige Mutter,
+@226.10 | U
+Du wunderbare Mutter,
+@226.11 | U
+Mutter des guten Rates,
+@226.12 | U
+Mutter des Schöpfers,
+@226.13 | U
+Mutter des Erlösers,
+@226.14 | U
+Du weise Jungfrau,
+@226.15 | U
+Du ehrwürdige Jungfrau,
+@226.16 | U
+Du lobwürdige Jungfrau,
+@226.17 | U
+Du mächtige Jungfrau,
+@226.18 | U
+Du milde Jungfrau,
+@226.19 | U
+Du getreue Jungfrau,
+@226.20 | U
+Spiegel der Gerechtigkeit,
+@226.21 | U
+Sitz der Weisheit,
+@226.22 | U
+Ursache unserer Freude,
+@226.23 | U
+Geistliches Gefäß,
+@226.24 | U
+Ehrwürdiges Gefäß,
+@226.25 | U
+Vortreffliches Gefäß der Hingabe,
+@226.26 | U
+Geheimnisvolle Rose,
+@226.27 | U
+Turm Davids,
+@228.0 | U
+Elfenbeinerner Turm,
+@228.1 | U
+Goldenes Haus,
+@228.2 | U
+Bundeslade,
+@228.3 | U
+Pforte des Himmels,
+@228.4 | U
+Morgenstern,
+@228.5 | U
+Heil der Kranken,
+@228.6 | U
+Zuflucht der Sünder,
+@228.7 | U
+Trösterin der Betrübten,
+@228.8 | U
+Hilfe der Christen,
+@228.9 | U
+Königin der Engel,
+@228.10 | U
+Königin der Patriarchen,
+@228.11 | U
+Königin der Propheten,
+@228.12 | U
+Königin der Apostel,
+@228.13 | U
+Königin der Märtyrer,
+@228.14 | U
+Königin der Bekenner,
+@228.15 | U
+Königin der Jungfrauen,
+@228.16 | U
+Königin aller Heiligen,
+@228.17 | U
+Königin, ohne Erbsünde empfangen,
+@228.18 | U
+Königin, in den Himmel aufgenommen,
+@228.19 | U
+Königin des heiligen Rosenkranzes,
+@228.20 | U
+Königin des Friedens,
+@228.21 | U
+Lamm Gottes, du nimmst hinweg die Sünden der Welt, verschone uns, o Herr.
+@228.22 | U
+Lamm Gottes, du nimmst hinweg die Sünden der Welt, erhöre uns, o Herr.
+@228.23 | U
+Lamm Gottes, du nimmst hinweg die Sünden der Welt, erbarme dich unser.
+@230 | T
+Ablass: 7 Jahre; vollkommen jeden Monat
+@250 | T
+Litanei der Seligen Jungfrau Maria — Predigerorden
+@252.0 | T
+Herr, erbarme dich unser.
+@252.1 | T
+Christus, erbarme dich unser.
+@252.2 | T
+Herr, erbarme dich unser.
+@252.3 | T
+Christus, höre uns.
+@252.4 | T
+Christus, erhöre uns.
+@252.5 | T
+Gott Vater im Himmel, erbarme dich unser.
+@252.6 | T
+Gott Sohn, Erlöser der Welt, erbarme dich unser.
+@252.7 | T
+Gott Heiliger Geist, erbarme dich unser.
+@252.8 | T
+Heiligste Dreifaltigkeit, ein einziger Gott, erbarme dich unser.
+@253 | T
+Vor jeder Anrufung spricht man „Heilige Maria“ und schließt mit „bitte für uns“
+@254 | T
+Montag
+@255.0 | T
+Hoffnung der Unglücklichen und süßer Trost der Betrübten,
+@255.1 | T
+heiligste Mutter Christi,
+@255.2 | T
+Jungfrau, Mutter Gottes,
+@255.3 | T
+Mutter ohne Vermählung,
+@255.4 | T
+Mutter, unberührt,
+@255.5 | T
+Jungfrau der Jungfrauen,
+@255.6 | T
+immerwährende Jungfrau,
+@255.7 | T
+voll der Gnade Gottes,
+@255.8 | T
+Tochter des ewigen Königs,
+@255.9 | T
+Mutter und Braut Christi,
+@255.10 | T
+Tempel des Heiligen Geistes,
+@255.11 | T
+Königin der Himmel,
+@255.12 | T
+Herrin der Engel,
+@255.13 | T
+Leiter Gottes,
+@255.14 | T
+Pforte des Paradieses,
+@255.15 | T
+unsere Mutter und Herrin,
+@255.16 | T
+unsere wahre Hoffnung,
+@255.17 | T
+neue Mutter,
+@255.18 | T
+Glaube aller Gläubigen,
+@260 | T
+Dienstag
+@261.0 | T
+vollkommene Liebe Gottes,
+@261.1 | T
+unsere Kaiserin,
+@261.2 | T
+Quelle der Süße,
+@261.3 | T
+Mutter der Barmherzigkeit,
+@261.4 | T
+Mutter des ewigen Fürsten,
+@261.5 | T
+Mutter des wahren Rates,
+@261.6 | T
+Mutter des wahren Glaubens,
+@261.7 | T
+unsere Auferstehung,
+@261.8 | T
+durch die jedes Geschöpf erneuert wird,
+@261.9 | T
+die du das ewige Licht geboren hast,
+@261.10 | T
+die du den getragen hast, der alles trägt,
+@261.11 | T
+Kraft der göttlichen Menschwerdung,
+@262 | T
+Mittwoch
+@263.0 | T
+Brautgemach des himmlischen Schatzes,
+@263.1 | T
+die du den Schöpfer aller Dinge geboren hast,
+@263.2 | T
+Geheimnis des himmlischen Ratschlusses,
+@263.3 | T
+unser wahres Heil,
+@263.4 | T
+Schatz der Gläubigen,
+@263.5 | T
+schönste Herrin,
+@263.6 | T
+freudenvoller Regenbogen,
+@263.7 | T
+Mutter der wahren Freude,
+@263.8 | T
+unser Weg zum Herrn,
+@263.9 | T
+unsere Fürsprecherin,
+@263.10 | T
+strahlendster Stern des Himmels,
+@263.11 | T
+glänzender als der Mond,
+@263.12 | T
+die du die Sonne an Glanz übertriffst,
+@263.13 | T
+Mutter des ewigen Gottes,
+@263.14 | T
+die du die Finsternis der ewigen Nacht vertreibst,
+@264 | T
+Donnerstag
+@265.0 | T
+die du den Schuldbrief unseres Verderbens tilgst,
+@265.1 | T
+Quelle der wahren Weisheit,
+@265.2 | T
+Licht der rechten Erkenntnis,
+@265.3 | T
+unsere unschätzbare Freude,
+@265.4 | T
+unser Lohn,
+@265.5 | T
+Sehnsucht nach der himmlischen Heimat,
+@265.6 | T
+Spiegel der göttlichen Betrachtung,
+@265.7 | T
+seligste unter allen Seligen,
+@265.8 | T
+allen Lobes würdigste,
+@265.9 | T
+gütigste Herrin,
+@265.10 | T
+Trösterin derer, die zu dir fliehen,
+@265.11 | T
+voll des Mitleids,
+@265.12 | T
+überfließend von aller Süße,
+@267 | T
+Freitag
+@268.0 | T
+Schönheit der Engel,
+@268.1 | T
+Blume der Patriarchen,
+@268.2 | T
+Demut der Propheten,
+@268.3 | T
+Schatz der Apostel,
+@268.4 | T
+Lobpreis der Märtyrer,
+@268.5 | T
+Ruhm der Priester,
+@268.6 | T
+Zierde der Jungfrauen,
+@268.7 | T
+Lilie der Keuschheit,
+@268.8 | T
+gebenedeit unter den Frauen,
+@268.9 | T
+Lösegeld aller Verlorenen,
+@268.10 | T
+Lobpreis aller Gerechten,
+@268.11 | T
+die du die Geheimnisse Gottes kennst,
+@268.12 | T
+heiligste unter allen Frauen,
+@269 | T
+Samstag
+@270.0 | T
+strahlendste Herrin,
+@270.1 | T
+Perle des himmlischen Bräutigams,
+@270.2 | T
+Palast Christi,
+@270.3 | T
+unbefleckte Jungfrau,
+@270.4 | T
+Tempel des Herrn,
+@270.5 | T
+Ruhm Jerusalems,
+@270.6 | T
+Freude Israels,
+@270.7 | T
+Tochter Gottes,
+@270.8 | T
+geliebteste Braut Christi,
+@270.9 | T
+Stern des Meeres,
+@270.10 | T
+strecke die Hand aus und rühre unser Herz an,
+@270.11 | T
+um uns Sünder zu erleuchten und zu befreien,
+@270.12 | T
+Diadem auf dem Haupt des höchsten Königs,
+@270.13 | T
+aller Ehre würdigste,
+@270.14 | T
+voll aller Süße,
+@270.15 | T
+Verdienst des himmlischen Reiches,
+@271 | T
+Sonntag
+@272.0 | T
+Pforte des himmlischen Lebens,
+@272.1 | T
+verschlossene und geöffnete Pforte,
+@272.2 | T
+durch die man zum Herrn eintritt,
+@272.3 | T
+Rose, die nicht verwelkt,
+@272.4 | T
+kostbarer als die ganze Welt,
+@272.5 | T
+begehrenswerter als jeder Schatz,
+@272.6 | T
+höher als der Himmel,
+@272.7 | T
+reiner als die Engel,
+@272.8 | T
+Freude der Erzengel,
+@272.9 | T
+Jubel aller Heiligen,
+@272.10 | T
+unsere Ehre, unser Lob, unser Ruhm und unser Vertrauen,
+@273 | T
+Schluss
+@274.0 | T
+Tochter Gottes, Maria, sieh auf uns.
+@274.1 | T
+Tochter Joachims, Maria, liebe uns.
+@274.2 | T
+Tochter Annas, Maria, nimm uns auf.
+@274.3 | T
+Lämmlein Gottes, du Pforte der Hoffnung, führe uns zum Sohn.
+@274.4 | T
+Lämmlein Gottes, vereine uns mit ihm, jungfräuliche Lilie.
+@274.5 | T
+Lämmlein Gottes, gib uns nach der Verbannung das Reich der Ruhe.
+@278 | T
+Schlussantiphonen
+@280.0 | T
+O RUHMREICHE HERRIN
+@280.1 | T
+O ruhmreiche Herrin, / erhoben über die Sterne, / du hast an deiner heiligen Brust den genährt, / der dich in seiner Vorsehung erschaffen hat.
+Was die traurige Eva uns genommen hat, / gibst du uns durch deine heilige Frucht zurück; / damit die Betrübten zu den Sternen gelangen, / bist du zum Fenster des Himmels geworden.
+Du bist die Pforte des höchsten Königs / und das strahlende Tor des Lichtes; / ihr erlösten Völker, jubelt / über das Leben, das die Jungfrau geschenkt hat.
+Ehre sei dir, o Herr, / der du aus der Jungfrau geboren wurdest, / mit dem Vater und dem Heiligen Geist, / in ewigen Zeiten. Amen.
+@282 | T
+Ablass: 3 Jahre; vollkommen jeden Monat
+@284 | T
+Neun Ave Maria
+@285.0 | T
+Ave Maria, für deine heiligste Liebe,
+@285.1 | T
+Ave Maria, für deine tiefste Demut,
+@285.2 | T
+Ave Maria, für deinen vollkommensten Gehorsam,
+@285.3 | T
+Ave Maria, für deine reinste Keuschheit,
+@285.4 | T
+Ave Maria, für deine glühendste Hingabe,
+@285.5 | T
+Ave Maria, für dein reichstes Mitleid,
+@285.6 | T
+Ave Maria, für deine strahlendste Reinheit,
+@285.7 | T
+Ave Maria, für deine süßeste Milde,
+@285.8 | T
+Ave Maria, für dein herrlichstes Lob,
+@288 | T
+An den Festen der Seligen Jungfrau Maria
+@289.1 | DO
+V. Bitte für uns, Königin des heiligsten Rosenkranzes.
+R. Auf dass wir würdig werden der Verheißungen Christi.
+@290 | T
+Lasset uns beten
+@291.1 | T
+O Gott, dessen eingeborener Sohn uns durch sein Leben, seinen Tod und seine Auferstehung den Lohn des ewigen Heiles erworben hat: gewähre uns, wir bitten dich, dass wir, indem wir diese Geheimnisse im heiligsten Rosenkranz der seligen Jungfrau Maria verehren, nachahmen, was sie enthalten, und erlangen, was sie verheißen. Durch denselben Christus, unseren Herrn. Amen.
+@292 | T
+Antiphon
+@293.1 | T
+Unter deinen Schutz und Schirm fliehen wir, heilige Gottesgebärerin: verschmähe nicht unser Flehen in unseren Nöten, sondern erlöse uns jederzeit von allen Gefahren, o ruhmreiche und gebenedeite Jungfrau.
+@294 | T
+Ablass: 5 Jahre; vollkommen jeden Monat
+@296 | T
+Vom Vorabend des 1. Adventssonntags
+@297 | T
+bis zum Vorabend von Weihnachten
+@298.1 | DO
+V. Der Engel des Herrn brachte Maria die Botschaft.
+R. Und sie wurde Mutter durch Wirkung des Heiligen Geistes.
+@299 | T
+Lasset uns beten
+@300.1 | DO
+Wir bitten dich, du wollest deine Gnade in unsere Herzen einströmen lassen, damit wir, wie wir durch die Botschaft des Engels die Menschwerdung Christi, deines Sohnes, erfahren haben, durch seinen leidensvollen Tod am Kreuz zur Herrlichkeit der Auferstehung geführt werden. Im Hinblick auf denselben Christus, unsern Herrn. Amen.
+@301 | T
+Antiphon
+@302.1 | DO
+Heiligste Mutter des Herrn, die du hältst die Himmelstür offen, Stern bist im Meere des Lebens, von dem wir Rettung erhoffen, sei uns Gefallenen Helferin, daß wir vom Fall uns erheben, die du dem eigenen Schöpfer geschenkt das leibliche Leben. Jungfrau vorher und nachher, vom himmlischen Botschaftsverkünder Gabriel selig gepriesen, erbarme dich gnädig der Sünder.
+@304 | T
+Ablass: 5 Jahre; vollkommen jeden Monat
+@307 | T
+Von Weihnachten bis zum Vorabend
+@308 | T
+von Mariä Lichtmess
+@309.1 | DO
+V. Nach der Geburt bist du, o Jungfrau, unversehrt geblieben.
+R. O heilige Gottesmutter, bitte für uns.
+@310 | T
+Lasset uns beten
+@311.1 | DO
+O Gott, der du der ewigen Glückseligkeit Segen auf Grund der mit der Mutterwürde ausgestatteten Jungfräulichkeit der heiligen Jungfrau Maria dem menschlichen Geschlechte verliehen hast, verleihe uns, wir bitten dich, die Gnade, dass wir derjenigen Fürsprache für uns empfinden, durch die wir würdig geworden sind, den Urheber des Lebens zu bekommen, unsern Herrn Jesus Christus, deinen Sohn. Amen.
+@312 | T
+Antiphon
+@313.1 | DO
+=@302.1
+@314 | T
+Ablass: 3 Jahre
+@316 | T
+Von Mariä Lichtmess
+@317 | T
+bis zum Mittwoch der Karwoche
+@318.1 | DO
+V. Mach mich würdig, dich zu loben, o heilige Jungfrau.
+R. Gib mir Kraft gegen deine Feinde.
+@319 | T
+Lasset uns beten
+@320.1 | DO
+Gewähre doch, o barmherziger Gott, unserer Gebrechlichkeit deinen Beistand, damit wir, die wir das Andenken an die heilige Gottesmutter feiern, mit Hilfe ihrer Fürsprache uns aus unseren Sünden erheben. Im Hinblick auf denselben Christus, unsern Herrn. Amen.
+@321 | T
+Antiphon
+@322.1 | DO
+Laß dich, Himmelskön'gin grüßen, Engelherrin sei gepriesen, Gruß dir, sel'ge Himmelspforte, Mutter lieb dem ew'gen Worte, freu dich, Jungfrau, hoch an Würde, über alle reich an Zierde, Glück dir, aller Schönheit Krone, bitt für uns bei deinem Sohne.
+@324 | T
+Ablass: 5 Jahre; vollkommen jeden Monat
+@327 | T
+Vom Ostersonntag bis zum
+@328 | T
+Freitag in der Pfingstoktav
+@329.1 | DO
+V. Freu dich und frohlocke, Jungfrau Maria, halleluja.
+R. Denn der Herr ist wahrhaft auferstanden, halleluja.
+@330 | T
+Lasset uns beten
+@331.1 | DO
+O Gott, der du in deiner Huld durch die Auferstehung Jesu Christi, deines Sohnes, unseres Herrn, die Welt erfreut hast, wir bitten dich, dass wir durch seine Mutter, die Jungfrau Maria, des ewigen Lebens Freuden erhalten. Im Hinblick auf denselben Christus, unsern Herrn. Amen.
+@332 | T
+Antiphon
+@333.1 | DO
+O Himmelskönigin, frohlocke. Halleluja. Denn er, den du zu tragen würdig warst, halleluja, ist erstanden, wie er sagte, halleluja. Bitt Gott für uns, Maria. Halleluja.
+@335 | T
+Vom Samstag in der Pfingstoktav
+@336 | T
+bis zum 1.
+@337 | T
+Adventssonntag
+@338.1 | DO
+V. Bitte für uns, heilige Gottesmutter.
+R. Auf dass wir würdig werden der Verheißungen Christi.
+@339 | T
+Lasset uns beten
+@340.1 | T
+Gewähre uns, deinen Dienern, wir bitten dich, Herr und Gott, immerwährende Gesundheit an Seele und Leib, und lass uns durch die glorreiche Fürsprache der seligen, allzeit jungfräulichen Maria von der gegenwärtigen Traurigkeit befreit werden und die ewige Freude genießen. Durch Christus, unseren Herrn. Amen.
+@341 | T
+Antiphon
+@342.1 | DO
+Sei gegrüßt, o Königin, Mutter voll Barmherzigkeit, du unser Leben, unsere Süßigkeit, unsere Hoffnung, sei gegrüßt. Zu dir rufen wir in der Fremde weilende Kinder Evas, zu dir seufzen wir klagend und weinend in diesem Tal voller Tränen. Wohlan denn, unsere Fürsprecherin, lenke deine barmherzigen Augen auf uns und nach diesem Aufenthalt hier in der Fremde zeig uns Jesum, dein hochzupreisendes Kind. O gütige, o milde, o süße Jungfrau Maria.
+@344 | T
+Ablass: 5 Jahre; 7 Jahre im Monat Mai; vollkommen jeden Monat
+@347 | T
+Schlussgebete
+@350.0 | T
+ZU DIR, O SELIGER JOSEF
+@350.1 | T
+Zu dir, o seliger Josef, kommen wir in unserer Bedrängnis und rufen, nachdem wir die Hilfe deiner heiligsten Braut erfleht haben, voll Vertrauen auch deinen Schutz an. Bei jener Liebe, die dich mit der unbefleckten Jungfrau, der Mutter Gottes, verband, und bei der väterlichen Zuneigung, mit der du das Jesuskind umfangen hast, bitten wir dich flehentlich: Schau gnädig auf das Erbe, das Jesus Christus mit seinem Blut erworben hat, und komme mit deiner Macht und Hilfe unseren Nöten zu Hilfe. Beschütze, o vorsorglichster Hüter der göttlichen Familie, die auserwählte Nachkommenschaft Jesu Christi; halte von uns fern, o liebevollster Vater, jede Ansteckung durch Irrtümer und Verderbnis; steh uns vom Himmel aus bei, o unser starker Beschützer, in diesem Kampf gegen die Macht der Finsternis; und wie du einst das Jesuskind aus höchster Todesgefahr gerettet hast, so verteidige nun die heilige Kirche Gottes gegen die Nachstellungen des Feindes und alle Widrigkeit: und beschütze jeden von uns durch deinen beständigen Schutz, damit wir, von deinem Beispiel und deiner Hilfe getragen, heilig leben, fromm sterben und im Himmel die ewige Seligkeit erlangen können. Amen.
+@352.0 | T
+ZUM HEILIGEN ERZENGEL MICHAEL
+Gebet Leos XIII.
+@352.1 | T
+Ruhmreichster Fürst der himmlischen Heerscharen, heiliger Erzengel Michael, verteidige uns im Kampf und im Streit, den wir gegen die Fürsten und Mächte führen, gegen die Beherrscher dieser finsteren Welt, gegen die bösen Geister, die in den Lüften verstreut sind. Komm den Menschen zu Hilfe, die Gott unsterblich erschaffen, nach dem Bild seiner Ähnlichkeit gebildet und um einen hohen Preis aus der Tyrannei des Teufels erkauft hat. Kämpfe heute mit dem Heer der seligen Engel die Schlachten des Herrn, wie du einst gegen Luzifer, den Anführer des Hochmuts, und seine abtrünnigen Engel gekämpft hast: sie konnten nicht obsiegen, und für sie gab es keinen Platz mehr im Himmel. Doch jener große Drache wurde hinabgestürzt, die alte Schlange, die Teufel und Satan heißt und die ganze Erde verführt; er wurde auf die Erde geworfen, und seine Engel wurden mit ihm hinabgeworfen. Siehe, der alte Feind und Menschenmörder hat sich gewaltsam erhoben. In einen Engel des Lichtes verwandelt, zieht er mit der ganzen Schar der bösen Geister im Verborgenen umher und überfällt die Erde, um den Namen Gottes und seines Christus auszulöschen und die zur Krone der Herrlichkeit bestimmten Seelen zu rauben, niederzuwerfen und in ewigen Untergang zu stürzen. Der bösartige Drache gießt das Gift seiner Bosheit wie einen überaus unreinen Strom über die Menschen, die im Geist verdorben und im Herzen verkommen sind: den Geist der Lüge, der Gottlosigkeit und der Lästerung; und den todbringenden Hauch der Unzucht, aller Laster und aller Ungerechtigkeiten. Die verschlagensten Feinde haben die Kirche, die Braut des unbefleckten Lammes, mit Bitterkeit erfüllt, sie mit Wermut getränkt; an alles, was ihr am teuersten ist, haben sie ihre gottlosen Hände gelegt. Dort, wo der Sitz des seligen Petrus und der Lehrstuhl der Wahrheit als Licht der Völker errichtet wurde, dort haben sie den Thron ihrer abscheulichen Gottlosigkeit aufgestellt; damit sie, wenn der Hirte geschlagen ist, die Herde zerstreuen können. Steh also bei, unbesiegbarer Anführer, dem Volk Gottes gegen die geistlichen Bosheiten, die es bedrängen, und gib ihm den Sieg. Dich verehrt die heilige Kirche als Wächter und Patron; sie rühmt sich deiner als Verteidiger gegen die gottlosen Mächte der Erde und der Hölle; dir hat der Herr die Seelen der Erlösten anvertraut, um sie in der Seligkeit der Höhe aufzunehmen. Bitte den Gott des Friedens, Satan unter unseren Füßen zu zertreten, damit er die Menschen nicht länger gefangen halten und der Kirche nicht mehr schaden kann. Bringe unsere Gebete vor das Angesicht des Allerhöchsten, damit uns bald die Erbarmungen des Herrn zuvorkommen und du den Drachen, die alte Schlange, die der Teufel und Satan ist, ergreifst und, in Ketten gelegt, in den Abgrund wirfst, damit er die Völker nicht mehr verführe. Darum wagen wir, im Vertrauen auf deinen Schutz und deine Obhut,
+kraft der heiligen Autorität der Heiligen Mutter Kirche
+[Priester: kraft der Autorität unseres heiligen Amtes]
+mit Zuversicht und Sicherheit, die Angriffe der teuflischen Arglist abzuwehren, im Namen Jesu Christi, unseres Gottes und Herrn.
+@354.1 | T
+V. Seht das Kreuz des Herrn: flieht, feindliche Mächte.
+R. Es hat gesiegt der Löwe aus dem Stamm Juda, der Spross Davids.
+V. Lass deine Barmherzigkeit über uns kommen, Herr.
+R. Wie wir auf dich gehofft haben.
+V. Herr, erhöre mein Gebet.
+R. Und mein Schreien komme zu dir.
+V. [Priester] Der Herr sei mit euch.
+R. Und mit deinem Geiste.
+@355 | T
+Lasset uns beten
+@356.1 | T
+O Gott, Vater unseres Herrn Jesus Christus, wir rufen deinen heiligen Namen an und flehen demütig um deine Gnade: auf die Fürsprache der unbefleckten, allzeit jungfräulichen Maria, der Mutter Gottes, des seligen Erzengels Michael, des seligen Josef, des Bräutigams derselben seligen Jungfrau, der seligen Apostel Petrus und Paulus und aller Heiligen, würdige dich, uns Hilfe zu gewähren gegen Satan und alle anderen unreinen Geister, die in der Welt umherziehen, um dem Menschengeschlecht zu schaden und die Seelen zu verderben. Durch denselben Christus, unseren Herrn. Amen.
+@358 | T
+Gebete für die Seelen im Fegfeuer
+@361.0 | T
+AUS DEN TIEFEN
+@361.1 | DO
+Aus den Tiefen schrie ich zu Dir, o Herr. Herr, höre meine Stimme!
+Deine Ohren seien zugewandt der Stimme meines Flehens.
+Würdest Du die Missetaten beachten, o Herr, Herr, wer würde dann bestehen?
+Denn bei Dir ist Vergebung, und Deines Gesetzes wegen harre ich auf Dich, o Herr.
+Meine Seele harrt auf sein Wort, meine Seele hofft auf den Herrn.
+Von der Morgenwache bis zur Nacht soll Israel hoffen auf den Herrn,
+denn beim Herrn ist Barmherzigkeit, und bei ihm ist reiche Erlösung.
+Und er selbst wird Israel erlösen von all seinen Missetaten.
+@361.2 | DO + T
+V. Herr, erhöre mein Gebet.
+R. Und mein Schreien komme zu dir.
+@363 | T
+Ablass: 3 Jahre; 5 Jahre an jedem Tag im November; vollkommen jeden Monat
+@365 | T
+Lasset uns beten
+@366.0 | T
+O GOTT, SCHÖPFER UND ERLÖSER
+@366.1 | T
+O Gott, Schöpfer und Erlöser aller Gläubigen, gewähre den Seelen deiner Diener und Dienerinnen die Vergebung aller ihrer Sünden, damit sie durch unser frommes Flehen die Verzeihung erlangen, die sie immer ersehnt haben.
+Der du lebst und herrschest in alle Ewigkeit. Amen.
+@366.2 | DO
+V. Herr, gib ihnen die ewige Ruhe.
+R. Und das ewige Licht leuchte ihnen.
+V. Lass sie ruhen in Frieden. R. Amen.
+@369 | T
+Ablass: 7 Jahre; vollkommen
+@370 | T
+Sonntag
+@371.1 | T
+Allmächtiger Herr und Gott, ich bitte dich, durch das kostbare Blut, das dein göttlicher Sohn, unser Herr Jesus Christus, im Garten vergossen hat: befreie die Seelen im Fegfeuer, und unter allen besonders die verlassenste, und führe sie in deine Herrlichkeit, damit sie dich preise und verherrliche in alle Ewigkeit. Amen.
+@373 | T
+Montag
+@374.1 | T
+Allmächtiger Herr und Gott, ich bitte dich, durch das kostbare Blut, das dein göttlicher Sohn, unser Herr Jesus Christus, bei seiner überaus grausamen Geißelung vergossen hat: befreie die Seelen im Fegfeuer, und unter allen besonders jene, die dir am meisten verpflichtet ist, und führe sie in deine Herrlichkeit, damit sie dich preise und verherrliche in alle Ewigkeit. Amen.
+@377 | T
+Dienstag
+@378.1 | T
+Allmächtiger Herr und Gott, ich bitte dich, durch das kostbare Blut, das dein göttlicher Sohn, unser Herr Jesus Christus, bei seiner überaus bitteren Dornenkrönung vergossen hat: befreie die Seelen im Fegfeuer, und unter allen besonders jene, die deiner Größe am meisten schuldet, und führe sie in deine Herrlichkeit, damit sie dich preise und verherrliche in alle Ewigkeit. Amen.
+@380 | T
+Mittwoch
+@381.1 | T
+Allmächtiger Herr und Gott, ich bitte dich, durch das kostbare Blut, das dein göttlicher Sohn, unser Herr Jesus Christus, beim Tragen des Kreuzes vergossen hat: befreie die Seelen im Fegfeuer, und unter allen besonders jene, die der Mutterschaft der seligen Maria am meisten ergeben war, und führe sie in deine Herrlichkeit, damit sie dich preise und verherrliche in alle Ewigkeit. Amen.
+@383 | T
+Donnerstag
+@384.1 | T
+Allmächtiger Herr und Gott, ich bitte dich, durch das kostbare Sakrament des Leibes und Blutes, das dein göttlicher Sohn, unser Herr Jesus Christus, am Vorabend seines Leidens seinen Jüngern gab und das in der ganzen Kirche noch immer getreu gespendet und empfangen wird: befreie die Seelen im Fegfeuer, und unter allen besonders jene, die dieses Sakrament am meisten liebte, damit sie durch dessen Kraft in deine Herrlichkeit eingeführt werde und dich preise und verherrliche in alle Ewigkeit. Amen.
+@386 | T
+Freitag
+@387.1 | T
+Allmächtiger Herr und Gott, ich bitte dich, durch das kostbare Blut, das dein göttlicher Sohn, unser Herr Jesus Christus, heute am Holz des Kreuzes vergossen hat: befreie die Seelen im Fegfeuer, und unter allen besonders jene, die deiner Größe wegen ihrer Nachlässigkeit gegenüber deinem Leiden am meisten schuldet, und führe sie in deine Herrlichkeit, damit sie dich preise und verherrliche in alle Ewigkeit. Amen.
+@389 | T
+Samstag
+@390.1 | T
+Allmächtiger Herr und Gott, ich bitte dich, durch das kostbare Blut, das dein göttlicher Sohn, unser Herr Jesus Christus, aus seiner durchbohrten Seite vergossen hat: befreie die Seelen im Fegfeuer, und unter allen besonders jene, die die Mutterschaft der seligen Jungfrau Maria am meisten geehrt hat, und führe sie in deine Herrlichkeit, damit sie dich preise und verherrliche in alle Ewigkeit. Amen.
+@393.0 | T
+Ewiger Vater, ich opfere dir auf
+@393.1 | U
+Ewiger Vater, ich opfere dir das kostbarste Blut deines göttlichen Sohnes Jesus auf, in Vereinigung mit allen heiligen Messen, die heute in der Welt gefeiert werden, für alle heiligen Seelen im Fegfeuer, für die Sünder überall, für die Sünder der ganzen Kirche, für die in meinem Haus und in meiner Familie. Amen
+@393.2 | T
+HILF DEINEN DIENERN
+@393.3 | T
+Hilf also, wir bitten dich, deinen Dienern, die du mit deinem kostbaren Blut erlöst hast.
+@394 | T
+Fünf Vater unser und Ave Maria
+@396 | T
+Ablass: 300 Tage
+@397.0 | T
+O MARIA, ERBARME DICH
+@397.1 | T
+O Maria, erbarme dich dieser armen Seelen, die, in den dunklen Kerkern des Sühneortes eingeschlossen, niemanden auf Erden haben, der an sie denkt. Wende, o gute Mutter, diesen Verlassenen einen Blick der Barmherzigkeit zu; gib vielen Christen, die reich sind an Liebe, den Gedanken ein, für sie zu beten, und suche in deinem mütterlichen Herzen die Wege, ihnen barmherzig zu helfen. O Mutter der immerwährenden Hilfe, erbarme dich der verlassensten Seelen im Fegfeuer. O barmherziger Jesus, gib ihnen die ewige Ruhe.
+@398 | T
+Drei Salve Regina
+@399.1 | DO
+Sei gegrüßt, o Königin, Mutter voll Barmherzigkeit, du unser Leben, unsere Süßigkeit, unsere Hoffnung, sei gegrüßt. Zu dir rufen wir in der Fremde weilende Kinder Evas, zu dir seufzen wir klagend und weinend in diesem Tal voller Tränen. Wohlan denn, unsere Fürsprecherin, lenke deine barmherzigen Augen auf uns und nach diesem Aufenthalt hier in der Fremde zeig uns Jesum, dein hochzupreisendes Kind. O gütige, o milde, o süße Jungfrau Maria.
+@403 | T
+Seele Christi
+@406.0 | U
+Seele Christi, heilige mich.
+@406.1 | U
+Leib Christi, rette mich.
+@406.2 | U
+Blut Christi, tränke mich.
+@406.3 | U
+Wasser der Seite Christi, wasche mich.
+@406.4 | U
+Leiden Christi, stärke mich.
+@406.5 | U
+O guter Jesus, erhöre mich.
+@406.6 | U
+In deinen Wunden verbirg mich.
+@406.7 | U
+Lass nicht zu, dass ich von dir getrennt werde.
+@406.8 | U
+Vor dem bösen Feind beschütze mich.
+@406.9 | U
+In der Stunde meines Todes rufe mich
+@406.10 | U
+und heiße mich zu dir kommen,
+@406.11 | U
+damit ich mit deinen Heiligen dich lobe
+@406.12 | U
+in alle Ewigkeit. Amen.
+@408 | T
+Ablass: 300 Tage; 7 Jahre nach der Kommunion; vollkommen jeden Monat
+@411 | T
+Die fünf Wunden des Herrn
+@413.0 | T
+ZUM KREUZ
+@413.1 | T
+O guter Jesus, verbirg mich in deinen Wunden.
+@414 | T
+Ablass: 300 Tage
+@415.1 | T
+Liebenswertester Herr Jesus, Gekreuzigter, tief niedergeworfen bete ich dich an, mit der heiligsten Maria, mit allen Engeln und Seligen des Himmels, das heilige Zeichen der heiligsten Wunde deiner rechten Hand; und ich bitte dich um die Gnade, o Herr, durch die unendliche Liebe, mit der du mit ganzem Geist, Leib und Seele so viele und so grausame Schmerzen zur Sühne meiner Sünden ertragen wolltest, die ich von ganzem Herzen verabscheue; und dass du der Kirche den Sieg über ihre Feinde und allen ihren Kindern gewährst, heilig auf dem Weg deiner Gebote zu wandeln. Amen.
+@419.1 | T
+Liebenswertester Herr Jesus, Gekreuzigter, tief niedergeworfen bete ich dich an, mit der heiligsten Maria, mit allen Engeln und Seligen des Himmels, das heilige Zeichen der heiligsten Wunde deiner linken Hand; und ich bitte dich um die Gnade, o Herr, für die armen Sünder und die Sterbenden, besonders für jene, die sich nicht mit dir versöhnen wollen. Amen.
+@421.1 | T
+Liebenswertester Herr Jesus, Gekreuzigter, tief niedergeworfen bete ich dich an, mit der heiligsten Maria, mit allen Engeln und Seligen des Himmels, das heilige Zeichen der heiligsten Wunde deines rechten Fußes; und ich bitte dich um die Gnade, o Herr, dass im gesamten Klerus und unter den dir geweihten Personen viele Blumen der Heiligkeit aufblühen. Amen.
+@423.1 | T
+Liebenswertester Herr Jesus, Gekreuzigter, tief niedergeworfen bete ich dich an, mit der heiligsten Maria, mit allen Engeln und Seligen des Himmels, das heilige Zeichen der heiligsten Wunde deines linken Fußes; und ich bitte dich um die Gnade, o Herr, der Befreiung der Seelen im Fegfeuer, besonders jener, die in ihrem Leben deinen heiligen Wunden am meisten ergeben waren. Amen.
+@425.1 | T
+Liebenswertester Herr Jesus, Gekreuzigter, tief niedergeworfen bete ich dich an, mit der heiligsten Maria, mit allen Engeln und Seligen des Himmels, das heilige Zeichen der heiligsten Wunde deiner heiligen Seite; und ich bitte dich um die Gnade, o Herr, dass du alle Personen segnest und erhörst, die sich meinen Gebeten empfehlen. Amen.
+@427.1 | T
+V. Schmerzensreichste Jungfrau.
+R. Bitte für uns.
+@428 | T
+(dreimal)
+@429.0 | T
+GEKREUZIGTER JESUS
+@429.1 | T
+Gekreuzigter Jesus, stärke durch die Verdienste deines Leidens diese Gebete: gib mir Heiligkeit des Lebens, die Gnade, in der Todesstunde die heiligen Sakramente zu empfangen, und die ewige Herrlichkeit. Amen.
+@431 | T
+Ablass: 3 Jahre für die ganze Übung
+@432.0 | T
+SIEHE, O GUTER JESUS
+@432.1 | T
+Siehe, o guter und süßester Jesus, ich werfe mich auf die Knie vor deinem Angesicht und bitte und beschwöre dich mit der glühendsten Inbrunst meiner Seele, du mögest dich würdigen, meinem Herzen lebendige Gefühle des Glaubens, der Hoffnung und der Liebe, wahre Reue über meine Sünden und den festesten Vorsatz der Besserung einzuprägen; während ich mit großer Zuneigung und mit Schmerz in mir deine fünf Wunden betrachte und bedenke und vor Augen habe, was schon der Prophet David dir, o guter Jesus, in den Mund legte: „Sie haben meine Hände und Füße durchbohrt; sie haben alle meine Knochen gezählt“.
+@434 | T
+Ablass: 10 Jahre; vollkommen mit Beichte und Kommunion
+@435.0 | T
+O GOTT, DER DU DURCH DAS LEIDEN
+@435.1 | T
+O Gott, der du durch das Leiden deines eingeborenen Sohnes und durch seine fünf Wunden, durch das Vergießen des Blutes, die durch die Sünde verlorene menschliche Natur wiederhergestellt hast: gewähre uns, wir bitten dich, dass wir, indem wir auf Erden die Wunden verehren, die er empfangen hat, im Himmel die Frucht seines kostbarsten Blutes zu erlangen verdienen. Durch denselben Christus, unseren Herrn. Amen.
+@437 | T
+Ablass: 5 Jahre; vollkommen jeden Monat
+@439.0 | T
+LASS, O HERR JESUS CHRISTUS
+@439.1 | T
+Lass, o Herr Jesus Christus, uns, die wir deine Wunden andächtig verehren, sie in unseren Herzen, in unseren Sitten und in unserem Leben eingeprägt bewahren.
+@440 | T
+Fünf Ehre sei dem Vater
+@441 | T
+Ablass 3 Jahre
+@444 | T
+Gebet für den Papst
+@446.1 | T
+Ich empfehle dir, o Herr, deine Braut, die Kirche, den Papst, der ihr sichtbares Haupt ist, die Erhöhung und den Triumph der Katholischen Kirche, die Ausrottung der Häresie und des Götzendienstes, den Frieden unter den katholischen Fürsten, die Bekehrung der Sünder, alle, die mit uns sind, die Verwandten, die Freunde, die Feinde, die geistlichen und leiblichen Wohltäter, alle, die sich unseren Gebeten empfehlen, und besonders die Mitglieder des Heiligtums von Pompeji, die Wohltäter der Söhne und Töchter der Gefangenen und der Waisenmädchen der Jungfrau von Pompeji und alle, die der Frommen Vereinigung für die Sterbenden angehören. Alles komme den heiligen Seelen im Fegfeuer zugute.
+@447 | T
+Vater unser · Ave Maria · Ehre sei dem Vater, nach der Meinung des Papstes
+@450 | T
+Ablass: 3 Jahre; vollkommen jeden Monat
+@455 | T
+Eucharistischer Hymnus
+@457.1 | T
+Besinge, Zunge, das Geheimnis des ruhmreichen Leibes und des kostbaren Blutes, das der König der Völker, Frucht eines edlen Schoßes, zum Lösegeld der Welt vergossen hat.
+Uns gegeben, für uns aus einer unversehrten Jungfrau geboren, und nachdem er in der Welt gelebt und den Samen des Wortes ausgestreut hatte, vollendete er in wunderbarer Ordnung die Zeit seines Aufenthalts.
+In der Nacht des letzten Mahles, zu Tisch liegend mit seinen Brüdern, hatte er das Gesetz über die vorgeschriebenen Speisen vollständig erfüllt und gibt sich mit eigenen Händen den Zwölfen zur Speise.
+Das Wort, Fleisch geworden, verwandelt durch sein Wort das Brot in Fleisch; und der Wein wird Blut Christi; und wenn die Sinne versagen, genügt dem aufrichtigen Herzen allein der Glaube.
+Beten wir also gebeugt ein so großes Sakrament an; das alte Bild weiche dem neuen Ritus; der Glaube ersetze den Mangel der Sinne.
+Dem Vater und dem Sohn sei Lob und Jubel, Heil, Ehre und Macht und Segen; und dem, der von beiden ausgeht, sei gleiches Lob. Amen.
+@459 | T
+Ablass: 7 Jahre; 10 Jahre vor dem Allerheiligsten; vollkommen jeden Monat
+@463 | T
+Göttliche Lobpreisungen
+@466.0 | U
+Gott sei gepriesen.
+@466.1 | U
+Gepriesen sei sein heiliger Name.
+@466.2 | U
+Gepriesen sei Jesus Christus, wahrer Gott und wahrer Mensch.
+@466.3 | U
+Gepriesen sei der Name Jesu.
+@466.4 | U
+Gepriesen sei sein heiligstes Herz.
+@466.5 | U
+Gepriesen sei sein kostbarstes Blut.
+@466.6 | U
+Gepriesen sei Jesus im Allerheiligsten Sakrament des Altares.
+@466.7 | U
+Gepriesen sei der Heilige Geist, der Tröster.
+@466.8 | U
+Gepriesen sei die erhabene Mutter Gottes, Maria, die Allerheiligste.
+@466.9 | U
+Gepriesen sei ihre heilige und unbefleckte Empfängnis.
+@466.10 | U
+Gepriesen sei ihre glorreiche Aufnahme in den Himmel.
+@466.11 | U
+Gepriesen sei der Name Mariens, der Jungfrau und Mutter.
+@466.12 | U
+Gepriesen sei der heilige Josef, ihr keuschester Bräutigam.
+@466.13 | U
+Gepriesen sei Gott in seinen Engeln und in seinen Heiligen.
+@466.14 | U
+Amen.
+@468 | T
+Ablass: 3 Jahre; 5 Jahre, wenn sie öffentlich gebetet werden; vollkommen jeden Monat
+@471 | DO + T
+Im Namen des Vaters ✠ und des Sohnes und des Heiligen Geistes. Amen.
+@497 | T
+Hinweis: Wird der vollkommene Ablass „unter den üblichen Bedingungen“ gewährt, sind sakramentale Beichte, heilige Kommunion und Gebet in den Anliegen des Papstes erforderlich. Die Nummern „Ench.“ verweisen auf das Enchiridion Indulgentiarum, ed. altera, Vatikanische Polyglottendruckerei 1952; die zeitliche Bemessung dieser Gewährungen in Tagen und Jahren wurde später geändert.
+@500 | T
+Quellen
+@503 | T
+Italienischer Text von Epheser und Psalm 90 aus dem Lateinischen übersetzt von Giuseppe Cardillo · deutscher Text: Divinum Officium
+@516 | T
+Danksagungen
+@517 | T
+Bilder und Fotografien
+@518 | T
+UNSERE LIEBE FRAU
+@519 | T
+=<span class="b red s">p. 7</span> <span class="s">Tizian, Madonna mit Kind und den Heiligen Antonius und Rochus, Prado  ·  gemeinfrei</span>
+@520 | T
+=<span class="b red s">p. 10</span> <span class="s">Unsere Liebe Frau vom Rosenkranz von Pompeji, unbekannter Künstler  ·  gemeinfrei</span>
+@521 | T
+=<span class="b red s">p. 11</span> <span class="s">Lorenzo Lotto, Rosenkranzmadonna (1539), Cingoli  ·  gemeinfrei</span>
+@522 | T
+=<span class="b red s">p. 15</span> <span class="s">Leonardo da Vinci, Verkündigung, Uffizien, Florenz  ·  gemeinfrei</span>
+@523 | T
+=<span class="b red s">p. 16</span> <span class="s">Diego Velázquez, Krönung der Jungfrau, Prado-Museum  ·  gemeinfrei</span>
+@524 | T
+=<span class="b red s">p. 17</span> <span class="s">Fra Angelico, Verkündigung, Kloster San Marco, Florenz  ·  gemeinfrei; zugeschnitten</span>
+@525 | T
+=<span class="b red s">p. 19</span> <span class="s">Statue der Madonna des Beistands, Pfarrei Santa Maria del Soccorso all’Arenella, Neapel  ·  Foto von Giuseppe Cardillo</span>
+@526 | T
+=<span class="b red s">p. 22</span> <span class="s">William Bouguereau, La Vierge au lys  ·  gemeinfrei</span>
+@527 | T
+=<span class="b red s">p. 25</span> <span class="s">Schmerzensmutter von Castelpetroso, zugeschrieben G. B. Gagliardi, Archiv des Heiligtums  ·  gemeinfrei</span>
+@528 | T
+=<span class="b red s">p. 28</span> <span class="s">Annibale Carracci, Mariä Himmelfahrt, Prado-Museum  ·  gemeinfrei</span>
+@529 | T
+=<span class="b red s">p. 29</span> <span class="s">Domenico Ghirlandaio, Heimsuchung (1491), Louvre  ·  gemeinfrei; Farben nachbearbeitet</span>
+@530 | T
+=<span class="b red s">p. 31</span> <span class="s">Unsere Liebe Frau von Loreto, nach dem Bild des Heiligen Hauses  ·  KI-generiertes Bild</span>
+@531 | T
+=<span class="b red s">p. 35</span> <span class="s">Unsere Liebe Frau von Guadalupe, unbekannter Künstler  ·  gemeinfrei</span>
+@532 | T
+=<span class="b red s">p. 36</span> <span class="s">Unsere Liebe Frau von La Salette, Statue im Heiligtum von La Salette; Foto von Tylwyth Eldar  ·  CC BY-SA 4.0; zugeschnitten und aufgehellt</span>
+@533 | T
+=<span class="b red s">p. 37</span> <span class="s">Raffael, Sixtinische Madonna, Gemäldegalerie Dresden  ·  gemeinfrei; Farben nachbearbeitet</span>
+@534 | T
+=<span class="b red s">p. 38</span> <span class="s">Bartolomé Esteban Murillo, Unbefleckte Empfängnis des Escorial; Foto von Jl FilpoC  ·  CC BY-SA 4.0</span>
+@535 | T
+=<span class="b red s">p. 39</span> <span class="s">Guido Reni, Darstellung Jesu im Tempel, Louvre  ·  gemeinfrei</span>
+@536 | T
+=<span class="b red s">p. 40</span> <span class="s">Michelangelo, Pietà, Petersdom; Foto von Stanislav Traykov  ·  CC BY 2.5; zugeschnitten</span>
+@537 | T
+=<span class="b red s">p. 47</span> <span class="s">Luca Giordano, Madonna mit Kind und den Seelen im Fegfeuer, Houston  ·  gemeinfrei</span>
+@538 | T
+=<span class="b red s">p. 51</span> <span class="s">Piero della Francesca, Madonna della Misericordia, Sansepolcro  ·  gemeinfrei</span>
+@539 | T
+CHRISTUS, DER HEILIGE GEIST UND DIE KIRCHE
+@540 | T
+=<span class="b red s">p. 8</span> <span class="s">Taube des Heiligen Geistes in Berninis Cathedra Petri, Petersdom; Foto von Dnalor 01  ·  CC BY-SA 3.0 AT</span>
+@541 | T
+=<span class="b red s">p. 13</span> <span class="s">Raffael, Disput über das Altarsakrament (1509-1510), Stanzen des Vatikans  ·  gemeinfrei; zugeschnitten</span>
+@542 | T
+=<span class="b red s">p. 41</span> <span class="s">Guercino, Der auferstandene Christus erscheint seiner Mutter, Cento  ·  gemeinfrei; aufgehellt</span>
+@543 | T
+=<span class="b red s">p. 42</span> <span class="s">Jean II Restout, Pfingsten  ·  gemeinfrei</span>
+@544 | T
+=<span class="b red s">p. 46</span> <span class="s">Löwe von Juda, im Stil eines Stahlstichs  ·  KI-generiertes Bild</span>
+@545 | T
+=<span class="b red s">p. 55</span> <span class="s">Pietro Perugino, Schlüsselübergabe (1481-1482), Sixtinische Kapelle  ·  gemeinfrei</span>
+@546 | T
+=<span class="b red s">p. 56</span> <span class="s">Alessandro Allori, Letztes Abendmahl, 1582, Kloster Astino (Bergamo)  ·  gemeinfrei</span>
+@547 | T
+=<span class="b red s">p. 57</span> <span class="s">Albrecht Dürer, Anbetung der Dreifaltigkeit (Landauer-Altar), Wien  ·  gemeinfrei; zugeschnitten</span>
+@548 | T
+=<span class="b red s">p. 58</span> <span class="s">Christus der König, im Stil eines Stahlstichs  ·  KI-generiertes Bild</span>
+@549 | T
+HEILIGE, ENGEL UND SYMBOLE
+@550 | T
+=<span class="b red s">Umschl.</span> <span class="s">Camargue-Kreuz (Glaube, Hoffnung, Liebe), nach dem 1926 von Hermann-Paul im Auftrag des Marquis Folco de Baroncelli entworfenen Symbol  ·  KI-generiertes Bild</span>
+@551 | T
+=<span class="b red s">p. 3</span> <span class="s">Geistliche Waffenrüstung  ·  KI-generiertes Bild</span>
+@552 | T
+=<span class="b red s">p. 5</span> <span class="s">Medaille des heiligen Benedikt (Rückseite), Vektorgrafik von SajoR  ·  CC BY-SA 4.0</span>
+@553 | T
+=<span class="b red s">p. 12</span> <span class="s">Domenichino, Schutzengel, Museum Capodimonte, Neapel  ·  gemeinfrei</span>
+@554 | T
+=<span class="b red s">p. 43</span> <span class="s">Statue des heiligen Josef, Pfarrei Santa Maria del Soccorso all’Arenella, Neapel  ·  Foto von Giuseppe Cardillo</span>
+@555 | T
+=<span class="b red s">p. 44</span> <span class="s">Guido Reni, Heiliger Erzengel Michael  ·  gemeinfrei; aufgehellt</span>
+@556 | T
+HINWEISE
+@557 | T
+Die alten Gemälde und Stiche sind gemeinfrei; die Reproduktionen stammen größtenteils von Wikimedia Commons und Google Arts &amp; Culture. Wo angegeben, wurden die Bilder für den Druck zugeschnitten, aufgehellt oder farblich nachbearbeitet.
+@558 | T
+Die KI-generierten Bilder wurden mit Gemini (Google) nach Anweisungen von Giuseppe Cardillo erstellt.
+@559 | T
+Lizenzen: CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0), CC BY-SA 3.0 AT (creativecommons.org/licenses/by-sa/3.0/at), CC BY 2.5 (creativecommons.org/licenses/by/2.5).
+@4 | T
+Der Heilige Rosenkranz

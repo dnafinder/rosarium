@@ -3,7 +3,7 @@
 # DR=Douay-Rheims; T=translated by Claude (AI) for this app, to be reviewed; U=received form in common use, written from memory.
 # Ephesians (@21.1) and the Magnificat are Douay-Rheims; the Magnificat and Psalm 90 were checked against Divinum Officium,
 # Ephesians was written from memory and not checked word for word.
-# After editing: python3 strumenti/inglese.py
+# After editing: python3 strumenti/lingue.py en
 
 @7 | DR Ps 113:9
 Not to us, O Lord, not to us; but to thy name give glory · Ps 115:1

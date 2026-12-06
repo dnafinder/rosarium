@@ -6,9 +6,9 @@
 
 ## 📖 ’A che se tratta
 
-Rosarium è n’app d’ ’a rete ca se pò mettere ’ncopp’ ô telefono e t’accumpagna a dicere ’o Santo Rusario, ’n latino, cu l’italiano o l’ingrese affianco. Vene d’ ’o libbretto *Ad Jesum per Mariam* ’e Giuseppe Cardillo e se mantene fedele â tradizzione ’e primma d’ ’o Cuncilio: ’e pparole e ll’indulgenze stanno accussì comme stanno dint’ ô libbretto.
+Rosarium è n’app d’ ’a rete ca se pò mettere ’ncopp’ ô telefono e t’accumpagna a dicere ’o Santo Rusario, ’n latino, cu l’italiano, l’ingrese, ’o francese, ô spagnuolo o ’o tedesco affianco. Vene d’ ’o libbretto *Ad Jesum per Mariam* ’e Giuseppe Cardillo e se mantene fedele â tradizzione ’e primma d’ ’o Cuncilio: ’e pparole e ll’indulgenze stanno accussì comme stanno dint’ ô libbretto.
 
-’E scritte d’ ’e buttune stanno ’n italiano o ’n ingrese. L’app gira dint’ ô navigatore, se pò mettere ’ncopp’ â schermata d’ ’o telefono e, doppo ’a primma vota, cammina pure senza rete.
+’E scritte d’ ’e buttune stanno ’n italiano, ’n ingrese, ’n francese, ’n spagnuolo o ’n tedesco. L’app gira dint’ ô navigatore, se pò mettere ’ncopp’ â schermata d’ ’o telefono e, doppo ’a primma vota, cammina pure senza rete.
 
 ## ✨ Che sape fà
 
@@ -18,7 +18,7 @@ Rosarium è n’app d’ ’a rete ca se pò mettere ’ncopp’ ô telefono e t
 - Calannario d’ ’a Chiesa d’ ’o 2026 ô 2060 (*Divino Afflatu*, 1954), cu festa, grado, culore e commemorazziune. ’A fascia ’ncoppa piglia ’o culore d’ ’o juorno.
 - ’O libbretto sano sano, capitolo pe’ capitolo.
 - Se ripiglia addò s’era lassato, o se ricumencia da capo.
-- Latino cu italiano o ingrese affianco, sulo latino o sulo ’a traduzzione; quatto grandezze d’ ’e lettere; schermo chiaro o scuro.
+- Latino cu italiano, ingrese, francese, spagnuolo o tedesco affianco, sulo latino o sulo ’a traduzzione; quatto grandezze d’ ’e lettere; schermo chiaro o scuro.
 - ’E parte ca nun so’ d’obbligo se ponno levà.
 - Mentre prie ’o schermo nun se stuta, si ’o navigatore ’o permette.
 
@@ -127,7 +127,7 @@ GitHub: [dnafinder](https://github.com/dnafinder)
 Fora ’a sta licenza restano:
 
 - **Calannario:** fatto cu [Divinum Officium](https://github.com/DivinumOfficium/divinum-officium), MIT ([’a copia sta ccà](calendario/LICENSE-DivinumOfficium)).
-- **Testo ’ngrese:** *The Raccolta* (1910), [Divinum Officium](https://github.com/DivinumOfficium/divinum-officium) (MIT), verzione Douay-Rheims; ’o riesto l’ha vutato Claude (ntelligenza artificiale). ’A dó vene ogne piezzo sta scritto dint’ a [strumenti/inglese.txt](strumenti/inglese.txt).
+- **Testi ’ngrese, francese, spagnuolo e tedesco:** pigliate ’a [Divinum Officium](https://github.com/DivinumOfficium/divinum-officium) (MIT) addó ce stevano; ll’ingrese pure d’ ’a *The Raccolta* (1910) e d’ ’a verzione Douay-Rheims; ’o riesto l’ha vutato Claude (ntelligenza artificiale) e s’ha ’a ricurrere. ’A dó vene ogne piezzo sta scritto dint’ ê file ’e [strumenti/lingue](strumenti/lingue).
 - **Parole e fiure ’e ll’ate:** fonte, auture e licenze stanno dint’ ô libbretto, capitole *Fonti* e *Crediti e licenze*. Chello ca è ’e dominio pubblico accussì resta; ’e fiure cu licenza Creative Commons (CC BY-SA 4.0, CC BY-SA 3.0 AT, CC BY 2.5) se tèneno ’e ccundiziune lloro.
 
 ---

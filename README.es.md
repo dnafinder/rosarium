@@ -6,9 +6,9 @@
 
 ## 📖 Presentación
 
-Rosarium es una aplicación web instalable que guía el rezo del Santo Rosario en latín, con el italiano o el inglés al lado. Procede del librito *Ad Jesum per Mariam* de Giuseppe Cardillo y es fiel a la tradición preconciliar: los textos y las indulgencias se reproducen tal como figuran en el librito.
+Rosarium es una aplicación web instalable que guía el rezo del Santo Rosario en latín, con el italiano, el inglés, el francés, el español o el alemán al lado. Procede del librito *Ad Jesum per Mariam* de Giuseppe Cardillo y es fiel a la tradición preconciliar: los textos y las indulgencias se reproducen tal como figuran en el librito.
 
-La interfaz está en italiano o en inglés. La aplicación funciona en el navegador, se puede añadir a la pantalla de inicio del teléfono y, tras la primera visita, funciona sin conexión.
+La interfaz está en italiano, inglés, francés, español o alemán. La aplicación funciona en el navegador, se puede añadir a la pantalla de inicio del teléfono y, tras la primera visita, funciona sin conexión.
 
 ## ✨ Funciones
 
@@ -18,7 +18,7 @@ La interfaz está en italiano o en inglés. La aplicación funciona en el navega
 - Calendario litúrgico de 2026 a 2060 (*Divino Afflatu*, 1954), con fiesta, rango, color y conmemoraciones. La franja superior toma el color del día.
 - Librito completo, consultable por capítulos.
 - Se reanuda donde se dejó o se empieza de nuevo.
-- Latín con italiano o inglés al lado, solo latín o solo la traducción; cuatro tamaños de letra; tema claro y nocturno.
+- Latín con italiano, inglés, francés, español o alemán al lado, solo latín o solo la traducción; cuatro tamaños de letra; tema claro y nocturno.
 - Las partes facultativas se pueden omitir.
 - La pantalla permanece encendida durante el rezo, si el navegador lo permite.
 
@@ -127,7 +127,7 @@ El código de la aplicación y el material original de Giuseppe Cardillo (ordena
 Quedan fuera de esta licencia:
 
 - **Calendario:** generado con [Divinum Officium](https://github.com/DivinumOfficium/divinum-officium), MIT ([copia incluida](calendario/LICENSE-DivinumOfficium)).
-- **Texto inglés:** *The Raccolta* (1910), [Divinum Officium](https://github.com/DivinumOfficium/divinum-officium) (MIT), versión Douay-Rheims; el resto lo ha traducido Claude (inteligencia artificial). La procedencia de cada texto se indica en [strumenti/inglese.txt](strumenti/inglese.txt).
+- **Textos inglés, francés, español y alemán:** tomados de [Divinum Officium](https://github.com/DivinumOfficium/divinum-officium) (MIT) cuando figuraban allí; el inglés también de *The Raccolta* (1910) y de la versión Douay-Rheims; el resto lo ha traducido Claude (inteligencia artificial) y está pendiente de revisión. La procedencia de cada texto se indica en los archivos de [strumenti/lingue](strumenti/lingue).
 - **Textos e imágenes de terceros:** las fuentes, autores y licencias figuran en el librito, capítulos *Fonti* y *Crediti e licenze*. Las obras de dominio público siguen siéndolo; las imágenes con licencia Creative Commons (CC BY-SA 4.0, CC BY-SA 3.0 AT, CC BY 2.5) conservan sus propias condiciones.
 
 ---
