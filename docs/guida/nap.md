@@ -77,51 +77,14 @@ Doppo n’aggiurnamento chiude e arape n’ata vota. Doje vote, si vide ancora �
 
 **P’ausà ll’app** abbasta nu navigatore nun troppo viecchio: nisciuna iscrizzione e niente programme ’ncopp’ ô server. ’E scelte toje e ’o punto addò sî arrivato restano dint’ ô telefono.
 
-**P’ ’e rifà ’e dati** (si te va):
-
-- Python 3 cu `python-docx`, `lxml` e `Pillow`;
-- ’o file DOCX d’ ’o libbretto, ca ccà nun ce sta.
-
 ## 🚀 Comme s’ausa
 
-Â primma schermata tocca *Inizia il Rosario*, po’ *Avanti*; dint’ â diecina ogne tuccata cunta n’*Ave*. *Calendario* arape qualunque juorno d’ ’o 2026 ô 2060.
-
-P’ ’a pruvà ’ncopp’ ô computer:
-
-```bash
-python3 -m http.server -d docs 8000
-```
-
-<http://localhost:8000/>
-
-P’assì n’ata vota parole e fiure d’ ’o DOCX:
-
-```bash
-python3 strumenti/estrai.py path/to/Ad_Jesum_per_Mariam.docx
-```
-
-P’ ’o rifà ’o calannario:
-
-1. Ncopp’ a GitHub, *Actions* → *Calendario liturgico* → *Run workflow*, sceglienno ll’anne.
-2. `python3 strumenti/converti.py`
-3. Copia `calendario/*.json` dint’ a `docs/cal/`.
-
-L’app se stipa ll’anne 2026–2060. Pe’ n’ati anne s’hanno ’a cagnà pure `docs/sw.js` e `docs/app.js`.
-
-**Comme sta urdinato ’o deposito**
-
-| Addò | Che ce sta |
-| --- | --- |
-| `docs/` | L’app pubblicata (GitHub Pages) |
-| `calendario/` | ’O calannario, crudo e JSON |
-| `strumenti/` | P’assì ’e pparole e cunvertì ’o calannario |
-| `.github/workflows/` | ’O calannario se genera a mano |
+Â primma schermata tocca *Inizia il Rosario*, po’ *Avanti*; dint’ â diecina ogne tuccata cunta n’*Ave*. *Calendario* arape qualunque juorno d’ ’o 2026 ô 2060. ’A copp’ ’a schermata ’e primma stà ’a versione ’e ll’app, cu nu ✓ si è ll’urtima; *Leggimi* arape stu testo.
 
 ## 📝 Avvertenze
 
 - ’O calannario è chillo universale, senza ’e feste lucale o d’ ’e Dumenicane. È stato cuntrullato a campione, no riga pe’ riga cu n’*Ordo* stampato. ’E nomme d’ ’e feste stanno ’n latino.
 - Ce sta pure ’a festa ’e Maria Regina, stabbilita a uttombre d’ ’o 1954.
-- Primma ’e ogne pubblicazzione s’hanno ’a lancià `strumenti/guida.sh` (copia ’e README dint’ a `docs/guida/`, e l’app ’e legge ’a llà dint’ a ll’a paggina *Leggimi*) e `strumenti/stampa.sh` (auménta ’a versione dint’ a `docs/versione.js`), si no ’e telefone se tèneno ’a rrobba vecchia.
 - L’indice d’ ’o libbretto ’e carta dint’ a ll’app nun se vede.
 
 ## 📚 Comme se cita

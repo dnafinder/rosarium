@@ -77,51 +77,14 @@ Después de una actualización, cierre y vuelva a abrir la aplicación. Dos vece
 
 **Para usar la aplicación** basta un navegador reciente: sin cuenta y sin código en el servidor. Los ajustes y el punto de reanudación quedan en el dispositivo.
 
-**Para regenerar los datos** (opcional):
-
-- Python 3 con `python-docx`, `lxml` y `Pillow`;
-- el archivo DOCX original del librito, que no está en este repositorio.
-
 ## 🚀 Uso
 
-En la pantalla inicial toque *Inizia il Rosario* y después *Avanti*; durante la decena cada toque cuenta un *Ave*. *Calendario* abre cualquier día entre 2026 y 2060.
-
-Para probar la aplicación en local:
-
-```bash
-python3 -m http.server -d docs 8000
-```
-
-<http://localhost:8000/>
-
-Para volver a extraer textos e imágenes del DOCX:
-
-```bash
-python3 strumenti/estrai.py path/to/Ad_Jesum_per_Mariam.docx
-```
-
-Para regenerar el calendario:
-
-1. En GitHub, *Actions* → *Calendario liturgico* → *Run workflow*, eligiendo los años.
-2. `python3 strumenti/converti.py`
-3. Copie `calendario/*.json` en `docs/cal/`.
-
-La aplicación guarda en caché los años 2026–2060. Otro intervalo exige modificar también `docs/sw.js` y `docs/app.js`.
-
-**Estructura del repositorio**
-
-| Ruta | Contenido |
-| --- | --- |
-| `docs/` | La aplicación publicada (GitHub Pages) |
-| `calendario/` | Calendario generado, en bruto y en JSON |
-| `strumenti/` | Extracción de textos y conversión del calendario |
-| `.github/workflows/` | Generación del calendario, lanzada a mano |
+En la pantalla inicial toque *Inizia il Rosario* y después *Avanti*; durante la decena cada toque cuenta un *Ave*. *Calendario* abre cualquier día entre 2026 y 2060. Al pie de la pantalla inicial está la versión de la app, con un ✓ si es la última; *Léame* abre este texto.
 
 ## 📝 Notas
 
 - El calendario es el universal, sin propios locales ni dominicos. Se ha comprobado por muestreo, no cotejado línea por línea con un *Ordo* impreso. Los nombres de las fiestas están en latín.
 - Incluye la fiesta de María Reina, instituida en octubre de 1954.
-- Antes de cada publicación hay que ejecutar `strumenti/guida.sh` (copia los README en `docs/guida/`, de donde la app los lee para la página *Léame*) y `strumenti/stampa.sh` (sube la versión en `docs/versione.js`); si no, los teléfonos conservan los archivos antiguos.
 - El índice del librito impreso no aparece en la aplicación.
 
 ## 📚 Cita

@@ -77,51 +77,14 @@ Après une mise à jour, fermez et rouvrez l’application. Deux fois, si l’an
 
 **Pour utiliser l’application**, un navigateur récent suffit : aucun compte, aucun code côté serveur. Les réglages et le point de reprise restent sur l’appareil.
 
-**Pour régénérer les données** (facultatif) :
-
-- Python 3 avec `python-docx`, `lxml` et `Pillow` ;
-- le fichier DOCX original du livret, absent de ce dépôt.
-
 ## 🚀 Utilisation
 
-Sur l’écran d’accueil, touchez *Inizia il Rosario*, puis *Avanti* ; pendant la dizaine, chaque pression compte un *Ave*. *Calendario* ouvre n’importe quel jour entre 2026 et 2060.
-
-Pour essayer l’application en local :
-
-```bash
-python3 -m http.server -d docs 8000
-```
-
-<http://localhost:8000/>
-
-Pour extraire à nouveau textes et images du DOCX :
-
-```bash
-python3 strumenti/estrai.py path/to/Ad_Jesum_per_Mariam.docx
-```
-
-Pour régénérer le calendrier :
-
-1. Dans GitHub, *Actions* → *Calendario liturgico* → *Run workflow*, en choisissant les années.
-2. `python3 strumenti/converti.py`
-3. Copiez `calendario/*.json` dans `docs/cal/`.
-
-L’application met en cache les années 2026–2060. Un autre intervalle exige aussi de modifier `docs/sw.js` et `docs/app.js`.
-
-**Organisation du dépôt**
-
-| Chemin | Contenu |
-| --- | --- |
-| `docs/` | L’application publiée (GitHub Pages) |
-| `calendario/` | Calendrier généré, brut et JSON |
-| `strumenti/` | Extraction des textes et conversion du calendrier |
-| `.github/workflows/` | Génération du calendrier, lancée à la main |
+Sur l’écran d’accueil, touchez *Inizia il Rosario*, puis *Avanti* ; pendant la dizaine, chaque pression compte un *Ave*. *Calendario* ouvre n’importe quel jour entre 2026 et 2060. En bas de l’écran d’accueil figure la version de l’app, avec un ✓ si c’est la dernière ; *Lisez-moi* ouvre ce texte.
 
 ## 📝 Remarques
 
 - Le calendrier est le calendrier universel, sans propres locaux ni dominicains. Il a été vérifié par sondage, non collationné ligne par ligne avec un *Ordo* imprimé. Les noms des fêtes sont en latin.
 - Il comprend la fête de Marie Reine, instituée en octobre 1954.
-- Avant chaque publication, lancer `strumenti/guida.sh` (copie les README dans `docs/guida/`, où l’app les lit pour la page *Lisez-moi*) et `strumenti/stampa.sh` (augmente la version dans `docs/versione.js`), sinon les téléphones conservent les anciens fichiers.
 - La table du livret imprimé n’apparaît pas dans l’application.
 
 ## 📚 Citation

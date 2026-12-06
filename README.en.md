@@ -77,51 +77,14 @@ After an update, close and reopen the app. Twice, if the old version is still sh
 
 **To use the app:** a recent web browser. No account, no server-side code. Settings and the resume point are stored only on the device.
 
-**To rebuild the data** (optional):
-
-- Python 3 with `python-docx`, `lxml` and `Pillow`;
-- the source DOCX of the booklet, which is not part of this repository.
-
 ## 🚀 Usage
 
-On the home screen tap *Inizia il Rosario*, then *Avanti* to move on; during a decade each tap counts one *Ave*. *Calendario* opens any day between 2026 and 2060.
-
-To try the app locally:
-
-```bash
-python3 -m http.server -d docs 8000
-```
-
-then open <http://localhost:8000/>.
-
-To extract texts and images again from the DOCX:
-
-```bash
-python3 strumenti/estrai.py path/to/Ad_Jesum_per_Mariam.docx
-```
-
-To rebuild the calendar:
-
-1. In GitHub, *Actions* → *Calendario liturgico* → *Run workflow*, choosing the years.
-2. `python3 strumenti/converti.py`
-3. Copy `calendario/*.json` into `docs/cal/`.
-
-The app caches the years 2026–2060. A different range also requires changes to `docs/sw.js` and `docs/app.js`.
-
-**Repository layout**
-
-| Path | Content |
-| --- | --- |
-| `docs/` | The published app (GitHub Pages) |
-| `calendario/` | Generated calendar, raw and JSON |
-| `strumenti/` | Text extraction and calendar conversion |
-| `.github/workflows/` | Calendar generation, run by hand |
+On the home screen tap *Inizia il Rosario*, then *Avanti* to move on; during a decade each tap counts one *Ave*. *Calendario* opens any day between 2026 and 2060. At the bottom of the home screen is the app version, with a ✓ if it is the latest; *Read me* opens this text.
 
 ## 📝 Notes
 
 - The calendar is the universal one: it has no local or Dominican propers. It has been spot-checked, not collated line by line against a printed *Ordo*. Feast names are in Latin.
 - It includes the Queenship of Mary, instituted in October 1954.
-- Before each publication run `strumenti/guida.sh` (copies the READMEs into `docs/guida/`, where the app reads them for the *Read me* page) and `strumenti/stampa.sh` (raises the version in `docs/versione.js`), otherwise installed phones keep the cached files.
 - The booklet's paper index is not shown in the app.
 
 ## 📚 Citation

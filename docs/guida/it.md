@@ -77,51 +77,14 @@ Dopo un aggiornamento chiudi e riapri l'app. Due volte, se compare ancora la ver
 
 **Per usare l'app** basta un browser recente: nessun account, nessun programma sul server. Opzioni e punto di ripresa restano sul dispositivo.
 
-**Per rigenerare i dati** (facoltativo):
-
-- Python 3 con `python-docx`, `lxml` e `Pillow`;
-- il DOCX originale del libretto, che non è nel repository.
-
 ## 🚀 Uso
 
-Nella schermata iniziale tocca *Inizia il Rosario*, poi *Avanti*; durante la decina ogni tocco conta un'*Ave*. *Calendario* apre qualsiasi giorno dal 2026 al 2060.
-
-Per provare l’app sul computer:
-
-```bash
-python3 -m http.server -d docs 8000
-```
-
-<http://localhost:8000/>
-
-Per estrarre di nuovo testi e immagini dal DOCX:
-
-```bash
-python3 strumenti/estrai.py path/to/Ad_Jesum_per_Mariam.docx
-```
-
-Per rigenerare il calendario:
-
-1. In GitHub, *Actions* → *Calendario liturgico* → *Run workflow*, scegliendo gli anni.
-2. `python3 strumenti/converti.py`
-3. Copia `calendario/*.json` in `docs/cal/`.
-
-L'app memorizza gli anni 2026–2060. Per un intervallo diverso vanno modificati anche `docs/sw.js` e `docs/app.js`.
-
-**Struttura del repository**
-
-| Percorso | Contenuto |
-| --- | --- |
-| `docs/` | L’app pubblicata (GitHub Pages) |
-| `calendario/` | Calendario generato, grezzo e JSON |
-| `strumenti/` | Estrazione dei testi e conversione del calendario |
-| `.github/workflows/` | Generazione del calendario, avviata a mano |
+Nella schermata iniziale tocca *Inizia il Rosario*, poi *Avanti*; durante la decina ogni tocco conta un'*Ave*. *Calendario* apre qualsiasi giorno dal 2026 al 2060. In fondo alla schermata iniziale c'è la versione dell'app, con un ✓ se è l'ultima; *Leggimi* apre questo testo.
 
 ## 📝 Note
 
 - Il calendario è quello universale, senza propri locali o domenicani. È stato controllato a campione, non confrontato riga per riga con un *Ordo* stampato. I nomi delle feste sono in latino.
 - Comprende la festa di Maria Regina, istituita nell'ottobre 1954.
-- Prima di ogni pubblicazione si lanciano `strumenti/guida.sh` (copia i README in `docs/guida/`, da cui l'app li legge nella pagina *Leggimi*) e `strumenti/stampa.sh` (aumenta la versione in `docs/versione.js`), altrimenti i telefoni tengono i file vecchi.
 - L'indice del libretto cartaceo non compare nell'app.
 
 ## 📚 Citazione

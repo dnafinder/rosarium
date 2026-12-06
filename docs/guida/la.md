@@ -77,51 +77,14 @@ Post renovationem applicationem claude et iterum aperi. Bis, si forma vetus adhu
 
 **Ad utendum** sufficit navigatrum recens: nulla inscriptio, nullum programma in ministro. Optiones et locus intermissionis in instrumento tuo manent.
 
-**Ad data denuo gignenda** (ad libitum):
-
-- Python 3 cum `python-docx`, `lxml` et `Pillow`;
-- documentum DOCX libelli, quod in hoc repositorio non inest.
-
 ## 🚀 Usus
 
-In prima pagina tange *Inizia il Rosario*, deinde *Avanti*; in decade quisque tactus unam *Ave* numerat. *Calendario* quemlibet diem ab anno 2026 usque ad 2060 aperit.
-
-Ad applicationem in computatro experiendam:
-
-```bash
-python3 -m http.server -d docs 8000
-```
-
-<http://localhost:8000/>
-
-Ad textus et imagines e documento DOCX denuo extrahendos:
-
-```bash
-python3 strumenti/estrai.py path/to/Ad_Jesum_per_Mariam.docx
-```
-
-Ad calendarium denuo gignendum:
-
-1. In GitHub, *Actions* → *Calendario liturgico* → *Run workflow*, annis electis.
-2. `python3 strumenti/converti.py`
-3. Transcribe `calendario/*.json` in `docs/cal/`.
-
-Applicatio annos 2026–2060 servat. Ad alios annos etiam `docs/sw.js` et `docs/app.js` mutanda sunt.
-
-**Dispositio repositorii**
-
-| Via | Quid contineat |
-| --- | --- |
-| `docs/` | Applicatio edita (GitHub Pages) |
-| `calendario/` | Calendarium genitum, rude et JSON |
-| `strumenti/` | Extractio textuum et conversio calendarii |
-| `.github/workflows/` | Generatio calendarii, manu incohanda |
+In prima pagina tange *Inizia il Rosario*, deinde *Avanti*; in decade quisque tactus unam *Ave* numerat. *Calendario* quemlibet diem ab anno 2026 usque ad 2060 aperit. In fine paginae primae versio applicationis ostenditur, cum ✓ si recentissima est; *Leggimi* hunc textum aperit.
 
 ## 📝 Adnotationes
 
 - Calendarium est universale, sine propriis locorum vel Ordinis Prædicatorum. Hic illic probatum est, non autem versum pro versu cum *Ordine* typis impresso collatum.
 - Festum B. Mariæ Virginis Reginæ continet, mense Octobri anni 1954 institutum.
-- Ante qualibet editionem `strumenti/guida.sh` (README in `docs/guida/` transcribit, unde applicatio ea in pagina *Leggimi* legit) et `strumenti/stampa.sh` (versionem in `docs/versione.js` auget) exsequenda sunt, alioquin telephona documenta vetera retinent.
 - Index libelli impressi in applicatione non apparet.
 
 ## 📚 Quomodo citetur

@@ -77,51 +77,14 @@ Nach einer Aktualisierung die App schließen und neu öffnen. Zweimal, falls noc
 
 **Zur Benutzung** genügt ein aktueller Browser: kein Konto, kein Programmcode auf dem Server. Einstellungen und Lesezeichen bleiben auf dem Gerät.
 
-**Zum Neuerzeugen der Daten** (optional):
-
-- Python 3 mit `python-docx`, `lxml` und `Pillow`;
-- die ursprüngliche DOCX-Datei des Büchleins, die nicht in diesem Repository liegt.
-
 ## 🚀 Benutzung
 
-Auf dem Startbildschirm *Inizia il Rosario* antippen, dann *Avanti*; im Gesätz zählt jedes Antippen ein *Ave*. *Calendario* öffnet jeden Tag von 2026 bis 2060.
-
-App lokal ausprobieren:
-
-```bash
-python3 -m http.server -d docs 8000
-```
-
-<http://localhost:8000/>
-
-Texte und Bilder erneut aus der DOCX-Datei gewinnen:
-
-```bash
-python3 strumenti/estrai.py path/to/Ad_Jesum_per_Mariam.docx
-```
-
-Kalender neu erzeugen:
-
-1. In GitHub *Actions* → *Calendario liturgico* → *Run workflow* wählen und die Jahre angeben.
-2. `python3 strumenti/converti.py`
-3. `calendario/*.json` nach `docs/cal/` kopieren.
-
-Die App speichert die Jahre 2026–2060 zwischen. Für einen anderen Zeitraum müssen auch `docs/sw.js` und `docs/app.js` angepasst werden.
-
-**Aufbau des Repositorys**
-
-| Pfad | Inhalt |
-| --- | --- |
-| `docs/` | Die veröffentlichte App (GitHub Pages) |
-| `calendario/` | Erzeugter Kalender, Rohdaten und JSON |
-| `strumenti/` | Textgewinnung und Kalenderumwandlung |
-| `.github/workflows/` | Kalendererzeugung, von Hand gestartet |
+Auf dem Startbildschirm *Inizia il Rosario* antippen, dann *Avanti*; im Gesätz zählt jedes Antippen ein *Ave*. *Calendario* öffnet jeden Tag von 2026 bis 2060. Am Ende des Startbildschirms steht die Version der App, mit einem ✓, wenn es die neueste ist; *Lies mich* öffnet diesen Text.
 
 ## 📝 Hinweise
 
 - Es handelt sich um den allgemeinen Kalender, ohne örtliche oder dominikanische Eigenfeiern. Er wurde stichprobenweise geprüft, nicht Zeile für Zeile mit einem gedruckten *Ordo* verglichen. Die Festnamen sind lateinisch.
 - Er enthält das im Oktober 1954 eingeführte Fest Maria Königin.
-- Vor jeder Veröffentlichung werden `strumenti/guida.sh` (kopiert die READMEs nach `docs/guida/`, wo die App sie für die Seite *Lies mich* liest) und `strumenti/stampa.sh` (erhöht die Version in `docs/versione.js`) ausgeführt, sonst behalten die Telefone die alten Dateien.
 - Das Inhaltsverzeichnis der Druckausgabe erscheint in der App nicht.
 
 ## 📚 Zitierweise
