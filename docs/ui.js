@@ -96,7 +96,18 @@ window.UI = { en: {
 "viola": "violet",
 "verde": "green",
 "nero": "black",
-"rosaceo": "rose"
+"rosaceo": "rose",
+"anno": "year",
+"anni": "years",
+"giorno": "day",
+"giorni": "days",
+"e": "and",
+"plenaria": "plenary",
+"plenarie": "plenaries",
+"Indulgenze lucrate": "Indulgences gained",
+"Azzera il contatore": "Reset the counter",
+"Tocca ancora per azzerare": "Tap again to reset",
+"Nota indulgenze": "The count follows the 1952 Enchiridion Indulgentiarum, as in the booklet, and uses only the basic grant of each prayer. A plenary indulgence is counted once a month, on the usual conditions: sacramental confession, Holy Communion and prayer for the intentions of the Supreme Pontiff. The counter trusts you: it counts the sections you went through to the end."
 },
 fr: {
 "Magnificat e litanie": "Magnificat et litanies",
@@ -195,7 +206,18 @@ fr: {
 "viola": "violet",
 "verde": "vert",
 "nero": "noir",
-"rosaceo": "rose"
+"rosaceo": "rose",
+"anno": "an",
+"anni": "ans",
+"giorno": "jour",
+"giorni": "jours",
+"e": "et",
+"plenaria": "plénière",
+"plenarie": "plénières",
+"Indulgenze lucrate": "Indulgences gagnées",
+"Azzera il contatore": "Remettre le compteur à zéro",
+"Tocca ancora per azzerare": "Touchez encore pour remettre à zéro",
+"Nota indulgenze": "Le calcul suit l’Enchiridion Indulgentiarum de 1952, comme dans le livret, et ne retient que la concession de base de chaque prière. Une indulgence plénière est comptée une fois par mois, aux conditions habituelles : confession sacramentelle, sainte Communion et prière aux intentions du Souverain Pontife. Le compteur vous fait confiance : il compte les sections parcourues jusqu’au bout."
 },
 es: {
 "Magnificat e litanie": "Magnificat y letanías",
@@ -294,7 +316,18 @@ es: {
 "viola": "violeta",
 "verde": "verde",
 "nero": "negro",
-"rosaceo": "rosa"
+"rosaceo": "rosa",
+"anno": "año",
+"anni": "años",
+"giorno": "día",
+"giorni": "días",
+"e": "y",
+"plenaria": "plenaria",
+"plenarie": "plenarias",
+"Indulgenze lucrate": "Indulgencias ganadas",
+"Azzera il contatore": "Poner el contador a cero",
+"Tocca ancora per azzerare": "Toca otra vez para poner a cero",
+"Nota indulgenze": "El cómputo sigue el Enchiridion Indulgentiarum de 1952, como en el librito, y solo toma la concesión base de cada oración. La indulgencia plenaria se cuenta una vez al mes, en las condiciones habituales: confesión sacramental, santa Comunión y oración por las intenciones del Sumo Pontífice. El contador se fía de ti: cuenta las secciones que has recorrido hasta el final."
 },
 de: {
 "Magnificat e litanie": "Magnificat und Litaneien",
@@ -393,6 +426,17 @@ de: {
 "viola": "violett",
 "verde": "grün",
 "nero": "schwarz",
-"rosaceo": "rosa"
+"rosaceo": "rosa",
+"anno": "Jahr",
+"anni": "Jahre",
+"giorno": "Tag",
+"giorni": "Tage",
+"e": "und",
+"plenaria": "Plenarablass",
+"plenarie": "Plenarablässe",
+"Indulgenze lucrate": "Gewonnene Ablässe",
+"Azzera il contatore": "Zähler zurücksetzen",
+"Tocca ancora per azzerare": "Nochmals tippen zum Zurücksetzen",
+"Nota indulgenze": "Die Zählung folgt dem Enchiridion Indulgentiarum von 1952, wie im Büchlein, und nimmt nur die Grundgewährung jedes Gebets. Ein vollkommener Ablass wird einmal im Monat gezählt, unter den üblichen Bedingungen: sakramentale Beichte, heilige Kommunion und Gebet in den Anliegen des Papstes. Der Zähler vertraut dir: er zählt die Abschnitte, die du bis zum Ende durchgegangen bist."
 }
 };

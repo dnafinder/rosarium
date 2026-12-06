@@ -51,6 +51,40 @@ const blocco = v => {
 };
 const blocchi = l => l.map(blocco).join('');
 
+// ---------- indulgenze: lette dalle righe «Indulgenza: …» del libretto (Enchiridion 1952), solo la misura base ----------
+const indulgenza = v => {
+  const [i, da, a] = [].concat(v), b = BLOCKS[i];
+  if (!b) return null;
+  const x = (b.p ? [...b.p.matchAll(/<span class="[^"]*teal[^"]*">(.*?)<\/span>/g)].map(m => m[1]).join(' ') : b.t.slice(da, a).map(r => r[1] || '').join(' '))
+    .replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+  if (!/indulgenza/i.test(x)) return null;
+  const m = x.match(/(\d+)\s*(giorni|anni)/i);
+  return { gg: m ? +m[1] * (/anni/i.test(m[2]) ? 365 : 1) : 0, pl: /plenaria/i.test(x) };
+};
+const indulgenzeDi = l => l.reduce((r, v) => { const x = indulgenza(v); if (x) { r.gg += x.gg; r.pl ||= x.pl; } return r; }, { gg: 0, pl: false });
+const durata = gg => {
+  const A = Math.floor(gg / 365), G = gg % 365, v = [];
+  if (A) v.push(`${A} ${t(A === 1 ? 'anno' : 'anni')}`);
+  if (G || !A) v.push(`${G} ${t(G === 1 ? 'giorno' : 'giorni')}`);
+  return v.join(` ${t('e')} `);
+};
+const conta = (l, data) => {
+  const x = indulgenzeDi(l);
+  if (!x.gg && !x.pl) return '';
+  const c = leggi('indulgenze', { gg: 0, mesi: [] }), mese = data.slice(0, 7);
+  c.gg += x.gg;
+  const nuova = x.pl && !c.mesi.includes(mese);
+  if (nuova) c.mesi.push(mese);
+  salva('indulgenze', c);
+  return [x.gg ? `+${durata(x.gg)}` : '', nuova ? `+1 ${t('plenaria')}` : ''].filter(Boolean).join(' · ');
+};
+function avviso(m) {
+  if (!m) return;
+  let e = document.getElementById('avviso');
+  if (!e) { e = document.createElement('div'); e.id = 'avviso'; document.body.append(e); }
+  e.textContent = m; e.classList.add('su'); clearTimeout(avviso.t); avviso.t = setTimeout(() => e.classList.remove('su'), 2600);
+}
+
 const chiave = d => `${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 const iso = d => `${d.getFullYear()}-${chiave(d)}`;
 const oggi = () => { const n = new Date(); return Lit.D(n.getFullYear(), n.getMonth() + 1, n.getDate()); };
@@ -130,6 +164,29 @@ function tinta(voce) {
 
 function testata(titolo, p = '') { $('#titolo').textContent = t(titolo); $('#passo').textContent = p; piede.hidden = true; piede.innerHTML = ''; document.body.style.paddingBottom = ''; }
 
+function indulgenzeHome() {
+  const c = leggi('indulgenze', { gg: 0, mesi: [] });
+  if (!c.gg && !c.mesi.length) return '';
+  const pl = c.mesi.length ? ` · ${c.mesi.length} ${t(c.mesi.length === 1 ? 'plenaria' : 'plenarie')}` : '';
+  return `<p class="indul"><a href="#indulgenze" title="${t('Indulgenze lucrate')}">✠ ${durata(c.gg)}${pl}</a></p>`;
+}
+
+const NOTA_INDUL = 'Il computo segue l’Enchiridion Indulgentiarum del 1952, come nel libretto, e prende solo la concessione base di ogni preghiera. L’indulgenza plenaria è contata una volta al mese, alle condizioni consuete: confessione sacramentale, santa Comunione e preghiera secondo le intenzioni del Sommo Pontefice. Il contatore si fida di te: conta le sezioni che hai percorso fino in fondo.';
+function indulgenze() {
+  testata('Indulgenze lucrate');
+  const c = leggi('indulgenze', { gg: 0, mesi: [] });
+  main.innerHTML = `<div class="indulg"><p class="cifra">${durata(c.gg)}</p>
+    <p class="cifra">${c.mesi.length} ${t(c.mesi.length === 1 ? 'plenaria' : 'plenarie')}</p>
+    <p class="nota">${volgare() === 'it' ? NOTA_INDUL : t('Nota indulgenze')}</p>
+    <p><button id="azzera">${t('Azzera il contatore')}</button></p>
+    <p><a href="#">‹ ${t('Indietro')}</a></p></div>`;
+  $('#azzera').onclick = e => {
+    const b = e.currentTarget;
+    if (!b.dataset.sicuro) { b.dataset.sicuro = '1'; b.textContent = t('Tocca ancora per azzerare'); setTimeout(() => { delete b.dataset.sicuro; b.textContent = t('Azzera il contatore'); }, 3000); return; }
+    salva('indulgenze', { gg: 0, mesi: [] }); indulgenze();
+  };
+}
+
 async function inizio() {
   testata('Rosarium'); document.body.style.paddingBottom = '0';
   const d = oggi(), v = await voceDi(d), tipo = Lit.misteri(d), a = Lit.antifona(d), r = leggi('ripresa', null);
@@ -145,20 +202,21 @@ async function inizio() {
   <a class="grande" id="inizia" href="#recita/${iso(d)}/${tipo}/0">${t(r && r.data === iso(d) ? 'Ricomincia da capo' : 'Inizia il Rosario')}</a>
   <p class="altri">${t('Altri misteri')}: ${Object.keys(MISTERI).filter(k => k !== tipo).map(k => `<a href="#recita/${iso(d)}/${k}/0">${t(k)}</a>`).join(' · ')}</p>
   <nav><a href="#libretto">${t('Libretto')}</a><a href="#calendario">${t('Calendario')}</a><a href="#opzioni">${t('Opzioni')}</a></nav>
+  ${indulgenzeHome()}
   <p class="scelta-lingua"><label>🌐 <select id="lingua-home" aria-label="Language">${LINGUE.map(l => `<option value="${l[0]}" ${l[0] === volgare() ? 'selected' : ''}>${l[1]}</option>`).join('')}</select></label></p>
   <p class="admdg">Ad majórem Dei glóriam</p></div>`;
   $('#lingua-home').onchange = e => { OPZ.volgare = e.target.value; salva('opzioni', OPZ); applica(); inizio(); };
   $('#inizia').onclick = () => { try { localStorage.removeItem('ripresa'); } catch {} grano = 0; ultimo = ''; };
 }
 
-let grano = 0, ultimo = '';
+let grano = 0, ultimo = '', contate = [];
 async function recita(data, tipo, i) {
   const d = daIso(data), voce = await voceDi(d), seq = sequenza(d, tipo, voce);
   tinta(voce);
   i = Math.max(0, Math.min(+i, seq.length - 1));
   const p = seq[i], id = `${data}/${tipo}/${i}`;
-  if (id !== ultimo) { const r = leggi('ripresa', {}); grano = (r.data === data && r.tipo === tipo && r.i === i) ? r.grano || 0 : 0; ultimo = id; }
-  const ricorda = () => salva('ripresa', { data, tipo, i, grano });
+  if (id !== ultimo) { const r = leggi('ripresa', {}); grano = (r.data === data && r.tipo === tipo && r.i === i) ? r.grano || 0 : 0; ultimo = id; contate = (r.data === data && r.tipo === tipo && r.ind) || []; }
+  const ricorda = () => salva('ripresa', { data, tipo, i, grano, ind: contate });
   testata(p.titolo, `${i + 1}/${seq.length}`);
   main.innerHTML = blocchi(p.l);
   window.scrollTo(0, 0); ricorda(); acceso(true);
@@ -190,6 +248,7 @@ async function recita(data, tipo, i) {
   };
   $('#avanti').onclick = () => {
     if (p.grani && grano < p.grani) { grano++; ricorda(); disegna(); return; }
+    if (!contate.includes(i)) { contate = [...contate, i]; ricorda(); avviso(conta(p.l, data)); }
     if (i === seq.length - 1) { try { localStorage.removeItem('ripresa'); } catch {} location.hash = ''; } else vai(i + 1);
   };
   disegna();
@@ -254,7 +313,7 @@ function rotta() {
   const [v, ...a] = location.hash.slice(1).split('/');
   if (v !== 'recita') acceso(false);
   if (v && v !== 'recita') voceDi(oggi()).then(tinta);
-  ({ recita, libretto, calendario, opzioni }[v] || inizio)(...a);
+  ({ recita, libretto, calendario, opzioni, indulgenze }[v] || inizio)(...a);
 }
 $('#home').onclick = () => location.hash = '';
 addEventListener('hashchange', rotta);
