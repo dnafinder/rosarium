@@ -203,8 +203,8 @@ function sequenza(d, tipo, voce) {
     agg('Tre Salve Regina', [397, 398, 399], { grani: 3, etichetta: 'Salve Regina' }); });
   opz('anima', () => { G('Anima Christi e cinque Piaghe'); agg('Anima Christi', [400, ...range(402, 408)]); agg('Le cinque Piaghe', range(410, 438)); agg('Cinque Gloria al Padre', [439, 440, 441], { grani: 5, etichetta: 'Gloria' }); });
   opz('papa', () => { G('Per il Sommo Pontefice'); agg('Per il Sommo Pontefice', range(443, 450)); });
-  opz('eucaristia', () => { G('Pange lingua e Lodi divine'); agg('Pange lingua', [451, ...range(454, 459)]); agg('Lodi Divine', [460].concat(range(462, 469), DOPO[469])); });
-  G('Segno della Croce'); agg('Segno della Croce', [470, 471]);
+  opz('eucaristia', () => { G('Pange lingua e Lodi divine'); agg('Pange lingua', [451, ...range(454, 459)]); agg('Lodi Divine', [460].concat(range(462, 468))); });
+  G('Segno della Croce'); agg('Segno della Croce', [469, ...DOPO[469], 470, 471]);   // Cristo Re e Christus vincit chiudono la recita anche se si saltano le Lodi
   return s;
 }
 
