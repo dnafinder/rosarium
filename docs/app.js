@@ -50,7 +50,12 @@ const conClausola = (h, c) => {
 const blocco = v => {
   const [i, da, a, mis] = [].concat(v), b = BLOCKS[i];
   if (!b || INDICE_CARTA.includes(i)) return '';
-  if (b.p) return `<div class="par">${testo(i, b.p)}</div>`;
+  if (b.p) {
+    const x = testo(i, b.p), o = x.match(/^<p class="c"><span class="b red h">Orémus\s*<\/span><span class="i teal h">(.*?)<\/span><\/p>$/);
+    // «Orémus   Preghiamo» è scritto su un rigo solo: lo apro come un titolo, maiuscolo e centrato sulla sua colonna
+    if (o) return `<div class="tab"><div class="riga"><div class="la" lang="la"><p class="c"><span class="b red h">ORÉMUS</span></p></div><div class="it" lang="${trad()?.[i] ? volgare() : 'it'}"><p class="c"><span class="b teal h">${o[1].toLocaleUpperCase(luogo())}</span></p></div></div></div>`;
+    return `<div class="par">${x}</div>`;
+  }
   return `<div class="tab">${b.t.slice(da, a).map((r, k) => {
     if (r.length < 2) return `<div class="par">${r[0] || ''}</div>`;   // riga a cella unica (le indulgenze sotto San Giuseppe e Regina cæli): a tutta larghezza, non nella metà sinistra
     const chiave = `${i}.${(da || 0) + k}`, lingua = trad()?.[chiave] ? volgare() : 'it';

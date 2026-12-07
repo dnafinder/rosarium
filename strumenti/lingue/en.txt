@@ -942,7 +942,8 @@ Who livest and reignest world without end. Amen.
 @366.2 | DO
 V. Eternal rest grant unto them, O Lord.
 R. And let perpetual light shine upon them.
-V. May they rest in peace. R. Amen.
+V. May they rest in peace.
+R. Amen.
 @370 | T
 Sunday
 @371.1 | T

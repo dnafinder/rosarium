@@ -938,7 +938,8 @@ Der du lebst und herrschest in alle Ewigkeit. Amen.
 @366.2 | DO
 V. Herr, gib ihnen die ewige Ruhe.
 R. Und das ewige Licht leuchte ihnen.
-V. Lass sie ruhen in Frieden. R. Amen.
+V. Lass sie ruhen in Frieden.
+R. Amen.
 @370 | T
 Sonntag
 @371.1 | T
