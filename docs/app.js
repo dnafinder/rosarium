@@ -48,8 +48,8 @@ const conClausola = (h, c) => {
   return c && x ? `${h.slice(0, x.index)}, ${c}</span></p><p class=""><span class="h">${h.slice(x.index + 2)}` : h;
 };
 // titoli su un rigo solo da aprire in due colonne; il valore sono i blocchi (latino, volgare) con l'indulgenza da mettere sotto, che poi non si disegnano da soli
-const TITOLI_DUE = { 394: [395, 396], 398: [] };
-const UNITE = [395, 396];
+const TITOLI_DUE = { 394: [395, 396], 398: [], 440: [441] };
+const UNITE = [395, 396, 441];
 const blocco = v => {
   const [i, da, a, mis] = [].concat(v), b = BLOCKS[i];
   if (!b || INDICE_CARTA.includes(i)) return '';
@@ -58,8 +58,12 @@ const blocco = v => {
     const x = testo(i, b.p), o = x.match(/^<p class="c"><span class="[^"]*red[^"]*">(.*?)<\/span><span class="[^"]*teal[^"]*">(.*?)<\/span><\/p>$/);
     // titolo scritto su un rigo solo, latino e volgare insieme («Orémus   Preghiamo»): lo apro come un titolo a due colonne, maiuscolo e centrato su ciascuna
     if (o && (/^Orémus\s*$/.test(o[1]) || i in TITOLI_DUE)) {
-      const su = h => h.replace(/[\s·]+$/, '').toLocaleUpperCase(luogo()), sotto = TITOLI_DUE[i] || [];
-      const [lv, vv] = sotto.map(n => BLOCKS[n] ? testo(n, BLOCKS[n].p) : '');
+      const su = h => h.replace(/^\s+|[\s·]+$/g, '').toLocaleUpperCase(luogo()), sotto = TITOLI_DUE[i] || [];
+      let [lv, vv] = sotto.map(n => BLOCKS[n] ? testo(n, BLOCKS[n].p) : '');
+      // indulgenza scritta in un solo paragrafo con le due lingue («indulgéntia 3 annórum   indulgenza 3 anni»): una metà per colonna
+      const y = sotto.length === 1 && lv.match(/^<p class="[^"]*"><span class="[^"]*red[^"]*">(.*?)<\/span><span class="[^"]*teal[^"]*">(.*?)<\/span><\/p>$/);
+      if (y) { const ini = h => { h = h.trim(); return h.charAt(0).toLocaleUpperCase(luogo()) + h.slice(1); }; lv = `<p class="c"><span class="i red">${ini(y[1])}</span></p>`; vv = `<p class="c"><span class="i teal">${ini(y[2])}</span></p>`; }
+      else if (sotto.length === 1) lv = vv = '';
       return `<div class="tab"><div class="riga"><div class="la" lang="la"><p class="c"><span class="b red h">${su(o[1])}</span></p>${lv || ''}</div><div class="it" lang="${trad()?.[i] ? volgare() : 'it'}"><p class="c"><span class="b teal h">${su(o[2])}</span></p>${vv || ''}</div></div></div>`;
     }
     return `<div class="par">${x}</div>`;
@@ -196,7 +200,7 @@ function sequenza(d, tipo, voce) {
   opz('purgatorio', () => { G('Per le anime del Purgatorio'); agg('Per le anime del Purgatorio', range(357, 369).concat(SUFFRAGI[d.getDay()]));
     agg('Cinque Pater e Ave', [393, 394, 395, 396], { grani: 5, etichetta: 'Pater e Ave' });
     agg('Tre Salve Regina', [397, 398, 399], { grani: 3, etichetta: 'Salve Regina' }); });
-  opz('anima', () => { G('Anima Christi e cinque Piaghe'); agg('Anima Christi', [400, ...range(402, 408)]); agg('Le cinque Piaghe', range(410, 441)); });
+  opz('anima', () => { G('Anima Christi e cinque Piaghe'); agg('Anima Christi', [400, ...range(402, 408)]); agg('Le cinque Piaghe', range(410, 438)); agg('Cinque Gloria al Padre', [439, 440, 441], { grani: 5, etichetta: 'Gloria' }); });
   opz('papa', () => { G('Per il Sommo Pontefice'); agg('Per il Sommo Pontefice', range(443, 450)); });
   opz('eucaristia', () => { G('Pange lingua e Lodi divine'); agg('Pange lingua', [451, ...range(454, 459)]); agg('Lodi Divine', [460].concat(range(462, 469), DOPO[469])); });
   G('Segno della Croce'); agg('Segno della Croce', [470, 471]);
