@@ -52,6 +52,7 @@ const blocco = v => {
   if (!b || INDICE_CARTA.includes(i)) return '';
   if (b.p) return `<div class="par">${testo(i, b.p)}</div>`;
   return `<div class="tab">${b.t.slice(da, a).map((r, k) => {
+    if (r.length < 2) return `<div class="par">${r[0] || ''}</div>`;   // riga a cella unica (le indulgenze sotto San Giuseppe e Regina cæli): a tutta larghezza, non nella metà sinistra
     const chiave = `${i}.${(da || 0) + k}`, lingua = trad()?.[chiave] ? volgare() : 'it';
     const cl = mis !== undefined && (da || 0) + k === 1 ? CLAUSOLE[mis] : null;
     return `<div class="riga"><div class="la" lang="la">${conClausola(r[0] || '', cl?.la)}</div><div class="it" lang="${lingua}">${conClausola(testo(chiave, r[1] || ''), cl?.[lingua])}</div></div>`;
@@ -159,7 +160,7 @@ function sequenza(d, tipo, voce) {
   agg('Credo', [73, 74, 75, 77], { corona: 0 }); agg('Padre Nostro', [78, 79], { corona: 1 });
   agg('Atto di fede', [81], { corona: 2 }); agg('Atto di speranza', [[83, 0, 2]], { corona: 3 });
   agg('Atto di carità', [[83, 2, 4]], { corona: 4 }); agg('Gloria', [84, 85], { corona: 5 });
-  agg('Ricordati', [87, 88, 89], { corona: 6 }); agg('Preghiera di San Bernardo', [90, ...range(91, 111)], { corona: 6 });
+  agg('Ricordati', [87, 88, 89], { corona: 6 }); agg('Preghiera di San Bernardo', [90, ...range(91, 112)], { corona: 6 });
   const m = MISTERI[tipo];
   m.v.forEach((v, n) => {
     const et = volgare() === 'it' ? `${n + 1}ª decina` : `${t('Decina')} ${n + 1}`;
