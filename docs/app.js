@@ -41,13 +41,20 @@ const CAPITOLI = [['Frontespizio', 0], ['Preparazione spirituale', 10], ['Preghi
 const INDICE_CARTA = range(473, 495);   // indice con i numeri di pagina: non serve nell'app
 
 // un numero indica il blocco intero; [blocco, da, a] solo alcune righe di una tabella
+// nell'Ave Maria della recita, dopo «Jesus» entra la clausola del mistero e «Sancta María…» va a capo
+const conClausola = (h, c) => {
+  const f = [...h.matchAll(/\. (?=[^<]+<\/span>)/g)];   // il confine è il penultimo punto: prima di «Sancta María…», che finisce con «Amen.»
+  const x = f[f.length - 2];
+  return c && x ? `${h.slice(0, x.index)}, ${c}</span></p><p class=""><span class="h">${h.slice(x.index + 2)}` : h;
+};
 const blocco = v => {
-  const [i, da, a] = [].concat(v), b = BLOCKS[i];
+  const [i, da, a, mis] = [].concat(v), b = BLOCKS[i];
   if (!b || INDICE_CARTA.includes(i)) return '';
   if (b.p) return `<div class="par">${testo(i, b.p)}</div>`;
   return `<div class="tab">${b.t.slice(da, a).map((r, k) => {
     const chiave = `${i}.${(da || 0) + k}`, lingua = trad()?.[chiave] ? volgare() : 'it';
-    return `<div class="riga"><div class="la" lang="la">${r[0] || ''}</div><div class="it" lang="${lingua}">${testo(chiave, r[1] || '')}</div></div>`;
+    const cl = mis !== undefined && (da || 0) + k === 1 ? CLAUSOLE[mis] : null;
+    return `<div class="riga"><div class="la" lang="la">${conClausola(r[0] || '', cl?.la)}</div><div class="it" lang="${lingua}">${conClausola(testo(chiave, r[1] || ''), cl?.[lingua])}</div></div>`;
   }).join('')}</div>`;
 };
 const blocchi = l => l.map(blocco).join('');
@@ -159,7 +166,7 @@ function sequenza(d, tipo, voce) {
     const pater = Corona.pater(n), ave = Corona.decina(n), gloria = ave + 10;
     agg(`${et} · ${t('Mistero')}`, (n ? [] : m.testa).concat(v), { corona: pater });
     agg(`${et} · ${t('Padre Nostro')}`, [116], { corona: pater });
-    agg(`${et} · ${t('Ave Maria')}`, [118], { grani: 10, corona: ave });
+    agg(`${et} · ${t('Ave Maria')}`, [[118, 0, 2, m.v[n]]], { grani: 10, corona: ave });
     agg(`${et} · ${t('Gloria')}`, [120, 122], { corona: gloria });
     agg(`${et} · ${t('Riparazione e giaculatorie')}`, range(124, 152), { corona: gloria });
   });
@@ -308,7 +315,7 @@ async function recita(data, tipo, i) {
     if (p.grani && grano > 0) { grano--; ricorda(); disegna(); } else if (i) vai(i - 1); else location.hash = '';
   };
   $('#avanti').onclick = () => {
-    if (p.grani && grano < p.grani) { grano++; ricorda(); disegna(); return; }
+    if (p.grani && grano < p.grani) { grano++; ricorda(); disegna(); if (grano < p.grani) return; }   // la decima Ave passa subito al Gloria
     // ogni preghiera recitata (passata con Avanti) porta le sue indulgenze, anche se poi non finisci il Rosario; quelle del Rosario in quanto tale solo a Rosario finito
     if (!contate.includes(i)) { contate = [...contate, i]; guadagno = somma(guadagno, conta(p.l.filter(v => !èRosario(v, data)), data)); ricorda(); }
     if (i === seq.length - 1) {
