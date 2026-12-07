@@ -49,7 +49,8 @@ const conClausola = (h, c) => {
 };
 // titoli su un rigo solo da aprire in due colonne; il valore sono i blocchi (latino, volgare) con l'indulgenza da mettere sotto, che poi non si disegnano da soli
 const TITOLI_DUE = { 394: [395, 396], 398: [], 440: [441] };
-const UNITE = [395, 396, 441];
+const RUBRICHE_DUE = { 447: [449, 450] };   // come TITOLI_DUE, ma in corsivo e senza maiuscolo: è una rubrica, non un titolo
+const UNITE = [395, 396, 441, 449, 450];
 const blocco = v => {
   const [i, da, a, mis] = [].concat(v), b = BLOCKS[i];
   if (!b || INDICE_CARTA.includes(i)) return '';
@@ -57,14 +58,14 @@ const blocco = v => {
   if (b.p) {
     const x = testo(i, b.p), o = x.match(/^<p class="c"><span class="[^"]*red[^"]*">(.*?)<\/span><span class="[^"]*teal[^"]*">(.*?)<\/span><\/p>$/);
     // titolo scritto su un rigo solo, latino e volgare insieme («Orémus   Preghiamo»): lo apro come un titolo a due colonne, maiuscolo e centrato su ciascuna
-    if (o && (/^Orémus\s*$/.test(o[1]) || i in TITOLI_DUE)) {
-      const su = h => h.replace(/^\s+|[\s·]+$/g, '').toLocaleUpperCase(luogo()), sotto = TITOLI_DUE[i] || [];
+    if (o && (/^Orémus\s*$/.test(o[1]) || i in TITOLI_DUE || i in RUBRICHE_DUE)) {
+      const su = h => h.replace(/^\s+|[\s·]+$/g, '').toLocaleUpperCase(luogo()), sotto = TITOLI_DUE[i] || RUBRICHE_DUE[i] || [], tit = (c, h) => i in RUBRICHE_DUE ? `<p class="c"><span class="i ${c} h">${h.replace(/^\s+|[\s·]+$/g, '')}</span></p>` : `<p class="c"><span class="b ${c} h">${su(h)}</span></p>`;
       let [lv, vv] = sotto.map(n => BLOCKS[n] ? testo(n, BLOCKS[n].p) : '');
       // indulgenza scritta in un solo paragrafo con le due lingue («indulgéntia 3 annórum   indulgenza 3 anni»): una metà per colonna
       const y = sotto.length === 1 && lv.match(/^<p class="[^"]*"><span class="[^"]*red[^"]*">(.*?)<\/span><span class="[^"]*teal[^"]*">(.*?)<\/span><\/p>$/);
       if (y) { const ini = h => { h = h.trim(); return h.charAt(0).toLocaleUpperCase(luogo()) + h.slice(1); }; lv = `<p class="c"><span class="i red">${ini(y[1])}</span></p>`; vv = `<p class="c"><span class="i teal">${ini(y[2])}</span></p>`; }
       else if (sotto.length === 1) lv = vv = '';
-      return `<div class="tab"><div class="riga"><div class="la" lang="la"><p class="c"><span class="b red h">${su(o[1])}</span></p>${lv || ''}</div><div class="it" lang="${trad()?.[i] ? volgare() : 'it'}"><p class="c"><span class="b teal h">${su(o[2])}</span></p>${vv || ''}</div></div></div>`;
+      return `<div class="tab"><div class="riga"><div class="la" lang="la">${tit('red', o[1])}${lv || ''}</div><div class="it" lang="${trad()?.[i] ? volgare() : 'it'}">${tit('teal', o[2])}${vv || ''}</div></div></div>`;
     }
     return `<div class="par">${x}</div>`;
   }
