@@ -68,8 +68,15 @@ Rosarium è n’app d’ ’a rete ca se pò mettere ’ncopp’ ô telefono e t
 
 ## 📲 Comme se mette ’ncopp’ ô telefono
 
-1. Arape <https://dnafinder.github.io/rosarium/> ’ncopp’ ô telefono.
-2. Dint’ ô menù d’ ’o navigatore sciglie *Aggiungi a schermata Home* o *Installa app*.
+Rosarium è na web app: nun se scarreca da nu store, s’arape dint’ ô navigatore e da llà se mette ’ncopp’ ô telefono. Doppo resta n’icona ’ncopp’ â schermata Home e s’ausa comm’a quarsiasi app, pure senza rete.
+
+**Arape ’o link dint’ a nu navigatore overo.** Si ll’indirizzo te rrive da nu social o da n’app ’e messaggi, spisso s’arape dint’ ô navigatore ’nterno ’e chell’app, ca nun te fa mettere niente. Tocca ’e tre puntini o ll’icona ’e cundivisione e sciglie *Apri nel browser* (o *Apri con Chrome*, *Apri in Safari*). Pure ca cupie ll’indirizzo e ’o ncuolle dint’ a Chrome o Safari: <https://dnafinder.github.io/rosarium/>
+
+1. **Android (Chrome).** Menù (⋮) → *Installa app* (’ncopp’ a certi telefoni *Aggiungi a schermata Home*) → cunferma.
+2. **iPhone e iPad (Safari).** Tasto Cundivide → *Aggiungi alla schermata Home* → *Aggiungi*.
+3. **Computer.** Dint’ a Chrome o Edge, ll’icona d’ ’a nstallazione dint’ â barra ’e ll’indirizzo, o menù → *Installa Rosarium*.
+
+’A primma vota serve ’a connessione, pecché l’app se scarreca ’e testi e ll’immagini. Si ’a voce pe nstallà nun esce, probabbile ca staje ancora dint’ a nu navigatore ’nterno: arape n’ata vota ll’indirizzo da Chrome o da Safari.
 
 Cu ’a connessione l’app piglia sempe ’e file cchiù nuove; senza rete usa l’urdema copia salvata. Si vide ancora na versione vecchia, chiude e arape n’ata vota l’app.
 

@@ -68,8 +68,15 @@ Verba quibus applicatio regitur Italica, Anglica, Gallica, Hispanica vel Germani
 
 ## 📲 Institutio
 
-1. Aperi <https://dnafinder.github.io/rosarium/> in telephono.
-2. In indice navigatri elige *Aggiungi a schermata Home* vel *Installa app*.
+Rosarium est applicatio interretialis: non ex taberna deponitur, sed in navigatro aperitur et inde in telephono instituitur. Deinde ut signum in prima tabula manet et ut quælibet applicatio adhibetur, etiam sine nexu.
+
+**Nexum in vero navigatro aperi.** Si inscriptio per rete sociale vel per nuntios advenit, sæpe in navigatro interno illius applicationis aperitur, quod nihil instituere potest. Tange tria puncta vel signum communicandi et elige *Aperi in navigatro* (vel *Aperi cum Chrome*, *Aperi in Safari*). Vel inscriptionem exscribe et in Chrome aut Safari insere: <https://dnafinder.github.io/rosarium/>
+
+1. **Android (Chrome).** Index (⋮) → *Installa app* (in quibusdam telephonis *Aggiungi a schermata Home*) → confirma.
+2. **iPhone et iPad (Safari).** Tessera communicandi → *Aggiungi alla schermata Home* → *Aggiungi*.
+3. **Computatrum.** In Chrome vel Edge, signum institutionis in linea inscriptionis, aut index → *Installa Rosarium*.
+
+Prima vice nexus necessarius est, quia applicatio textus et imagines deponit. Si optio institutionis non apparet, probabiliter adhuc in navigatro interno es: inscriptionem in Chrome vel Safari iterum aperi.
 
 Cum nexu applicatio documenta recentissima semper sumit; sine nexu ultimo exemplari servato utitur. Si forma vetus adhuc apparet, applicationem claude et iterum aperi.
 

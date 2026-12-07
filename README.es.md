@@ -68,8 +68,15 @@ La interfaz está en italiano, inglés, francés, español o alemán. La aplicac
 
 ## 📲 Instalación
 
-1. Abra <https://dnafinder.github.io/rosarium/> en el teléfono.
-2. En el menú del navegador elija *Añadir a pantalla de inicio* o *Instalar aplicación*.
+Rosarium es una aplicación web: no se descarga de una tienda, se abre en el navegador y desde ahí se instala en el teléfono. Queda como un icono en la pantalla de inicio y se usa como cualquier aplicación, incluso sin red.
+
+**Abra el enlace en un navegador de verdad.** Si la dirección le llega por una red social o una aplicación de mensajes, suele abrirse en el navegador interno de esa aplicación, que no permite instalar nada. Toque los tres puntos o el icono de compartir y elija *Abrir en el navegador* (o *Abrir con Chrome*, *Abrir en Safari*). También puede copiar la dirección y pegarla en Chrome o Safari: <https://dnafinder.github.io/rosarium/>
+
+1. **Android (Chrome).** Menú (⋮) → *Instalar aplicación* (en algunos teléfonos *Añadir a pantalla de inicio*) → confirme.
+2. **iPhone y iPad (Safari).** Botón Compartir → *Añadir a pantalla de inicio* → *Añadir*.
+3. **Ordenador.** En Chrome o Edge, el icono de instalación de la barra de direcciones o menú → *Instalar Rosarium*.
+
+La primera vez hace falta conexión, porque la aplicación descarga los textos y las imágenes. Si no aparece la opción de instalar, lo más probable es que siga en un navegador interno: vuelva a abrir la dirección desde Chrome o Safari.
 
 Con conexión, la aplicación toma siempre los archivos más recientes; sin red usa la última copia guardada. Si aún aparece una versión antigua, cierre y vuelva a abrir la aplicación.
 
