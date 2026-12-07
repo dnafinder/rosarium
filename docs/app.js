@@ -47,13 +47,21 @@ const conClausola = (h, c) => {
   const x = f[f.length - 2];
   return c && x ? `${h.slice(0, x.index)}, ${c}</span></p><p class=""><span class="h">${h.slice(x.index + 2)}` : h;
 };
+// titoli su un rigo solo da aprire in due colonne; il valore sono i blocchi (latino, volgare) con l'indulgenza da mettere sotto, che poi non si disegnano da soli
+const TITOLI_DUE = { 394: [395, 396], 398: [] };
+const UNITE = [395, 396];
 const blocco = v => {
   const [i, da, a, mis] = [].concat(v), b = BLOCKS[i];
   if (!b || INDICE_CARTA.includes(i)) return '';
+  if (UNITE.includes(i)) return '';   // indulgenza già messa sotto il suo titolo (vedi TITOLI_DUE)
   if (b.p) {
-    const x = testo(i, b.p), o = x.match(/^<p class="c"><span class="b red h">Orémus\s*<\/span><span class="i teal h">(.*?)<\/span><\/p>$/);
-    // «Orémus   Preghiamo» è scritto su un rigo solo: lo apro come un titolo, maiuscolo e centrato sulla sua colonna
-    if (o) return `<div class="tab"><div class="riga"><div class="la" lang="la"><p class="c"><span class="b red h">ORÉMUS</span></p></div><div class="it" lang="${trad()?.[i] ? volgare() : 'it'}"><p class="c"><span class="b teal h">${o[1].toLocaleUpperCase(luogo())}</span></p></div></div></div>`;
+    const x = testo(i, b.p), o = x.match(/^<p class="c"><span class="[^"]*red[^"]*">(.*?)<\/span><span class="[^"]*teal[^"]*">(.*?)<\/span><\/p>$/);
+    // titolo scritto su un rigo solo, latino e volgare insieme («Orémus   Preghiamo»): lo apro come un titolo a due colonne, maiuscolo e centrato su ciascuna
+    if (o && (/^Orémus\s*$/.test(o[1]) || i in TITOLI_DUE)) {
+      const su = h => h.replace(/[\s·]+$/, '').toLocaleUpperCase(luogo()), sotto = TITOLI_DUE[i] || [];
+      const [lv, vv] = sotto.map(n => BLOCKS[n] ? testo(n, BLOCKS[n].p) : '');
+      return `<div class="tab"><div class="riga"><div class="la" lang="la"><p class="c"><span class="b red h">${su(o[1])}</span></p>${lv || ''}</div><div class="it" lang="${trad()?.[i] ? volgare() : 'it'}"><p class="c"><span class="b teal h">${su(o[2])}</span></p>${vv || ''}</div></div></div>`;
+    }
     return `<div class="par">${x}</div>`;
   }
   return `<div class="tab">${b.t.slice(da, a).map((r, k) => {
