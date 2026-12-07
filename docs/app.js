@@ -193,7 +193,9 @@ function sequenza(d, tipo, voce) {
   const a = Lit.antifona(d);
   if (a) agg(ANTIFONE[a][0], ANTIFONE[a][1]);
   opz('preci', () => { G('Preci conclusive'); agg('Preci conclusive', [345, ...range(346, 356)]); });
-  opz('purgatorio', () => { G('Per le anime del Purgatorio'); agg('Per le anime del Purgatorio', range(357, 369).concat(SUFFRAGI[d.getDay()], range(393, 399))); });
+  opz('purgatorio', () => { G('Per le anime del Purgatorio'); agg('Per le anime del Purgatorio', range(357, 369).concat(SUFFRAGI[d.getDay()]));
+    agg('Cinque Pater e Ave', [393, 394, 395, 396], { grani: 5, etichetta: 'Pater e Ave' });
+    agg('Tre Salve Regina', [397, 398, 399], { grani: 3, etichetta: 'Salve Regina' }); });
   opz('anima', () => { G('Anima Christi e cinque Piaghe'); agg('Anima Christi', [400, ...range(402, 408)]); agg('Le cinque Piaghe', range(410, 441)); });
   opz('papa', () => { G('Per il Sommo Pontefice'); agg('Per il Sommo Pontefice', range(443, 450)); });
   opz('eucaristia', () => { G('Pange lingua e Lodi divine'); agg('Pange lingua', [451, ...range(454, 459)]); agg('Lodi Divine', [460].concat(range(462, 469), DOPO[469])); });
@@ -307,7 +309,7 @@ async function recita(data, tipo, i) {
   piede.innerHTML = `${p.corona !== undefined ? '<div id="corona"></div>' : ''}<div class="comandi"><button id="indietro">‹ ${t('Indietro')}</button><button id="avanti"></button></div><div class="salti"><select id="vaia" aria-label="${t('Vai a…')}"></select><button id="salta">${t('Salta sezione ››')}</button><button id="daccapo">${t('Ricomincia da capo')}</button></div>`;
   const disegna = () => {
     if (p.corona !== undefined) $('#corona').innerHTML = Corona.disegna(p.corona + (p.grani ? grano : 0));
-    $('#avanti').textContent = p.grani && grano < p.grani ? `Ave ${grano + 1} ${t('di')} ${p.grani}` : i === seq.length - 1 ? t('Fine') : `${t('Avanti')} ›`;
+    $('#avanti').textContent = p.grani && grano < p.grani ? `${t(p.etichetta || 'Ave')} ${grano + 1} ${t('di')} ${p.grani}` : i === seq.length - 1 ? t('Fine') : `${t('Avanti')} ›`;
   };
   $('#daccapo').onclick = e => {
     const b = e.currentTarget;
