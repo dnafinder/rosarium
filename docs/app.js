@@ -20,9 +20,9 @@ const MISTERI = {
   gloriosi: { nome: 'Misteri Gloriosi', testa: [189, 190, 192], v: [193, 195, 198, 200, 203] }
 };
 const ANTIFONE = {
-  avvento: ['Antifona d’Avvento', range(296, 305)], natale: ['Antifona del tempo di Natale', range(306, 315)],
-  purificazione: ['Antifona dalla Purificazione', range(316, 325)], pasqua: ['Antifona del tempo pasquale', range(326, 334)],
-  pentecoste: ['Antifona dopo Pentecoste', range(335, 345)]
+  avvento: ['Antifona d’Avvento', [294, ...range(296, 304)]], natale: ['Antifona del tempo di Natale', [305, ...range(306, 314)]],
+  purificazione: ['Antifona dalla Purificazione', [315, ...range(316, 324)]], pasqua: ['Antifona del tempo pasquale', [325, ...range(326, 333)]],
+  pentecoste: ['Antifona dopo Pentecoste', [334, ...range(335, 344)]]
 };
 const LIT_OP = [range(271, 272), range(254, 259), range(260, 261), range(262, 263), range(264, 265), range(267, 268), range(269, 270)];
 const SUFFRAGI = [range(370, 372), range(373, 375), range(377, 379), range(380, 382), range(383, 385), range(386, 388), range(389, 391)];
@@ -151,15 +151,15 @@ function sequenza(d, tipo, voce) {
   // le parti che si possono togliere dalle Opzioni sono facoltative: non entrano nel conto delle indulgenze
   const opz = (k, f) => { if (salta(k)) return; fa = true; f(); fa = false; };
   opz('preparazione', () => {
-    G('Preparazione spirituale'); agg('Preparazione', range(10, 17)); agg('Gloria e Armatura di Dio', [19]); agg('Efesini 6', [21, 22]);
-    agg('Salmo 90', [23]); agg('San Michele e San Benedetto', [26, 28, 29]); agg('Croce di San Zaccaria', range(32, 38));
+    G('Preparazione spirituale'); agg('Preparazione', range(10, 17)); agg('Gloria e Armatura di Dio', [19]); agg('Efesini 6', [21]);
+    agg('Salmo 90', [22, 23]); agg('San Michele e San Benedetto', [26, 28, 29]); agg('Croce di San Zaccaria', range(32, 37));
   });
-  opz('introduttive', () => { G('Preghiere introduttive'); agg('Preghiere introduttive', range(40, 55)); });
-  G('Recita del Santo Rosario'); agg('Inizio del Rosario', range(57, 71).concat(73), { corona: -1 });
-  agg('Credo', [74, 75, 77, 78], { corona: 0 }); agg('Padre Nostro', [79], { corona: 1 });
+  opz('introduttive', () => { G('Preghiere introduttive'); agg('Preghiere introduttive', [38, ...range(40, 54)]); });
+  G('Recita del Santo Rosario'); agg('Inizio del Rosario', [55, ...range(57, 71)], { corona: -1 });
+  agg('Credo', [73, 74, 75, 77], { corona: 0 }); agg('Padre Nostro', [78, 79], { corona: 1 });
   agg('Atto di fede', [81], { corona: 2 }); agg('Atto di speranza', [[83, 0, 2]], { corona: 3 });
   agg('Atto di carità', [[83, 2, 4]], { corona: 4 }); agg('Gloria', [84, 85], { corona: 5 });
-  agg('Ricordati', [87, 88, 89, 90], { corona: 6 }); agg('Preghiera di San Bernardo', range(91, 112), { corona: 6 });
+  agg('Ricordati', [87, 88, 89], { corona: 6 }); agg('Preghiera di San Bernardo', [90, ...range(91, 111)], { corona: 6 });
   const m = MISTERI[tipo];
   m.v.forEach((v, n) => {
     const et = volgare() === 'it' ? `${n + 1}ª decina` : `${t('Decina')} ${n + 1}`;
@@ -170,19 +170,19 @@ function sequenza(d, tipo, voce) {
     agg(`${et} · ${t('Gloria')}`, [120, 122], { corona: gloria });
     agg(`${et} · ${t('Riparazione e giaculatorie')}`, range(124, 152), { corona: gloria });
   });
-  G('Magnificat e litanie'); agg('Magnificat', range(206, 210));
-  opz('lauretane', () => { agg('Litanie Lauretane', range(221, 232)); });
-  opz('domenicana', () => { agg('Litania domenicana', range(249, 253).concat(LIT_OP[d.getDay()], range(273, 275))); });
+  G('Magnificat e litanie'); agg('Magnificat', range(206, 209));
+  opz('lauretane', () => { agg('Litanie Lauretane', [210, ...range(221, 231)]); });
+  opz('domenicana', () => { agg('Litania domenicana', [232].concat(range(249, 253), LIT_OP[d.getDay()], range(273, 275))); });
   G('Antifone finali');
-  opz('antifone', () => { agg('Antifone finali', range(276, 286)); });
-  if (Lit.festaMariana(d, voce)) agg('Nelle feste della B.V. Maria', range(287, 294));
+  opz('antifone', () => { agg('Antifone finali', range(276, 285)); });
+  if (Lit.festaMariana(d, voce)) agg('Nelle feste della B.V. Maria', [286, ...range(287, 293)]);
   const a = Lit.antifona(d);
   if (a) agg(ANTIFONE[a][0], ANTIFONE[a][1]);
-  opz('preci', () => { G('Preci conclusive'); agg('Preci conclusive', range(346, 356)); });
-  opz('purgatorio', () => { G('Per le anime del Purgatorio'); agg('Per le anime del Purgatorio', range(357, 369).concat(SUFFRAGI[d.getDay()], range(393, 400))); });
-  opz('anima', () => { G('Anima Christi e cinque Piaghe'); agg('Anima Christi', range(402, 408)); agg('Le cinque Piaghe', range(410, 441)); });
-  opz('papa', () => { G('Per il Sommo Pontefice'); agg('Per il Sommo Pontefice', range(443, 451)); });
-  opz('eucaristia', () => { G('Pange lingua e Lodi divine'); agg('Pange lingua', range(454, 460)); agg('Lodi Divine', range(462, 469).concat(DOPO[469])); });
+  opz('preci', () => { G('Preci conclusive'); agg('Preci conclusive', [345, ...range(346, 356)]); });
+  opz('purgatorio', () => { G('Per le anime del Purgatorio'); agg('Per le anime del Purgatorio', range(357, 369).concat(SUFFRAGI[d.getDay()], range(393, 399))); });
+  opz('anima', () => { G('Anima Christi e cinque Piaghe'); agg('Anima Christi', [400, ...range(402, 408)]); agg('Le cinque Piaghe', range(410, 441)); });
+  opz('papa', () => { G('Per il Sommo Pontefice'); agg('Per il Sommo Pontefice', range(443, 450)); });
+  opz('eucaristia', () => { G('Pange lingua e Lodi divine'); agg('Pange lingua', [451, ...range(454, 459)]); agg('Lodi Divine', [460].concat(range(462, 469), DOPO[469])); });
   G('Segno della Croce'); agg('Segno della Croce', [470, 471]);
   return s;
 }
