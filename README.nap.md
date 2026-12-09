@@ -56,7 +56,7 @@ Rosarium è n’app d’ ’a rete ca se pò mettere ’ncopp’ ô telefono e t
 **Opzione.** Â primma schermata tocca *Opzioni*.
 
 - Lengua affianco ô latino; latino e traduzzione, sulo latino o sulo ’a traduzzione; quatto grandezze d’ ’e lettere; tema (comm’ ô telefono, chiaro, notte).
-- Parte ca nun so’ d’obbligo, ’e lassà o ’e levà: preparazione spirituale, preghiere ’e ’ntroduzzione, Litanie Lauretane, litania dummenicana, «O gloriosa Domina» cu ’e nove Ave, preci ’e chiusura, preghiere pe’ ll’anime d’ ’o Priatorio, Anima Christi e cinche Chiaghe, orazione p’ ’o Papa, Pange lingua e Lode divine. ’O Rusario, ’o Magnificat, l’antifona d’ ’o juorno e ’o Segno d’ ’a Croce ce stanno sempe.
+- Parte ca nun so’ d’obbligo, ’e lassà o ’e levà: preparazione spirituale, preghiere ’e ’ntroduzzione, litania dummenicana, «O gloriosa Domina» cu ’e nove Ave, preci ’e chiusura, preghiere pe’ ll’anime d’ ’o Priatorio, Anima Christi e cinche Chiaghe, orazione p’ ’o Papa, Pange lingua e Lode divine. ’O Rusario (’o ncomincio, ’a forma generale e ’e misteri), ’o Magnificat, ’e Litanie Lauretane, ll’antifone ’e chiusura (senza «O gloriosa Domina» e ’e nove Ave, ca se ponno levà) e ’o Segno d’ ’a Croce ce stanno sempe.
 - Bonus pe’ ll’ndulgenze: ’mpubblico, doppo ’a Cumunione, annanze ô Santissimo. Spunta sulo chello ca vale pe’ ’a recita ca staje p’ accumincià; se leveno da sule a fine recita.
 
 **Cuntatore d’ ’e ndulgenze.** Seguta l’*Enchiridion Indulgentiarum* d’ ’o 1952, comm’ ô libbretto. Pare ’ncopp’ â primma schermata doppo ’a primma preghiera cuntata; si ’o tuocche s’arape ’a paggena cu ’o totale e ’o buttone pe’ azzerà.

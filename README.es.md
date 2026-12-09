@@ -56,7 +56,7 @@ La interfaz está en italiano, inglés, francés, español o alemán. La aplicac
 **Opciones.** En la pantalla inicial toque *Opzioni*.
 
 - Idioma junto al latín; latín y traducción, solo latín o solo traducción; cuatro tamaños de texto; tema (como el teléfono, claro, noche).
-- Partes facultativas, para dejar o quitar: preparación espiritual, oraciones introductorias, Letanías lauretanas, letanía dominicana, «O gloriosa Domina» con las nueve Ave, preces finales, oraciones por las almas del Purgatorio, Anima Christi y cinco Llagas, oración por el Sumo Pontífice, Pange lingua y Alabanzas divinas. El Rosario, el Magníficat, la antífona del día y la señal de la cruz están siempre.
+- Partes facultativas, para dejar o quitar: preparación espiritual, oraciones introductorias, letanía dominicana, «O gloriosa Domina» con las nueve Ave, preces finales, oraciones por las almas del Purgatorio, Anima Christi y cinco Llagas, oración por el Sumo Pontífice, Pange lingua y Alabanzas divinas. El Rosario (inicio, forma general y misterios), el Magníficat, las Letanías lauretanas, las antífonas finales (sin «O gloriosa Domina» ni las nueve Ave, que se pueden quitar) y la señal de la cruz están siempre.
 - Bonos para las indulgencias: en público, después de la santa Comunión, ante el Santísimo Sacramento. Márquelos solo si valen para el rezo que va a hacer; se desmarcan solos al terminar.
 
 **Contador de indulgencias.** Sigue el *Enchiridion Indulgentiarum* de 1952, como el librito. Aparece en la pantalla inicial después de la primera oración contada; al tocarlo se abre la página con el total y el botón para ponerlo a cero.

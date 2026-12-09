@@ -56,7 +56,7 @@ L’interface est en italien, anglais, français, espagnol ou allemand. L’appl
 **Options.** Sur l’écran d’accueil, touchez *Opzioni*.
 
 - Langue à côté du latin ; latin et traduction, latin seul ou traduction seule ; quatre tailles de texte ; thème (comme le téléphone, clair, nuit).
-- Parties facultatives, à garder ou à retirer : préparation spirituelle, prières d’introduction, litanies de Lorette, litanie dominicaine, « O gloriosa Domina » avec les neuf Ave, prières de conclusion, prières pour les âmes du Purgatoire, Anima Christi et cinq Plaies, oraison pour le Souverain Pontife, Pange lingua et Louanges divines. Le Rosaire, le Magnificat, l’antienne du jour et le signe de croix restent toujours.
+- Parties facultatives, à garder ou à retirer : préparation spirituelle, prières d’introduction, litanie dominicaine, « O gloriosa Domina » avec les neuf Ave, prières de conclusion, prières pour les âmes du Purgatoire, Anima Christi et cinq Plaies, oraison pour le Souverain Pontife, Pange lingua et Louanges divines. Le Rosaire (début, forme générale et mystères), le Magnificat, les litanies de Lorette, les antiennes finales (sans « O gloriosa Domina » ni les neuf Ave, qu’on peut retirer) et le signe de croix restent toujours.
 - Bonus pour les indulgences : en public, après la sainte Communion, devant le Saint-Sacrement. À cocher seulement s’ils valent pour la récitation que vous allez faire ; ils se décochent tout seuls à la fin.
 
 **Compteur des indulgences.** Il suit l’*Enchiridion Indulgentiarum* de 1952, comme le livret. Il apparaît sur l’écran d’accueil après la première prière comptée ; en le touchant, on ouvre la page avec le total et le bouton de remise à zéro.

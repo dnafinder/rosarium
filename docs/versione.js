@@ -1,2 +1,2 @@
 // Scritto da strumenti/stampa.sh prima di ogni pubblicazione. Non modificare a mano.
-const APP = { build: 38, base: '2d23b8b546f1b5a4126c143e4f3e565bec2e699f', data: '2026-12-07' };
+const APP = { build: 39, base: 'cce244c23804c8c59d9f89a202d9f8e9a4888108', data: '2026-12-09' };

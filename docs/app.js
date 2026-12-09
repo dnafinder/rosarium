@@ -28,11 +28,13 @@ const LIT_OP = [range(271, 272), range(254, 259), range(260, 261), range(262, 26
 const SUFFRAGI = [range(370, 372), range(373, 375), range(377, 379), range(380, 382), range(383, 385), range(386, 388), range(389, 391)];
 const BONUS = { pubblico: 'Recito in pubblico', comunione: 'Dopo la santa Comunione', santissimo: 'Davanti al Santissimo Sacramento' };
 const FACOLTATIVE = {
-  preparazione: 'Preparazione spirituale', introduttive: 'Preghiere introduttive', lauretane: 'Litanie Lauretane',
+  preparazione: 'Preparazione spirituale', introduttive: 'Preghiere introduttive',
   domenicana: 'Litania domenicana', antifone: 'O gloriosa Domina e nove Ave', preci: 'Preci conclusive',
   purgatorio: 'Per le anime del Purgatorio', anima: 'Anima Christi e cinque Piaghe', papa: 'Orazione per il Sommo Pontefice',
   eucaristia: 'Pange lingua e Lodi divine'
 };
+// il nucleo del Rosario (recita, inizio, forma generale, misteri, Magnificat, Litanie Lauretane, antifone finali) non si toglie; le chiavi vecchie salvate sul telefono si ignorano
+OPZ.salta = OPZ.salta.filter(k => k in FACOLTATIVE);
 const CAPITOLI = [['Frontespizio', 0], ['Preparazione spirituale', 10], ['Preghiere introduttive', 40], ['Recita del Santo Rosario', 57],
   ['All’inizio del Rosario', 74], ['Forma generale', 113], ['Misteri Gaudiosi', 155], ['Misteri Dolorosi', 172], ['Misteri Gloriosi', 189],
   ['Magnificat', 207], ['Litanie Lauretane', 221], ['Litania domenicana', 249], ['Antifone finali', 277], ['Preci conclusive', 346],
@@ -190,13 +192,15 @@ function sequenza(d, tipo, voce) {
     agg(`${et} · ${t('Riparazione e giaculatorie')}`, range(124, 152).concat(n === 4 ? [m.fine] : []), { corona: gloria });   // l'immagine che chiude la serie dei misteri sta in fondo all'ultima decina
   });
   G('Magnificat e litanie'); agg('Magnificat', range(207, 210));
-  opz('lauretane', () => { agg('Litanie Lauretane', range(221, 232)); });
+  agg('Litanie Lauretane', range(221, 232));
   opz('domenicana', () => { agg('Litania domenicana', range(249, 253).concat(LIT_OP[d.getDay()], range(273, 276))); });
   G('Antifone finali');
-  opz('antifone', () => { agg('Antifone finali', range(277, 286)); });
-  if (Lit.festaMariana(d, voce)) agg('Nelle feste della B.V. Maria', range(287, 294));
+  // «O gloriosa Domina» e le nove Ave sono facoltative; il titolo «Antifone finali» e le antifone no: se la parte facoltativa manca, il titolo passa al primo blocco che resta
+  let tit = [277, 278];
+  opz('antifone', () => { agg('O gloriosa Domina e nove Ave', range(277, 286)); tit = []; });
+  if (Lit.festaMariana(d, voce)) { agg('Nelle feste della B.V. Maria', tit.concat(range(287, 294))); tit = []; }
   const a = Lit.antifona(d);
-  if (a) agg(ANTIFONE[a][0], ANTIFONE[a][1]);
+  if (a) agg(ANTIFONE[a][0], tit.concat(ANTIFONE[a][1]));
   opz('preci', () => { G('Preci conclusive'); agg('Preci conclusive', range(346, 356)); });
   opz('purgatorio', () => { G('Per le anime del Purgatorio'); agg('Per le anime del Purgatorio', range(357, 369).concat(SUFFRAGI[d.getDay()]));
     agg('Cinque Pater e Ave', [393, 394, 395, 396], { grani: 5, etichetta: 'Pater e Ave' });

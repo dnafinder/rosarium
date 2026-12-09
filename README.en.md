@@ -56,7 +56,7 @@ The interface is in Italian, English, French, Spanish or German. The app works i
 **Options.** On the home screen tap *Opzioni*.
 
 - Language next to Latin; Latin and translation, Latin only or translation only; four text sizes; theme (as the phone, light, night).
-- Optional parts, to keep or to drop: spiritual preparation, introductory prayers, Litany of Loreto, Dominican litany, “O gloriosa Domina” with the nine Aves, concluding prayers, prayers for the souls in Purgatory, Anima Christi and the five Wounds, prayer for the Supreme Pontiff, Pange lingua and Divine Praises. The Rosary, the Magnificat, the antiphon of the day and the Sign of the Cross are always there.
+- Optional parts, to keep or to drop: spiritual preparation, introductory prayers, Dominican litany, “O gloriosa Domina” with the nine Aves, concluding prayers, prayers for the souls in Purgatory, Anima Christi and the five Wounds, prayer for the Supreme Pontiff, Pange lingua and Divine Praises. The Rosary (opening, general form and mysteries), the Magnificat, the Litany of Loreto, the final antiphons (without “O gloriosa Domina” and the nine Aves, which can be dropped) and the Sign of the Cross are always there.
 - Bonuses for indulgences: in public, after Holy Communion, before the Blessed Sacrament. Tick them only if they apply to the recitation you are about to make; they clear themselves at the end.
 
 **Indulgence counter.** It follows the 1952 *Enchiridion Indulgentiarum*, as the booklet does. It appears on the home screen after the first prayer is counted; tapping it opens the page with the total and a button to reset it.

@@ -56,7 +56,7 @@ L'interfaccia è in italiano, inglese, francese, spagnolo o tedesco. L'app funzi
 **Opzioni.** Dalla schermata iniziale tocca *Opzioni*.
 
 - Lingua accanto al latino; latino e traduzione, solo latino o solo traduzione; quattro grandezze del testo; tema (come il telefono, chiaro, notte).
-- Parti facoltative, da togliere o lasciare: preparazione spirituale, preghiere introduttive, Litanie Lauretane, litania domenicana, «O gloriosa Domina» con le nove Ave, preci conclusive, preghiere per le anime del Purgatorio, Anima Christi e cinque Piaghe, orazione per il Sommo Pontefice, Pange lingua e Lodi divine. Restano sempre il Rosario, il Magnificat, l’antifona del giorno e il Segno della Croce.
+- Parti facoltative, da togliere o lasciare: preparazione spirituale, preghiere introduttive, litania domenicana, «O gloriosa Domina» con le nove Ave, preci conclusive, preghiere per le anime del Purgatorio, Anima Christi e cinque Piaghe, orazione per il Sommo Pontefice, Pange lingua e Lodi divine. Restano sempre il Rosario (inizio, forma generale e misteri), il Magnificat, le Litanie Lauretane, le antifone finali (senza «O gloriosa Domina» e le nove Ave, che si possono togliere) e il Segno della Croce.
 - Bonus per le indulgenze: in pubblico, dopo la santa Comunione, davanti al Santissimo Sacramento. Vanno spuntati solo se valgono per la recita che stai per fare e si tolgono da soli a fine recita.
 
 **Contatore delle indulgenze.** Segue l’*Enchiridion Indulgentiarum* del 1952, come il libretto. Compare nella schermata iniziale dopo la prima preghiera contata; toccandolo si apre la pagina con il totale e il pulsante per azzerare.

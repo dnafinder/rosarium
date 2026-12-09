@@ -56,7 +56,7 @@ Die Oberfläche ist italienisch, englisch, französisch, spanisch oder deutsch. 
 **Optionen.** Auf dem Startbildschirm *Opzioni* antippen.
 
 - Sprache neben dem Latein; Latein und Übersetzung, nur Latein oder nur Übersetzung; vier Schriftgrößen; Design (wie das Telefon, hell, Nacht).
-- Fakultative Teile, zum Behalten oder Abwählen: geistliche Vorbereitung, einleitende Gebete, Lauretanische Litanei, dominikanische Litanei, „O gloriosa Domina“ mit den neun Ave, Schlussgebete, Gebete für die Seelen im Fegfeuer, Anima Christi und fünf Wunden, Gebet für den Papst, Pange lingua und Göttliche Lobpreisungen. Der Rosenkranz, das Magnificat, die Antiphon des Tages und das Kreuzzeichen sind immer dabei.
+- Fakultative Teile, zum Behalten oder Abwählen: geistliche Vorbereitung, einleitende Gebete, dominikanische Litanei, „O gloriosa Domina“ mit den neun Ave, Schlussgebete, Gebete für die Seelen im Fegfeuer, Anima Christi und fünf Wunden, Gebet für den Papst, Pange lingua und Göttliche Lobpreisungen. Der Rosenkranz (Eröffnung, allgemeine Form und Geheimnisse), das Magnificat, die Lauretanische Litanei, die Schlussantiphonen (ohne „O gloriosa Domina“ und die neun Ave, die man abwählen kann) und das Kreuzzeichen sind immer dabei.
 - Zusätze für die Ablässe: öffentlich, nach der heiligen Kommunion, vor dem Allerheiligsten Sakrament. Nur ankreuzen, wenn sie für das bevorstehende Gebet gelten; die Haken verschwinden am Ende von selbst.
 
 **Ablasszähler.** Er folgt dem *Enchiridion Indulgentiarum* von 1952, wie das Büchlein. Er erscheint auf dem Startbildschirm nach dem ersten gezählten Gebet; ein Antippen öffnet die Seite mit der Summe und der Schaltfläche zum Zurücksetzen.

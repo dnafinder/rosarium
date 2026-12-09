@@ -56,7 +56,7 @@ Verba quibus applicatio regitur Italica, Anglica, Gallica, Hispanica vel Germani
 **Optiones.** In prima pagina tange *Opzioni*.
 
 - Lingua juxta Latinam; Latine cum versione, Latine tantum vel versio sola; quattuor magnitudines litterarum; aspectus (ut telephonum, clarus, nocturnus).
-- Partes ad libitum, retinendæ vel omittendæ: præparatio spiritualis, orationes introductoriæ, Litaniæ Lauretanæ, litania Dominicana, «O gloriosa Domina» cum novem Ave, preces finales, preces pro animabus in Purgatorio, Anima Christi et quinque Vulnera, oratio pro Summo Pontifice, Pange lingua et Laudes Divinæ. Rosarium, Magnificat, antiphona diei et signum Crucis semper manent.
+- Partes ad libitum, retinendæ vel omittendæ: præparatio spiritualis, orationes introductoriæ, litania Dominicana, «O gloriosa Domina» cum novem Ave, preces finales, preces pro animabus in Purgatorio, Anima Christi et quinque Vulnera, oratio pro Summo Pontifice, Pange lingua et Laudes Divinæ. Rosarium (initium, forma generalis et mysteria), Magnificat, Litaniæ Lauretanæ, antiphonæ finales (sine «O gloriosa Domina» et novem Ave, quæ omitti possunt) et signum Crucis semper manent.
 - Additamenta indulgentiarum: publice, post sacram Communionem, coram Sanctissimo Sacramento. Notentur tantum si recitationi, quam incipis, conveniunt; in fine ipsa delentur.
 
 **Numerator indulgentiarum.** Sequitur *Enchiridion Indulgentiarum* anni 1952, sicut libellus. In prima pagina apparet post primam orationem numeratam; tactus paginam aperit cum summa et clavi ad numerum ad nihilum redigendum.
